@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-07T14:10+01:00",
+ "generato": "2026-12-07T16:04+01:00",
  "temi": [
   {
    "nome": "Ponte sullo Stretto",
@@ -20,6 +20,33 @@
      "gruppo": "Giornali"
     },
     {
+     "titolo": "Ho guardato il servizio di Report sul Ponte sullo Stretto. E ho capito una cosa (definitivamente)",
+     "fonte": "StrettoWeb",
+     "dominio": "strettoweb.com",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOWRGYm5SdXdDYzFGOWhnNTQxQUlUbkljOTk4SldrOHNBVjNZZy05aVp0R09ON08xaTlia015T0o3c0Y4UGpicUtrcHlvMzhSNjB0VGxoTGhYeDNoS1VBcS1iU3BxRjZMN2l2X2VjMEtPQm5qdnpMUTdTZENpRVo4T0pJVzRUeWtCVWgzSVdldWlGQjhQcHQ0QnNnMFFlMEdsUUMxTHAxN0RYVGJVN2tOc0lzLW9iTm9WWldzTFRWWWdJZGNELW9kdkhiblpDdl9MQXZrQdIB2gFBVV95cUxPa1kwUFB5QWw4dnNNRUl5SmRCejNxMEpULTlFY2E1MnM4Vmk1S1VNYWxfMmxFdEpaTGFtWGFwMWhBLTI2b0xBV3lWYk4wQ1EzTWYyRWl3c01FYXpHTmRYdDBUVEpiWndxN1NsLVhVUnRsZHBjVVBKZ1VORzNUVHF4a2xjNDNNQ2lCVXBzQVhyMmY1TjlSeUtzekptdWZ3VVBvRXZmV2o2ZEFFLUJySTRQOHBsNHZuN3JWUGJDS0hlZ3BJOG5BN21HNjBrUHZvYVJvR1I2NEJfbGZOdw?oc=5",
+     "quando": "2026-12-07T15:25:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Ponte sullo Stretto, il servizio di Report e la clamorosa confessione di un Ingegnere: così ha smontato il “sistema” del programma",
+     "fonte": "StrettoWeb",
+     "dominio": "strettoweb.com",
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNc3lPVWp5V25rNC1tQ1kwcVFEOGlqT01acmRaYjZHLWlqdHV0SUdCRUJFbzRXcWhkaTN3V2pXdzVkcldrb05VTjZiR0ZvS3BQX0tMYm10elJCQ0tRWXhnelFzRGp1Njc3TnpXM0g0UnNVSFZPRXFrUldSTHFVUFYtWTNzMnFweXpaYzBhVnRfUUFOTmdlb0FuTXBOdFoyVC1KeG1uQnE3X21abnZRUjBZczk3OWs0ZWtvSDdOVEgzVHdWVmkxRTE0LVh2Sklyc3hEYkh1elJLaF9UX3hEWGlvdnhNZXpxdWhXT2ZmN2hYeE05WE9fMlVSRzFQLWR0Nk3SAYQCQVVfeXFMT0d2RXNqdmRZY0g0bEFBWWZqMDZhRmw3cU44WXd4ZXlETDBoalVNSGZOQ2czR1VKblJvdXNnMmlEbjZ0bTRDZEd6eGUzbldhSEFYTVkwRDR0NDB4V0xHbVZsUGxSejNWcDFkVVRocUhGZTMyNWFrN0sxZXphR2pzNTlJUC0teDBVSEtEWHlmdW1BNW5ackl6UUt0ZEVVRUh0cmVyRWNOR2h3SEFmczBOYUVWcjVucXlZcmVJNERscS1fc0lHV05oVGlnRlRKRjZZeGdqTmhnTjFjbHVGZnQwZUdsb25qS1RjOVNwSW5uVDNhY1hwZjZueFh0Q2dPNVd3TTFmTkg?oc=5",
+     "quando": "2026-12-07T15:17:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Messina, rinviato il Consiglio comunale sul Ponte sullo Stretto",
+     "fonte": "StrettoWeb",
+     "dominio": "strettoweb.com",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS0hUSi1xQXItTTQzTUpaU2JjZTRyOTlwemFvWnd3cU5xX2NvRXdJNkthQTN1NzFveWs3dlFkbnRFcXY2OHdObGtLSTBGdC1BejRLanU3djNBRTJUOHFmY1c0N3FrOTN1MGt2YlVtc1E0bFRkZ2ZjMTNNYTZBRHgxQkVGV3paVXZrSXF1cGdWZzNpY1BTbjFRbkswQk9tV2hjUExJX2FXbWdWQdIBrwFBVV95cUxQZVB6dzV2OWtPbGtCTlJDVlYwMzkybk9Sd0NQYktRSldSUkxFT184YnZPVXJINDl0akt2NUR3QlZGTV9qWS13YjlfVEJ0MUhvd012WVRyUTVoNGd6a1ktbEQ4LTRYQTM1MWJYR1dEV0NJbTdZR1hRMFR6Nk92XzdfSXZOc0gzRlA0X2tPNW9MRFNZRHdsSXJUZ24yVmxGVEs3eXV6V0xfNENFWmM3QUU4?oc=5",
+     "quando": "2026-12-07T15:14:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
      "titolo": "Ponte sullo Stretto, Cateno De Luca ribadisce il suo sì ma avverte: “non si devono toccare i fondi di Sicilia e Calabria”",
      "fonte": "StrettoWeb",
      "dominio": "strettoweb.com",
@@ -29,38 +56,11 @@
      "gruppo": "Giornali locali"
     },
     {
-     "titolo": "Ponte sullo Stretto, la Cgil rilancia il suo “no”: sabato a Cosenza la manifestazione nazionale con Landini",
-     "fonte": "StrettoWeb",
-     "dominio": "strettoweb.com",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUTJPcTRkUU8xMlpnLWRlSWVqMzFrY3ljMm5ZblFvcW1MZ0stSmJ6VWhTSi1KLWhYeHBOQ3NnTkZCWXp2QWQ4TklmZW1QYTFkeXEzZUcxZm4wanB2ZFZaVEM2NUtJaDlFbENuMm9sWUtGM2ZFNS1LN0RlUURZamZhZ0ZCdmoxSUpNUGI2c01JRnFWTHRtV214YUZxWDU0dnU2Q05aLWo0cmFhOURnUkdoX0JfMURmUGQyTktvTlpCTUJZRS1TOVRrb1RTb1lleWJ6NG8tRTdOb1lDX19NRkJpQdIB5gFBVV95cUxNQXVZWFdhemszRTBvUnM2bDJ6YjJlcVNRQXYyVHNlbEI0Z0JyejVPeWtxMFJIaGZpbG5UTWwyM0pscWVGOHJaVW1sOGFFWk9ZdW5fdXlmVHZOT2JFejFhRHh4V0FWNExXejNraW1FaEp1UkJFb0xWQXJnWDlCVWE1dl80SHc5bDNxMHFGVFFmWlhuLXJ5cDRnY3phUDlpUzJSTFFXZUR3dTUxRGtsNEdVTFBwSHVja2ZNSUIzaGN0NDFqZkR4TDZpRWROaTktUlBoM3hVNnItQnY2UThlSFo1UjVsNHpfUQ?oc=5",
-     "quando": "2026-12-07T12:01:00+01:00",
-     "lingua_ricerca": "it",
-     "gruppo": "Giornali locali"
-    },
-    {
      "titolo": "Bracconaggio alle Eolie, aquila minore colpita da fucilate a Vulcano. Traferita alla \"Stretto di Messina\"",
      "fonte": "Gazzetta del Sud",
      "dominio": "messina.gazzettadelsud.it",
      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPdEl1RDNWVWpNc1lXclg2akFNdVF3RG5jb3JMUnQ0OXN4SlBEMWZOYlZEUmRhU19BU1AwdnU3SUpfNzhlbk53RU1QeTFIRzZDZ0xkSzBoMTNXa0w5d2pHUWxQRS0xMTNzRW85WkZySElFUEtkYnV3NXRTRUpOcGpjMlR4Si12THVkRTdacWZVZ1lFWTcwRnAtZFJwcTY4VEhBUXY3bkNSU3c1OVhnTzlWa1VBb0xWZTdFaWtLWEd3SjVUVm9lUm9zMEV4S0VhZkx3al84RlVocFo3bncyUmJBblNtdXZnSnRYUVhxM1dRclprSzZteTd2QW54X1Bjd05oNEZfaXV5X3pMNXd1Wk9EeVFwYklOX1dIdUtVUDhFQVd6UXJVMUwzQg?oc=5",
      "quando": "2026-12-07T10:32:02+01:00",
-     "lingua_ricerca": "it",
-     "gruppo": "Giornali locali"
-    },
-    {
-     "titolo": "Ponte sullo Stretto, Strait of Messina Bridge attacca Report: “solo fuffa, temono l’attivazione dei contratti”",
-     "fonte": "StrettoWeb",
-     "dominio": "strettoweb.com",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNd0lpcnF6Z1VSWVJCblRQSFpOcjVVemJjcVZTdEFGTXhMSzEwR3hkZGFJbjVsOEVVVjh2QjAtTF8xdzUtbi1hdERFOW9VY1JxdmMybUhmLThnV0F3STV4OWNCRV80S1V6ZTZ6RWFTR2R5aVJ2QWNCZXNFTlVTY1dGb1pKOEdhVG5HNk9UTV9tbjN6V0lsUWlrTVlwTG43VjNKRlQ2bjd4UlJhM0RvYkRXQ2JTeGZrQjV2Nkcza1BZTzBORDRSc0htRGxNS3hYRmJESjRVS2VWSFZMRC1BcXRWbDVn0gHnAUFVX3lxTE1FWmhOUkdJS3ZMeEtnMG1TOVJHYTREeXEwSVFTdjRwY0pNOGxTMXdsMUhNd04zTHVPbEN5RW5pUHItVVoxcVRqWmNuSldDMUZ6cmRaSE5FYVpvTnRGYmNZbWVpTkhXNVhjTkpPRG9kc0xrcEM2eGNpTDlCbmhVMU52UWRkUEdPdS0yRk1hUDloZ2pTZTZGTVpaNTRGeGstNFRGOGFXNU02cF9CbU9EajFBWi01dmRRMlM4eWZKdjJJV3VfczJwem56bWk0RklVNEFUVmRnM25FSkFpSVhia0JEbHJvYkpqVQ?oc=5",
-     "quando": "2026-12-07T10:28:00+01:00",
-     "lingua_ricerca": "it",
-     "gruppo": "Giornali locali"
-    },
-    {
-     "titolo": "Ponte sullo Stretto, qual è la posizione del Comune di Messina? Il confronto in Consiglio comunale",
-     "fonte": "StrettoWeb",
-     "dominio": "strettoweb.com",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPY0hvLU5LdGhyZ1JfeEhVWkJTOXdtcHhrX09LWTJ5cWJIbE9lX0R0dnRzMzg3WVdmbklsWTBUVkpjU0xtTXp1ZXVDVDI2dnlRU1BhaTZ2MGJVQm5SdkhkbnpldkphdksyWE1NRS00R2pSSG9ERlRrcVo3OWlqWTF6MGptM3p3NkVqZ3dBOFdOOGFRYWlZR2tIUUU3UUEwR1BDMFQ3bVY2bVBfczhmVnF5WjdOWjZFdTd5Q0EweDg0VFpLbXkyNWh5Z2xIdDhEZTRTcXc2NTFoUdIB3AFBVV95cUxQb0pyZ080cUxuWE1jZWVjdWl6VkVxX2NWdG5TNE1hcktEa1BJZHB0N1g4NkN0NVpWWHd1S1BldHBONzZtSDRCRUtaUEN2QlJSY3dpeDBkZWcwX0Y1T2pNVEZXVVRoRnJuRmJiT2ZwQXhYVk5Eb2dxOG1Jc283alVteFBiaVRKSW5OTlplMFU4MXNkQ3VDOGFlRXBYdGpyb3gzdmw3Ujk5OGowbk5FLXhZMWFLejFNVm0tTng2TS1LTDZVVXRDMHJKYUV2QmxIYU5FdDFZRndnQXFHWGpD?oc=5",
-     "quando": "2026-12-07T08:46:00+01:00",
      "lingua_ricerca": "it",
      "gruppo": "Giornali locali"
     },
@@ -93,6 +93,15 @@
     "Stampa specializzata"
    ],
    "articoli": [
+    {
+     "titolo": "I No Tav tornano in piazza in Val di Susa. Sequestrati 110 razzi alla vigilia del corteo",
+     "fonte": "Il Foglio",
+     "dominio": "ilfoglio.it",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaEdCTHJkNFRUQjRXS1FYOW5UMzlBTS1iUmY3czBZNjFmOFdsNENUejNTZVFraFVnUlRiNHhhdzVyRXU5OEpZT3ZfaGNTZHdUWFFOcDRuZllUdXcxWHVDaEdpZHJLRk1YRURpZm52V1NKZ3ZTcTNnOFpMbmwtbjFUblZaVTV0eF93RzBpUWFTbE5kbk9MTXhiaTZYTXNkTjdFTURqQy1QLUc?oc=5",
+     "quando": "2026-12-07T15:51:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali"
+    },
     {
      "titolo": "La Lega prova a togliere le castagne dal fuoco al Veneto trasferendo la Pedemontana dalla Regione allo Stato. Oneri inclusi",
      "fonte": "Il Fatto Quotidiano",
@@ -130,15 +139,6 @@
      "gruppo": "Giornali locali"
     },
     {
-     "titolo": "Prefettura Torino, rafforzati controlli Val di Susa in vista marcia No Tav - L'Arena",
-     "fonte": "L'Arena",
-     "dominio": "larena.it",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc3I2a08wNDZ4aUp1c1c2bGpscVBReXJJOTNhb2JOellRQ1BXWjR4VzNfemtRMzNjR2RLeE9KWjgwQ3poY3IxeUJjcjlxVk1MOS1La3Z2Yzh3TzhXSVZUcHdBVzNyYjVOdGU0VHpRRllET1lFVk9fQmdSMUpFckVBTERnb3VSQWxTWUVNN1pLQW1yRE55dkVwZ3BDcmhvYXBjUlZjSmFqTzJob2hpTDMtLWFCbzRCdTR6YW12ZGo3QQ?oc=5",
-     "quando": "2026-12-06T18:46:00+01:00",
-     "lingua_ricerca": "it",
-     "gruppo": "Giornali locali"
-    },
-    {
      "titolo": "Tav Brescia-Verona, quadruplicamento in uscita dalla città: scatta la fase degli espropri, due mesi per le osservazioni",
      "fonte": "Bresciaoggi",
      "dominio": "bresciaoggi.it",
@@ -164,6 +164,15 @@
      "quando": "2026-12-06T16:32:56+01:00",
      "lingua_ricerca": "it",
      "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Parere Ministero delle Infrastrutture e dei Trasporti 23 novembre 2026, n. 4665",
+     "fonte": "Lavori Pubblici",
+     "dominio": "lavoripubblici.it",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPa0Q3MjZHWXNyMGNaa3l1ZUoydjBFVmlJYjhzWC02TkFMb3ZCVm9hcDl3Wjd3UG1VQTNpMFdhMko1RWI0ZjExaThOZEctT1Jra2plLU5TS0xFZUtBeTN5NjNNdXZFQUo4N1VKekVHZU5GaFpWcVdLOFRUbTF4ZUZxRklEbHp1OTd0SWNETjBOVjN0LWwxaTBydFYxVEZhZkhXRnA0YVI4MFE3R243VFhIZjAwRUFmMVZ1ZU9OcVJ6aXpjOEl0Wnd6Tkg3Rjlwc0VWWGZv?oc=5",
+     "quando": "2026-12-07T14:52:20+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Stampa specializzata"
     },
     {
      "titolo": "Appalti UE: qualità al 30%, cosa cambia per architetti e ingegneri",
@@ -204,6 +213,15 @@
    ],
    "articoli": [
     {
+     "titolo": "IA e matematica, gli esperti: \"Università chiamate a cambiare\"",
+     "fonte": "RaiNews",
+     "dominio": "rainews.it",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZEJPYXJXSDNweUM1OXphM2gtMGUxSDZoTW03Qk1uY3Fwb2F6X29pVkk5Y2tpVTV4U1JkMUR2TjBvR1dCbi0wcFlNS1E3aC1fRndnSW10R0prOGNjdDBSdlpYYUpvZG01OGxZbUdtRWtXUE1QeGNTYVZReGdOV1Jmeko4MVRNeHQ4Q3hRRFpJVU5FNUdHWTh6M1VOVUg0SHJXemROLWpTQTIwQVlHT3FIOEJTYllmRzB4VWdEY1U1VTJ6MnZzSld6eDBabzZQb1FUTDFLQ1c5dzNFLVRGSWlHbm5n0gHnAUFVX3lxTE5VbDU2T005Q3d2amQ1OHo4YUxFWlM1RFNZSWg1VWlteVptRjY2dEFTOHNMNXlpbWxtalhvanM3dkVKWjc3cWlrbnJIdGwzUVRLLWxjYllPdHZvTUZ4S1pyek1JTnhhMkR1eXdSNEJOOXFLUjVBSTJTY2hoUzUxZHVNTlF5VEtuMzFwZEQ4VC1IM2xrZHBpX0tGNTVPR2VIdUVfbmpmRWJRc3hCMjdnN1NUWDVVMHhueEZNZW1oTjZ2ZmhmSTAxdkROc2ZIUkluT1RQTUd4Z0lwcHFONzRadG1yRWFwSE9Saw?oc=5",
+     "quando": "2026-12-07T14:29:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali"
+    },
+    {
      "titolo": "L’Università di Torino promossa dalle “matricole”: oltre mille iscritti in più rispetto a un anno fa",
      "fonte": "La Stampa",
      "dominio": "lastampa.it",
@@ -218,15 +236,6 @@
      "dominio": "ansa.it",
      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMk1WVzZxUlNpWTBRZU1oNndQbzNsS1lINFBRckZaOFpxRm9ZcXV4bElaZTBOZDBEem9kQ3YtNEJUbDVac01abElHdEQ5M1d1eHhRYXJYd2xBWlZrTi1Oa1Z1Nlh0NEhXQ2d5c2stUmoyVnFwWTI1Wl9vRHNSdzN0NkZVdFBTOVdJUzdEbWFENU5hajFYSExoZUlfLWpSTHBLVFlvUE5IaG5UM2ZjTmtWenVQV3JITjE3MmxheXg3VjJQRWF2YzlKNUJCcUNHTGx6SmQ3NEhuclFVX0RoMzk3MUtDcW5LNmfSAewBQVVfeXFMTXVHM08tcXNoaGwxbjJ6ZmVSSjZORFRMVEhfWVJsbjdwUGtTSmFWUGFVemFNSjFKbmlwNmlxSXFkalphVGJFWVJ5TjJpenlBc2lFaENtaVN5djk3WmRZUTRUcGNQR2k4MUVvSUVzbFRsbEg3WmlrV1JHWEFNejJMV3FFckNuRV94eXBxUWJiM3I2UmlOM01FQVIxMmx2MVUweXhDdjcyODZpdVlVakFvenJ1VC14ZG5aZFp6c1IxeWlHWm1Fc0RTSlR2eTZlYTh2d29xbkdRalhZZWRvdE41RFRKcDJFMnZRSFRvbVA?oc=5",
      "quando": "2026-12-07T13:13:00+01:00",
-     "lingua_ricerca": "it",
-     "gruppo": "Giornali"
-    },
-    {
-     "titolo": "Due italiane ferite dopo incidente in Norvegia: gravi Martina Cottone e Sofia Rosano, dottorande all'Università di Bergen. I genitori:...",
-     "fonte": "Il Messaggero",
-     "dominio": "ilmessaggero.it",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSjdCbDlMLWFvX2RBbjg1cjJsZ3lDOVl2Y3lscUV1QThNQ0tGSmkxSlFzblhXcmxqaHVualZzVVJhVzlBVDNkVmVxMXFoTTRwTzFoQ3FHYnc2MXBQLWJvazZta2M5dVBmSzN3UFlXT2dpX3k4VDJwdG1PYU4zLV9LSjVCWHkzSmxZU2dlT2l4V0JSUy0yS1RvZ0tyNFRKUGpoY2RsTnhDT1U0TUlNWC1STVVPcHRhaE5pY2pIdmF30gHDAUFVX3lxTE8wUXlGNmNjWjhnU1AzdkJ5dW5aLVd1R3VadWVOeFJtLWJVSHBaYldzUmFaMk54ck5VMElIeEE4QXllR2hvRHZXQU0tY1QyZDQ3cGhiTHJpU1pRT0xNSXdIVllONlFRczhKY2JLWGZIX2JIWFF4eU1scXJFakVMSEZ2V1hJLUVhcmRvSG9TNE9ZX1hpeERzRHhhWnE1bXhMbDRvSW1NcFJISEFmRWVoYmhVb0dZTERvbnZxVGVxNWc0cVBPdw?oc=5",
-     "quando": "2026-12-07T12:08:03+01:00",
      "lingua_ricerca": "it",
      "gruppo": "Giornali"
     },
@@ -256,6 +265,24 @@
      "quando": "2026-12-07T00:47:48+01:00",
      "lingua_ricerca": "it",
      "gruppo": "Giornali"
+    },
+    {
+     "titolo": "Due italiane ferite dopo incidente in Norvegia: gravi Martina Cottone e Sofia Rosano, dottorande all'Università di Bergen. I genitori:...",
+     "fonte": "Corriere Adriatico",
+     "dominio": "corriereadriatico.it",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeThUQzNGYlRzU2tvTHQ1OUFUVERQcVVpbWVhSk13ZnNlN0FON1hUb0hyZ25VQjRIeVNnQnZ6TTBsaXgzRERLcGxxcEt1ZHNCM0ZRMlZlWk1hYnNaT2ZjOVA4WnIwTGNqR3hSS2RQODdmQ1VvdXlBSi03WF9LOUpXQXB2NWRrSDdZLWdxRUs3T0tRQkk2TXBPVGlxYzJFNHo4WGVKeUIwLWxtT2V2WDZnTWh4RlN1akpGV0txbkRYR2k2X2EyUVRlWnpvZkQ5dkpoWFVLRDhhVGpUdU5kdzF5dNIB5gFBVV95cUxQdS0tUnlhcGVhdmlCUHFPaE00eWUwU0V4cmxXSTlydEt2dGVyU3RPU3BoU1liZ19WT3phcG1ROVlVR3RlQmpuNHRpUDF2SHhVQ2RkWFJXcGNfWUJMTjJTeTNEQkVoLUFBZnJxdktOLVpLU3RldDVJbXptRTd1bDhBWmY1QTNPYW9GZWROT0hPQUthSXhnWkg2NnhFTWxORy1MaEdZREpnOTJmRzhaMjJaOTIzQ0lkaHluMHVGVElpNmRpVkVGWE50cW1JeU54MXBlUUtmdE5EYXhMdzEyS0stX1N1WE9VQQ?oc=5",
+     "quando": "2026-12-07T12:24:39+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Tg Università - 20/10/2026",
+     "fonte": "La Gazzetta del Mezzogiorno",
+     "dominio": "lagazzettadelmezzogiorno.it",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONjBiVTh6aUxxRGhSVU94LXVXVlNZUWR3NEJWeGlieWxWeWVvb2JuUDBnSGUtWERxQWFOU0RWbFVpMU12NDZTWWJtR0hiWC1mRDNDOVJfczFtdkwxZS1FbW1vbGxZbnk3OVk1QjUzSnlubUlaU3g5bEVDR0gxVTJSdVlIekFsMURWOWpyTDBSc2QxTVV4dHNXag?oc=5",
+     "quando": "2026-12-07T12:15:33+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
     },
     {
      "titolo": "L’intervista a Elena Ioriatti: «L'Ateneo metta al centro la persona»",
@@ -337,15 +364,6 @@
      "quando": "2026-12-06T18:23:03+01:00",
      "lingua_ricerca": "it",
      "gruppo": "Stampa specializzata"
-    },
-    {
-     "titolo": "Orientamento universitario e lavoro: quali saranno i titoli di studio più cercati nei prossimi anni secondo Unioncamere",
-     "fonte": "Orizzonte Scuola Notizie",
-     "dominio": "orizzontescuola.it",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZ3FfclFBOF9ucTZBZXNhalo5dENXMzRfdEhVSHJLeXM5RC00ZkgxZUhuS21EZGpsY0s1RV9NMHBCUGRnamVmVW9VX3FfdF8tLXRjOURZYXVkZnd0M3FsUndJaDdWc2xkYUg3aExxSUlKTFkwckw3cWN3M3NfaUxZV2RrM3h3OHpwOVhrcFFfRmFJMmk2SzNwcEpjbG9CWmNVR05Pc2RqV2hUb2pvTmRYUzZYc0pNQWRPc1IzMkFZWkFpa3gyWXo2WWFmVk1TYXF5cWVYUWhLbEkxaF9mVzN6T3pMSEc?oc=5",
-     "quando": "2026-12-06T15:00:01+01:00",
-     "lingua_ricerca": "it",
-     "gruppo": "Stampa specializzata"
     }
    ]
   },
@@ -363,7 +381,7 @@
      "fonte": "Il Sole 24 ORE",
      "dominio": "ilsole24ore.com",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNlZiXzJVMUVDR3ZYR1VFYUl0WWMwM3B0YWpVaGttSHBGMkM5cEZLR21aazBFc1p0N1NLa29EZExWZFIyV0tRdWxQWEIzM19xMUhKbW5TNG5rNEdEc05HdEJERUhseG53UzkxcE5iOXd6VE5fWFA5NDBqcWtwLVhRRlQzbWJwN0xqRmtaUDVFWEFhX1F0Vk1MV3hncGdkejJPazlsdTVBWXNZM1ZO?oc=5",
-     "quando": "2026-12-07T13:46:35+01:00",
+     "quando": "2026-12-07T13:48:53+01:00",
      "lingua_ricerca": "it",
      "gruppo": "Giornali"
     },
@@ -422,20 +440,20 @@
      "gruppo": "Giornali"
     },
     {
+     "titolo": "Il governo continua a dire di aver aumentato i fondi per la sanità: è vero?",
+     "fonte": "Il Post",
+     "dominio": "ilpost.it",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaTFJT0R6NWQ0azROTGNUS21mMy11VEpfV0ZfVUhmbWFodnVWaXlrbk5CMjN3YVJOV2tGWmVDbEE3VU94N3NMUzVpeHRnYUNCU1FRWVE4bUZsbDlvNUppYUNYZHVnWTllZFphcHhJM2hlamRSOHVZeTdtM1VqVVJ3bXRVdGJHWHBjdzNwci03OA?oc=5",
+     "quando": "2026-12-07T09:19:03+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali"
+    },
+    {
      "titolo": "Manovra, il governo lavora a 600 milioni in più per la Sanità",
      "fonte": "la Repubblica",
      "dominio": "finanza.repubblica.it",
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbDZHdE1sbTloQW10di1DeEZLbjVIdWFWRVdTbHdna0FxY3V4Nkt0VW9kSUJ5U0d2UVA4WC1LQTFkY09rU0hRUkdiT2Y2WUhFTkVNanoyWmtsY2dleEZMY2FWSUUtZzM5bUQ1cHp2clNWR1ZkaTNUbjdJT2x1ZXhUSzZ5a3ktMTZkTVlhRUxnVjNmUmxsTFd3YjVCcWl0V1drOUNvZGltZWgxaEVEU2NJ?oc=5",
      "quando": "2026-12-07T08:27:00+01:00",
-     "lingua_ricerca": "it",
-     "gruppo": "Giornali"
-    },
-    {
-     "titolo": "Che tempo che fa, pagelle: Floris (7), De Filippi è umana (10), Albanese scopre la sanità (5)",
-     "fonte": "Il Messaggero",
-     "dominio": "ilmessaggero.it",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOWZBTmVyeUVQOENBSlhQLTBkek0zZkJlbjdFQlpZbVZHVC1RNkVULVBFcFNJRmFKbHNkV0QwVVZMMU1zWFQ1dGRzSW9rbzVtdmQ5anpyNVoySGkxc1o1amRscURYUmc2LTN4TTFKOWdxMnUyNXkyczE4WVJjY1NGU09HVlVxMmU2Vmk0X1RaSk5KUXFXMDREc1FQaWhzQWpGa1liTTFzMUlaUkpFM2ZwYU9KX0w2LVBDMmhRNldB?oc=5",
-     "quando": "2026-12-06T23:48:34+01:00",
      "lingua_ricerca": "it",
      "gruppo": "Giornali"
     },
@@ -472,15 +490,6 @@
      "dominio": "tg24.sky.it",
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdnhOOUhkSE1IR1Ywd0tuZDJ3VVFtcFc1VnNNakZwQjNEUDVIMEo3T0xUOEliVzFIa09HcERfbnFYNnd2RFFucnphY0JydDhzQi10aU5scjNRUjB6Zk96YjdXN3dDTVBPMk9fN2hLNlduTWpuMThod3l5SGd0dUhuLUM1Wjc2MmRiX1lIWkpMOEJtdGgyWmJvMjlTRll2Y2hnck14TXkzazhkeUhuckw4?oc=5",
      "quando": "2026-12-06T19:38:32+01:00",
-     "lingua_ricerca": "it",
-     "gruppo": "Giornali"
-    },
-    {
-     "titolo": "Manovra, Schlein: \"Aumenta spesa militare ma taglia sanità\"",
-     "fonte": "Il Sole 24 ORE",
-     "dominio": "stream24.ilsole24ore.com",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81RUxfdGczelNVU0xvNjRWN0QwcUpyU0V3SmRJLWVrOW1XeUx1OXRVQ2xVZHB4bTF5VmRjWk12d2hvLTJOSUEzcVQ3OUROZlBpeDh5NWQybk9qWFU?oc=5",
-     "quando": "2026-12-06T18:54:29+01:00",
      "lingua_ricerca": "it",
      "gruppo": "Giornali"
     },
@@ -593,11 +602,11 @@
      "gruppo": "Giornali locali"
     },
     {
-     "titolo": "Sanità pubblica, infermieri a Roma per chiedere maggiori investimenti: “Cure accessibili e di qualità, difendiamo questi diritti”",
-     "fonte": "La Nazione",
-     "dominio": "lanazione.it",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNldGaG9EWktKM3RpYVdPTDAxMmhIakZpREFPa0thcFY1VG1XTVp6SXRPb09qa01XVDhsVERMaW1qU1hxN1FnenJQbjRfZXFwNHFLSGhWTzVEVzFWdWJ6MEw1OFhTQk1Oak1CVEk3STdpZW5qRnpqMTY1SDdwWHNiWA?oc=5",
-     "quando": "2026-12-06T17:14:46+01:00",
+     "titolo": "Bazzano, si lotta per 6 letti in pronto soccorso: “Non chiudete il reparto”",
+     "fonte": "la Repubblica",
+     "dominio": "bologna.repubblica.it",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMDhvREJXbTJQVFNlZ3dpYV9CUV96dVh2anlUWWtFVGRCVHUxdl9ieWtXX3VGNXE1QXVQMGZOdzQ4QjQ5ZjZHM0NxWFotOE9QTGFqSDZudmJOMVJaWENvTnAwV3dabVpOUmpRN0I0RkNrdEQtbTFaZmNDOWhWcVl6YlZIT3hpZUhSeUFXSkh5V1NxWG1xSmFYbThfbGRMOXowZVNjcVFvbHZUcW12VERkdkZfOEVZajFT0gG4AUFVX3lxTE4wOG9EQldtMlBUU2Vnd2lhX0JRX3p1WHZqeVRZa0VUZEJUdTF2X2J5a1dfdUY1cTVBdVAwZk53NDhCNDlmNkczQ3FYWi04T1BMYWpINm52Yk4xUlpYQ29OcDBXd1ptWk5SalE3QjRGQ2t0RC1tMVpmY0M5aFZxWXpiVkhPeGllSFJ5QVdKSHlXU3FYbXFKYVhtOF9sZEw5ejBlU2NxUW9sdlRxbXZURGR2Rl84RVlqMVM?oc=5",
+     "quando": "2026-12-06T16:58:19+01:00",
      "lingua_ricerca": "it",
      "gruppo": "Giornali locali"
     }
@@ -622,7 +631,16 @@
      "gruppo": "Giornali locali"
     },
     {
-     "titolo": "Bollette, Meloni annuncia 2,5 mld. Ancora scontro sull’idroelettrico",
+     "titolo": "Idroelettrico, l’articolo 78 divide: Regioni e sindacati chiedono modifiche, Unimpresa stima risparmi fino a 1,5 mld",
+     "fonte": "Energia Oltre",
+     "dominio": "energiaoltre.it",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONkxWX1oxLUVrVTZZTHo1ZTUxdlZlNWlLRVExelVSeHNjaFFrbjBnVFdIQldUV1prcjZMSHN3cXV0VjdWbzZuOU41NDltSzVCREFacW5oM01Hanh5Rldxd016TmhhWkc1c2JxeXZRVzNXcklOSVJMZEowdW1VdEZWb3U0bTJ0Q0cyTlZmWDVSNnFzSmNBZ1AxWExDT3lES2VJOFZBYzF0czJlTm91RkNYdWFOZUNuOGs5SkwwM0tDZVMtT1c2cGpLVHFkQUhPSFlIU1E?oc=5",
+     "quando": "2026-12-07T15:21:45+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Stampa specializzata"
+    },
+    {
+     "titolo": "Bollette, Meloni annuncia 2,5 mld. Resta lo scontro sull’idroelettrico",
      "fonte": "QualEnergia.it",
      "dominio": "qualenergia.it",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdHMzSVR1U1BTS3VZYkVRRmNrV0N5ZnI2SlplZlZtaDZNSDRyR0h0X2gxYld2NE9CRHZwZkk5Z2NZRHRUUjJscHMzWXh3dVZlRXpzUS1weURrZEFlRmN2anZHZUJQSVlnMzJ4NDBlcmVYQVRhUGsydWFaNlZqRGhrbFlobklncDUtQUF4bXVxT01YQ3B4bE1haXdDeUY?oc=5",
@@ -642,10 +660,19 @@
    ],
    "articoli": [
     {
+     "titolo": "Rosa, le aree interne non sono un problema da gestire ma una risorsa da valorizzare",
+     "fonte": "ANSA",
+     "dominio": "ansa.it",
+     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNcVZIRFptZ0NQTDM3TWM0OHZzSDNlbzdqMW56djhIdEM0blRXeXFRLTVqV2ViMWVPaUJmOXpWdkZTU2pzZFRubDNUTXluMFZmY3JoRGgxRklYQ3dDbmZ3OHplak5nQUZ4bmZWa21FZlg0R0F1bW41d3FfOVhOdV9JVGlZUndET0pfTmcwWkJzMTBZZEFjOG1HdExmckVVWDQyU2FVaTdvdEFhM19hUk5QR3JmOFBCaGpmcUNHdHBWNjRaWTdYV25DR0pyMGtfSU5kNDFKU1pCRjd1ajkzLXRUYVo2ejdabTF1Z2Y0NTI1RFk0MFd1V2h1RUpUbU9HS2N4S3d6d9IBigJBVV95cUxOX1FyZUpEcDROQ2JGV3RzeHVqNHVNa0hyakI3VGdUelNkSEZ1aXdqWTNKUF9YNXlkWGhUZDEzZ3Fwalktd1RQVmFyT1h3ZC1HQjRYUHkxTjVab1RHc1ZxakxfX2l1NS1mbVJ3SV9TME4tZWIzak41V3BsUVRMWnh1MjZaS0hCdG5lQmhQTFc3blVYZnpSS1lOSUFwcWgycjdRNnNmU0Znd09aVTRJOE11WFgwbm5kM2dXTVpPal91WWNocThIdUoxdDd6ekNyb2xWMC1jSF9UNl9VMkEwSGR1OUdhajdqaHNQZHp1ZWgwX1FoNVRPc3h3VWc0X0x5aGdVb2RaZjhzeXQ2QQ?oc=5",
+     "quando": "2026-12-07T15:49:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali"
+    },
+    {
      "titolo": "A Caramanico gli Stati Generali dei Borghi d'Abruzzo e Molise",
      "fonte": "ANSA",
      "dominio": "ansa.it",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWHJnMm1WeDVzQ3cyT1dHMlhkUENDNTgxYTlYbk9XRlFJNXhCTktOakdqS1k0VkZLTUFPMXdtMVlrLUc3OEUyTENXVHFKRW9WX2dpLVcxeUk1TVdxeUVLcTlxTklCa01ncFZ1SFhxUGs2QkNBWjJWTkx6Q0JkMXB6dXR3MVQzV0p6M3Q4YlA1Z3RaM2hXWVVwN3lqejhPS2F2cmJXRWpqMjNJVmRHallIMkRINHB2dC1saXJJRlZFZXpMVXl6OHRoX09FVU1vOGc2MVluaDdHWXoxLXlwZGxDamZQZ0tkU0k30gHoAUFVX3lxTFBYcmcybVZ4NXNDdzJPV0cyWGRQQ0M1ODFhOVhuT1dGUUk1eEJOS05qR2pLWTRWRktNQU8xd20xWWstRzc4RTJMQ1dUcUpFb1ZfZ2ktVzF5STVNV3F5RUtxOXFOSUJrTWdwVnVIWHFQazZCQ0FaMlZOTHpDQmQxcHp1dHcxVDNXSnozdDhiUDVndFozaFdZVXA3eWp6OE9LYXZyYldFamoyM0lWZEdqWUgyREg0cHZ0LWxpcklGVkVlekxVeXo4dGhfT0VVTW84ZzYxWW5oN0dZejEteXBkbENqZlBnS2RTSTc?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdWd4ZVV2QlN3eG1wUF9uOTVmR240WjMtTDBBbC0xSWdTdjY4S05nbWVhekxFOHV0NG1Vem1Rakc0eTFqbGJ5TmsxV0tzVUI3a0ZYdHpaOEtjdnEzUTFuTXgzNEFyTFF6TjFseHZZWmRzU3U5ZzhrTzhaTkJ2cjhxaGRsNkdaZVBkSUJIYVBxRlFjXzBoVkRtV2xKeE9OU3ZpY1ZjUGIwbEJaYjN1dHBpWDV3WDRPRWZHZEVudl9IZF9Ja1llSy01Q3JiYldvVC1jbm5hb0NuSDRpWnY1NHdvbWlSdC05QlXSAecBQVVfeXFMTnVneGVVdkJTd3htcFBfbjk1ZkduNFozLUwwQWwtMUlnU3Y2OEtOZ21lYXpMRTh1dDRtVXptUWpHNHkxamxieU5rMVdLc1VCN2tGWHR6WjhLY3ZxM1Exbk14MzRBckxRek4xbHh2WVpkc1N1OWc4a084Wk5CdnI4cWhkbDZHWmVQZElCSGFQcUZRY18waFZEbVdsSnhPTlN2aWNWY1BiMGxCWmIzdXRwaVg1d1g0T0VmR2RFbnZfSGRfSWtZZUstNUNyYmJXb1QtY25uYW9Dbkg0aVp2NTR3b21pUnQtOUJV?oc=5",
      "quando": "2026-12-06T19:20:05+01:00",
      "lingua_ricerca": "it",
      "gruppo": "Giornali"
@@ -658,6 +685,15 @@
      "quando": "2026-12-06T13:31:00+01:00",
      "lingua_ricerca": "it",
      "gruppo": "Giornali"
+    },
+    {
+     "titolo": "Aree interne, 18 comuni del Pollino uniti per crescere · Video LaC News24",
+     "fonte": "LaC News24",
+     "dominio": "amp.lacnews24.it",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObkZYLVEwZk5wWlJYbU43N0w2WmtHZ0tublBsV3FnT2ZSeGJiLUFZT2d3aG8yRnptRHR4aWM5RjJPR0JIYTVlY2pzWElpdy12cHp3Q2xCc2tNdmwwcXhSTXMtNkZzYjY4MUc5QnFXT3RZbUZHNGZqSThqLTBNLUVxMXBjQUN6eHN4ekNMc1hFUTJsSmV5R2h6SXNEV3RITHIzWGwxdjJvMGjSAagBQVVfeXFMTm5GWC1RMGZOcFpSWG1ONzdMNlprR2dLbm5QbFdxZ09mUnhiYi1BWU9nd2hvMkZ6bUR0eGljOUYyT0dCSGE1ZWNqc1hJaXctdnB6d0NsQnNrTXZsMHF4Uk1zLTZGc2I2ODFHOUJxV090WW1GRzRmakk4ai0wTS1FcTFwY0FDenhzeHpDTHNYRVEybEpleUdoeklzRFd0SExyM1hsMXYybzBo?oc=5",
+     "quando": "2026-12-07T13:19:17+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
     }
    ]
   },
@@ -671,6 +707,15 @@
    ],
    "articoli": [
     {
+     "titolo": "Agricoltura, Confcooperative Toscana 'Bene il freddo, serve alle colture'",
+     "fonte": "ANSA",
+     "dominio": "ansa.it",
+     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNa2JCa0ZUMFpIblhTV3gxa1R2VDZEYVd0WnQybERBNUlpVmlmSDFGRC1JMks4cTQ3dldQam9FNEFhRDFyeGEwcVE2VjhRRTZpenF0ZzJrUURsWThlZHdzb2l1dE9qTkN3R3BwVFNEZlBzWUgxREhXN005NXFZaWN3YWhnRlBVb0d3XzlkaTR3M0RHRTVJb3VnMkhEUjNPVHhqdWcwdWNmX0cwTU9Yd1VPaUJuVC1BWnkxQTJnRkhWQXVaYllNM0FTODFWRXp4cUZPSngtcWNFdEkwSzl2Z2FzYUcxNVhDcDlwYUZMS3hoNjVhYjNqb0R5VkE5clo?oc=5",
+     "quando": "2026-12-07T15:02:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali"
+    },
+    {
      "titolo": "Agricoltura: Coldiretti, il 10 protesta contro ok Ue a nuovo cibo artificiale -2-",
      "fonte": "Il Sole 24 ORE",
      "dominio": "en.ilsole24ore.com",
@@ -682,9 +727,9 @@
     {
      "titolo": "Agricoltura: Coldiretti, il 10 protesta contro ok Ue a nuovo cibo artificiale",
      "fonte": "Il Sole 24 ORE",
-     "dominio": "en.ilsole24ore.com",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsai1mbnJrYmZTUnYxdkNsSmpSd0Z2NTFpeG01OUVpeDc1bERhZ0l5NGdxV0pDWW9FbElZV2hQdF9ES2ZLRjF1bUxMRENlTXJSMUUyRllieGRxdTA3aTYweTFfRjBkc0pydno5Mw?oc=5",
-     "quando": "2026-12-07T13:12:17+01:00",
+     "dominio": "ilsole24ore.com",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yS2pNTVFIdm9NdFVsbm51YXdDSFRDZW9NTm1OUXVPb2Vhb1dyNHFERjhIWUxuQzM4N0RMSThEMnhrOFNXWFRDZm5XRjJIS1BVNzJGd1YwSXd6Tk91ZUNadWNBX0VWYmZ4ZnJ1TTdR?oc=5",
+     "quando": "2026-12-07T13:06:34+01:00",
      "lingua_ricerca": "it",
      "gruppo": "Giornali"
     },
@@ -692,7 +737,7 @@
      "titolo": "ICE, Filiera Italia e Coldiretti in Giappone: più dialogo e meno barriere agroalimentari",
      "fonte": "la Repubblica",
      "dominio": "finanza.repubblica.it",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNGFCMzRhR1VMVThVYWFrNlJUcGpuaUFTeFJZQ09TWkxwWHJsSFhqVGJzQkJ3WXMzMGR4T2VGVkVfb0xETkQtSHZ5Yy1VSUt2NXctUUVOalRBNEJXVm1zZ2t4dkFtT3Y3UXZXMVFjY0xsdDhhMEMyWlViSFZhSDVpV2tMc00xald2UjJUcVJlVHM1d2pFMUFUdi1Pb2lBSl9aRlFFbmNjVV9CZkRPUGtFQ0dzQndiTG4xbE1halVHdkNYcmZyeTFxSzk2WmE5eE5aWWdoaWpWUUQ1Zw?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdXlET3FKSmdpaVBTYWVQcU1FQmhZdmczUEkzN21XeVBsWlUxWHBPczBXQjBUYzJtYXZNT1J0dnBvaHBVM2lVckE3T0g3Z1ZZOHYyXzk2UXpSUGN1WDlreEdNUFlNSkFqUWtQVE5ya3U1NnI4RVBCRl96dG9NZkhVQ2hscEdMeEZqOGhUbzVsWXlYX1lsbFlQNld3N3B6anQ0MGQwbldMR01aNjFNdFRCMDZBZjJ5RHJEbFFkOUNnRll4VzdtMUJZZFNFN0RZSXdiSW94OVVvbmxqWlE?oc=5",
      "quando": "2026-12-07T12:18:00+01:00",
      "lingua_ricerca": "it",
      "gruppo": "Giornali"
@@ -705,6 +750,60 @@
      "quando": "2026-12-06T19:03:00+01:00",
      "lingua_ricerca": "it",
      "gruppo": "Giornali"
+    },
+    {
+     "titolo": "Fiera Natale, a Cagliari al via la 44ª edizione: «In vetrina artigianato e agroalimentare»",
+     "fonte": "L'Unione Sarda",
+     "dominio": "unionesarda.it",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOElSQ3Fhc2JtMER5UGpZdndDdmxBNmtkcExiTldJOUZKcHNWWEtRMHZmeThMcnZYNHMzZlE0MHR0TmZISm1vN2FVNk5fb3c3a3ZELXFvbkoyS2JmYlRfMHJwWV8tVVM0eWJoNTBTYmdhaWg1Q3VjbDM5ZnpJY0t2ZmpiYnlaWVBBNTI1M2EzTkQ0ZjZ6UUlrUlk0aUtVWHFTNy1GVFNCZkc3MXJrME9FbVZwbWdxdTY2MkN3S1RJU0VPMGR5TS1ENW8tU05JbXpKVko3eE1WSVlfX1QwS2xhUGZ0ONIB6wFBVV95cUxOZHJHTkQ3dlRkLUhBY1d3bFR4N19jdUNPWjMyZlZRbmxTR3hpTnVHTVVBWDA4TF80TWUxbkhxSUZGR2NQMUtzSzFLcERIdmZBMEQtcmxNbDdodDVOa2RyckxES21FcV90dHh0amZsNmZ1bGVpWTc5QTJvMHhfTk9GQVo5TVNnb0RmRU5mWFoxYXJhclpkODNXUDA1YkJUejFacjZwSTF5OFlwZVBoSXN2Slg5UEN4c25QVkVIWlo2QjJtNnRQVEstRzdIRXNoeFVUdldTbFRCLS1LU2R4MEpUUEF2Nnd1T2JDX0Rv?oc=5",
+     "quando": "2026-12-07T15:48:43+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Immacolata: Coldiretti, ponte dell’8 dicembre per 28 mln di italiani tra vacanze e riposo",
+     "fonte": "Agricolae",
+     "dominio": "agricolae.eu",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMUg1bVZkaWdEUlV2WEZaa043Zm0tTERScmFqQ215ZTk1NTh4eFh0RFp5YXhJQU5YOWNCWVRaeEdIUGpJdkZNUmIwRnRZMi1yaEVNeFZKb1FvWnJzd3hoc1I1WGNHX1JrNGZueTJWc2daaWNrVEVfZWNibzFpX29HOVNkZ0xFeTQ0TjlzYXJBbjlEUTJTVW85ZEZRNEotVFFMbUhiMnlxOHQyQ2Qx?oc=5",
+     "quando": "2026-12-07T15:19:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Stampa specializzata"
+    },
+    {
+     "titolo": "Vino & inclusione, un Natale speciale: il progetto di Cantina Tollo con i giovani di “Sos Autismo”",
+     "fonte": "WineNews",
+     "dominio": "winenews.it",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVUx1NnVYVVN6Um5lLTdMQUxaaVhlLU9kTklpOW1rZDFPRmlfbVF5WkZQaXh5eExjZkRFNWxlN0NqdmVpQk5LYjVtZ2NLeXhjb3lZeVBwMVJNa2pzODd3OU1nYTRoUVNzakQ0S3Bwd05YMTZOUHNCYkd3b3NDdnp1ZFdyZVhfV2FkdWQ0cmtUbHFfUnY0ekMxSl9CLWhmcWIzdEhhZmNDM0NQTnVzVWZRcFZwZmdsREo2MjYteWlfdWk?oc=5",
+     "quando": "2026-12-07T15:00:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Stampa specializzata"
+    },
+    {
+     "titolo": "Dall'oceano ai campi: viaggio nella filiera dei biostimolanti a base di kelp",
+     "fonte": "AgroNotizie",
+     "dominio": "agronotizie.imagelinenetwork.com",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRlNPc2M1bkJXUXdjMkNDVGZNd3UydWlBR1MzWngxcmtZNENaTmpCNWpjSkpJQWhSSW5wNGhlU185ZUhTbkNPZmJUWmdjczhlbWhxREdVZnBYbmFmRS1yNDVfU0I5SUZCQjdEeEp2aTVfMTMwbW9zMTl1V3d4UlE4NmdtbU1tWFM1NDJVQXM0MmhnTUREbzNWenBHR1ZhOWdtZEtHdnd6OUJGTllIVnRkMkYzZTJqT3ZHVl9aVGFHWEFqRXM2UUFpMjJlTVMtVUo2dUZod0ltZTUyQXFHbWs4eXpNZw?oc=5",
+     "quando": "2026-12-07T14:53:35+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Stampa specializzata"
+    },
+    {
+     "titolo": "Produzione di olio d'oliva nell'UE: un avvio di campagna 2026/27 all'insegna della prudenza",
+     "fonte": "TeatroNaturale.it",
+     "dominio": "teatronaturale.it",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOOUZiWXBxN0k5QkxnV0c5aFViVDdrYTBKYlZpNU5ZaUtTVGFmZFJ2MEFpUDVJejRvazhESHFmRldvUnNGUU1ITWRFMXNXM2ZMQ0hzMTV1SE1CUEFkRDJBTVRjODBhUDI5Z0I3UkZtUllqb2c2TmhWcFhmcVJCWVgxZGJLN0xibWNnNDRzSjUwR1lUcllVT3dGeHFqcUc4OWo0ZWR1R0dWcW1WUl9yd3BTNmJYcnR0UkZyYjRieW1RTTIyU2c2ZEZ1TXd0Zk5IU1MxbEpnYmI3ZnROcnZYaVVtZ0RVZWZ6WDh2NV90dWxpeUJ5aXplTjJnN213?oc=5",
+     "quando": "2026-12-07T13:30:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Stampa specializzata"
+    },
+    {
+     "titolo": "Il Sassicaia 2023 della Tenuta San Guido è l’unico vino italiano premiato da tutte le guide",
+     "fonte": "WineNews",
+     "dominio": "winenews.it",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTDBmNkYyVkxOR3FPUWdwZDFKUnNodDVzcFRBWWxtOGlJQVdpRWgxU1FiVDVPR21KVk9SQ3h5d3pQXy1KWS1MemZCcmNoSmg2eDRUWXh4NmNWVXpjR2FKc2EyR3Q2UWdXWXdEMENMaDlNZ3g4M2x0TkhEanpybTJGMU1pSUNLUG9MMDdQNXJINVBldk9UcUQ5TmtWaXc4RVVtTmJpaUVQc1NhZlNwRkhsSllJTzVhbXBHcHlfQktn?oc=5",
+     "quando": "2026-12-07T13:17:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Stampa specializzata"
     },
     {
      "titolo": "Prezzi alimentari in calo a novembre: giù oli vegetali e zucchero, cresce il latte",
@@ -795,33 +894,6 @@
      "quando": "2026-12-07T09:44:49+01:00",
      "lingua_ricerca": "it",
      "gruppo": "Stampa specializzata"
-    },
-    {
-     "titolo": "Olio d'oliva. Confagricoltura Bari-BAT approva il Piano straordinario da 25 milioni della Regione Puglia",
-     "fonte": "Agricultura.it",
-     "dominio": "agricultura.it",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUE5uQkhLcHQ0VWkzRjBrSXZ6a2FxWkdpYlR0eFdONkZFUG5ZR3RrUmlsLW1vRklKZTJDZHlLaWZkM3E2em5WUHY4MklYSXhlSENqS2o2d0t6NlhNYXBqZEs2eUtyYk5XRnd5U3pBZFd5WFBfSnFBWDZva3E0WXAxZm4yQnpFLVNDcFFnLUljNzU4eEFjMldsRzlwdm1idmhPclpDOUxyazVHejNnNzh1Y0lJaHFkeERuZTVqN2NRalQ5WWpabGN6b2x2bjVLajdIN01yYW9JcVo?oc=5",
-     "quando": "2026-12-07T09:38:35+01:00",
-     "lingua_ricerca": "it",
-     "gruppo": "Stampa specializzata"
-    },
-    {
-     "titolo": "I sette giorni ‘agricoli’ della Camera. Tutti gli appuntamenti",
-     "fonte": "Agricolae",
-     "dominio": "agricolae.eu",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQkVnYnFsWF9aeU9GOV9YeV9VUXhhT2htb2dNeklXeHhMaUtNRGd2d3lydEJMbm9fU1NpQms2QVduZ3J2QWdIZ1h5YnAzY1RKaHljUlM0NkxLWXA4SFZvZkYweUpVX2tGbHpOSHRpa0tMWUYxcmljSWtJTzhDS3hpWVUzYUFRT0ItZnd4MzZB?oc=5",
-     "quando": "2026-12-07T08:36:00+01:00",
-     "lingua_ricerca": "it",
-     "gruppo": "Stampa specializzata"
-    },
-    {
-     "titolo": "Castanea Expo torna a Firenze, riflettori sulla filiera del castagno",
-     "fonte": "Italiafruit News",
-     "dominio": "italiafruit.net",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaWVKWUxpOVJWZ3NvWmVmNWw2YkJJeTVucXVOci01QjF4ZHBQZDF2RVMtS3NsRVZENnRidGxEWElGMXdsalpVSUl1ZVp0SXhNSG5TM2pyVHVZZ1VBVmdOdzBPR1pyaFFKMzA2b1N2b3E5eDd1NjdMSXoxYkx0d01INHR2TDBXZEh2LXluVEk1ZFVJb00tWmFnbnZ6bw?oc=5",
-     "quando": "2026-12-07T00:00:00+01:00",
-     "lingua_ricerca": "it",
-     "gruppo": "Stampa specializzata"
     }
    ]
   },
@@ -835,27 +907,27 @@
    ],
    "articoli": [
     {
-     "titolo": "La Dow ha scaricato quantità record di tossine potenzialmente cancerogene nell’aria e nel fiume Mississippi",
+     "titolo": "Aziende di allevamento del salmone in Scozia accusate di usare “tattiche da bullo” legali",
      "fonte": "The Guardian",
      "dominio": "theguardian.com",
-     "link": "https://www.theguardian.com/environment/2026/dec/07/dow-chemical-cancer-causing-toxins-mississippi-river-louisiana",
-     "quando": "2026-12-07T13:00:24+01:00",
-     "sommario": "Le indagini rilevano che tonnellate di una sostanza chimica utilizzata nella produzione della plastica sono state rilasciate a monte da dove circa un milione di abitanti della Louisiana prendono l'acqua potabile. Uno stabilimento della Dow Chemical fuori New Orleans ha rilasciato illegalmente più di 40 tonnellate di una sostanza chimica tossica chiamata 1,4-diossano nell'aria e nel fiume Mississippi nel 2024...",
+     "link": "https://www.theguardian.com/environment/2026/dec/07/salmon-fish-farming-multinationals-scotland-accused-using-legal-bullyboy-tactics",
+     "quando": "2026-12-07T16:00:26+01:00",
+     "sommario": "I tentativi di Mowi e Bakkafrost di bandire due attivisti dai loro siti criticati come un nuovo minimo da parte di \"un'industria spudorata\" Le multinazionali dell'allevamento ittico in Scozia sono state accusate di usare \"tattiche da bullo\" per impedire a due attivisti per i diritti degli animali di scoprire salmoni malati e feriti. Mowi e Bakkafrost, che...",
      "gruppo": "Europa",
      "tradotto": true,
-     "titolo_originale": "Dow dumped record amount of likely cancer-causing toxin into air and Mississippi River",
+     "titolo_originale": "Salmon-farming firms in Scotland accused of using legal ‘bullyboy tactics’",
      "lingua": "en"
     },
     {
-     "titolo": "Minacce di morte, disinformazione e negazione: l’attacco globale all’educazione sessuale",
+     "titolo": "Aspetto un bambino quest'estate. È sbagliato, vista la crisi climatica? | Jess Harwood",
      "fonte": "The Guardian",
      "dominio": "theguardian.com",
-     "link": "https://www.theguardian.com/global-development/2026/dec/07/anti-sex-education-rights-attack-comprehensive-sexuality-education",
-     "quando": "2026-12-07T12:00:22+01:00",
-     "sommario": "L'educazione alla salute sessuale nelle scuole di tutto il mondo è in pericolo, poiché gruppi religiosi e politici di destra intensificano gli sforzi per chiudere i programmi. Doveva essere una settimana rilassata per gli scolari dei Paesi Bassi per conoscere le relazioni, i sentimenti e i corpi. Invece, è diventato un luogo pieno di odio...",
+     "link": "https://www.theguardian.com/commentisfree/2026/dec/07/expecting-a-baby-in-a-climate-crisis-jess-harwood",
+     "quando": "2026-12-07T15:00:26+01:00",
+     "sommario": "Piuttosto che disperarmi, ho cercato un po’ di saggezza negli altri. Niente mi fa sentire più arrabbiato nei confronti di chi è al potere e guida la crisi climatica più del caldo estremo. Durante l’ultima ondata di caldo, ho avuto caldo, sono irritabile e sono anche incinta. Le temperature corporee più elevate e i pericoli delle ondate di caldo durante la gravidanza non sono uno scherzo. Questo…",
      "gruppo": "Europa",
      "tradotto": true,
-     "titolo_originale": "Death threats, disinformation and denial: the global attack on sex education",
+     "titolo_originale": "I'm expecting a baby this summer. Is that wrong, given the climate crisis? | Jess Harwood",
      "lingua": "en"
     },
     {
@@ -883,15 +955,37 @@
      "lingua": "en"
     },
     {
+     "titolo": "Annunci sull'istruzione: Lecornu promette 60.000 posti in più nell'istruzione superiore",
+     "fonte": "La Croix",
+     "dominio": "la-croix.com",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPc3NBc2ExaHJMcDVsMTh1a1pqUWxLN2gxZ0dDYlN6OHhlbEI4MWppOEpUb0dSQTRMYk9CakRCZVUwVFp5dzJzMDJmaXZrTlFrcUNtX3ZwSFRiTWpuTmxVRnZEcmJBQXA2c0Fzdno2WFo1bkhoNGdfYkRYV2VwSEVVeHY5VFR0ekJYcm5QaEhZT1BwNkttazJZNTRjYlNZQnZRSlFETURaWW5SUmpkWlQ0NklrTGFGQU4zSXo3SnRuaGYzUmJTeU9ySWZScw?oc=5",
+     "quando": "2026-12-07T15:52:43+01:00",
+     "gruppo": "Europa",
+     "tradotto": true,
+     "titolo_originale": "Annonces sur l’éducation : Lecornu promet 60 000 places de plus dans l’enseignement supérieur",
+     "lingua": "fr"
+    },
+    {
      "titolo": "Arabia Saudita. L’attacco degli Houthi all’iconica torre di Riyadh mette in imbarazzo le autorità",
      "fonte": "Courrier international",
      "dominio": "courrierinternational.com",
      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWi10X2MySkpSeFhCTzVwYTVITmxGRDJHRGwzSXdwbGp4MmdmbWlLY0xmT3JfajNoWXU4MFoyWHVhSldfVHJkWVFGZEEtZlNJMmFjZ3ZwSXgtemdueEZGXzNMZGxJNGlBLTBJTGJJVnpiYURyZm0yVDVLa2ZFUEYyRkpEcHUyMWM5eTJsNUVlX1hYRHNjVHN3WmNMYkNzSzcwYTk4dUkzY0pUSHRRTVdIdE5DSzlZaXN5amdZNXAzR1I5RTBsZFNYblVQM3BrZGRoNmpZU0NoY2Vld1E2dGRPM3lYSTNEdw?oc=5",
-     "quando": "2026-12-07T13:17:44+01:00",
+     "quando": "2026-12-07T13:17:43+01:00",
      "gruppo": "Europa",
      "tradotto": true,
      "titolo_originale": "Arabie saoudite. L’attaque houthiste contre une tour emblématique de Riyad embarrasse les autorités",
      "lingua": "fr"
+    },
+    {
+     "titolo": "I progetti per campi da tennis coperti a Inverness suscitano preoccupazioni",
+     "fonte": "BBC",
+     "dominio": "bbc.com",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZSG03bENjSEFULXpnNWE1OVo0RHJ0NzlFbEkwa3JxQzZYRmZZMG9wUU96Tkl5cmhhRmRSb1NTVVlCWXNXc0FFLUV6cEloc3A5eV9WWTM0RFdYSEU?oc=5",
+     "quando": "2026-12-07T12:55:17+01:00",
+     "gruppo": "Europa",
+     "tradotto": true,
+     "titolo_originale": "Plans for covered tennis courts in Inverness spark concerns",
+     "lingua": "en"
     },
     {
      "titolo": "Elezioni presidenziali 2027: attenzione, rivelazioni!",
@@ -902,17 +996,6 @@
      "gruppo": "Europa",
      "tradotto": true,
      "titolo_originale": "Présidentielle 2027 : attention, révélations !",
-     "lingua": "fr"
-    },
-    {
-     "titolo": "Israele: l’audace scommessa di Gadi Eisenkot di detronizzare Netanyahu",
-     "fonte": "La Croix",
-     "dominio": "la-croix.com",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWXlFOHBCVzVnZUZOMllldmRhdHdENUgyVU5sT1A2Tm1OeTdpMTduOGtKeWhNTjlYWXNhWGVnaVpDOEFEd184aHNEX25PU0JkN2w2SFMwUWd2UEpOUWp6T3VjUlhqQlpRdzZRUUd6QjYtNWF4WGZjc3IyeEgwaTFOcTZxWU5OSURyNlktX05yS29WTFk1RUhjUVRSYW55c0kyc2RMWFp3SGF4bHdDczJ3M0NvSkw?oc=5",
-     "quando": "2026-12-07T12:09:09+01:00",
-     "gruppo": "Europa",
-     "tradotto": true,
-     "titolo_originale": "Israël : le pari audacieux de Gadi Eizenkot pour détrôner Netanyahou",
      "lingua": "fr"
     },
     {
@@ -949,6 +1032,18 @@
      "lingua": "es"
     },
     {
+     "titolo": "Le nazioni accantonano lo storico accordo sul clima e riavviano i colloqui “dal punto di partenza”",
+     "fonte": "Mongabay",
+     "dominio": "news.mongabay.com",
+     "link": "https://news.mongabay.com/2026/12/nations-shelve-landmark-shipping-climate-deal-and-restart-talks-at-square-one/",
+     "quando": "2026-12-07T15:54:27+01:00",
+     "sommario": "LONDON — In April 2025, the world’s nations voted to approve a scheme to gradually reduce ships’ carbon dioxide emissions, reaching net-zero by around 2050. The approved text, called the net-zero framework, was set to be formally adopted later that year, requiring either consensus or a two-thirds majority vote. Ma un…",
+     "gruppo": "Resto del mondo",
+     "tradotto": true,
+     "titolo_originale": "Nations shelve landmark shipping climate deal and restart talks ‘at square one’",
+     "lingua": "en"
+    },
+    {
      "titolo": "Foto: Migliaia di piccoli incendi peggiorano la nebbia invernale in Nepal",
      "fonte": "Mongabay",
      "dominio": "news.mongabay.com",
@@ -958,18 +1053,6 @@
      "gruppo": "Resto del mondo",
      "tradotto": true,
      "titolo_originale": "Photos: Thousands of small fires worsen winter fog in Nepal",
-     "lingua": "en"
-    },
-    {
-     "titolo": "Il primo baby condor tracciato tramite GPS",
-     "fonte": "Mongabay",
-     "dominio": "news.mongabay.com",
-     "link": "https://news.mongabay.com/short-article/2026/12/first-gps-tracked-baby-condor/",
-     "quando": "2026-12-07T12:49:44+01:00",
-     "sommario": "Un pulcino di condor andino che i ricercatori hanno chiamato Uchuy è diventato il primo condor selvatico in Perù a ricevere un trasmettitore GPS satellitare mentre era ancora nel suo nido. Il dispositivo di localizzazione rivelerà quando prenderà il suo primo volo, dove viaggerà e le minacce che dovrà affrontare mentre impara a sopravvivere. I ricercatori dicono di sperare",
-     "gruppo": "Resto del mondo",
-     "tradotto": true,
-     "titolo_originale": "First GPS-tracked baby condor",
      "lingua": "en"
     },
     {
@@ -1020,25 +1103,25 @@
      "lingua": ""
     },
     {
-     "titolo": "Il portavoce dell’NCP (SP), Anish Gawande, si dimette per il sostegno del partito al disegno di legge sulla delimitazione",
+     "titolo": "Le ambizioni energetiche dell’India: sostituire l’idrogeno “grigio” con l’idrogeno “verde”.",
      "fonte": "Scroll.in",
      "dominio": "scroll.in",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOalFkUzBiOGdPODVJR0ZUc29Va1lYRlVkaXduVzFDazZmSnQ0aEtjMTFGMWdGRnhPb0FLRHRVamYtanZsUmZHaTBSRnpDOEgzazFVbXQ1ZUFmMGItV2pXczFXNnVNY29SeUxleTU3Vms0NWUxOTBtdTl4em5fMkM4SENVZXlJWm1PQWxrNGllTDRDeWh5cDRETllTRXJFRnBpOHp3MGlUdm9VeW50OE9mYUVvRWxLa0nSAbwBQVVfeXFMTlF5TEUzNE91ZEdCa00tMnJZblpxMnp0YUNhU284enlrdGo2SzRyZlVnYUhiZFBUNHg2ZzNJWVAyNTlMNzZoU0FoRUVpSVpiamRKQjF6ekJjTEo4QlBjQUVIdlVQXzVnUUNyakJEdkUxU3djTDlWM0RSRTcwcXVvV3pTZmNLaHM3d180el9YdVFCSVNpeUVNVnBiNHFKZS11OUpmSlNhMmFqandxMmppbm5jN2ZEX3BiQkxqLVM?oc=5",
-     "quando": "2026-12-07T14:06:00+01:00",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTWZTYVU1ZU1lS3dBeDNDSjhsLTFmcWlOYzFqZmlUd0tkWURpalNNaUlNUXNpU1V4WjRTRnJ0TmZWNDRRLTVPNFVIdW8xOG5EUFlIM0NmbjhfQ2JyaGhvWngxZmxjUEFxZFVIdXRDaWRRekQ4UWZHeTY3ZUVIcHRLTE4zVmtBVFd1OEt0LUlZNHdqbER4S0htT0pqSlk1NWF5c2fSAacBQVVfeXFMTmZkTklyU0czOVY0NzhFZUJYMnJlSVpXR2pCcWp2NS1Sd3h5Zi1ROWpDcnBGWExySDRpU0JGWHVHeDFZSENpdFpSUlduQjVpS1oybU5iYUJyX21YcTFvWGpmeXZ3c19hM2J0RDdUbnV5dGJTTGZjU01XSkc1dnNaZTl4ck82a1FKbGljNHB6X0dWSF9iWEJIM3ZpOGs3YWNhaHBfZWJlOG8?oc=5",
+     "quando": "2026-12-07T15:00:00+01:00",
      "gruppo": "Resto del mondo",
      "tradotto": true,
-     "titolo_originale": "NCP (SP) Spokesperson Anish Gawande resigns over party’s support for delimitation bill",
+     "titolo_originale": "India’s energy ambitions: Swapping ‘grey’ hydrogen with ‘green’ hydrogen",
      "lingua": "en"
     },
     {
-     "titolo": "Il regista di documentari muore nel carcere di Lucknow dopo oltre un anno di detenzione sotto l'UAPA",
+     "titolo": "Rush Hour: Anish Gawande lascia l'NCP (SP), il regista prenotato dall'UAPA muore in custodia e altro",
      "fonte": "Scroll.in",
      "dominio": "scroll.in",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNalJ6Ul9XV05oN1JFN19nMzhSMHJOMDNIVm5tV3hkWmdVY1BMQVE4aTEwekpMUFJycFNyTTZLZmdyZDlpempFYjNKRXFaRUllRDJzN2ZuWFNaMTZoY1JTSG9WMC0yNUVjT29KdnNrUUtPaDVvbmhRRmRYR0dQRFhSc1Z3VmtwQUgxSUx1VG1KWU9XZlRDcWZRLU8xYlRjc3Fob1JDa0NydGNzd1I4WlJLSGdURlpKekU30gG-AUFVX3lxTFBjMGFYWnZfRy0yYWZ3cjJlZldqbDB2UW5PaW00Yy1QeXlqNURpWTBvcHBxZzFpZ0U4OEl6ZktSMElER2E4NlJITWluUWpGa01KN0xYWk1IbzllNG9DRFBVemFuLS10eUtKMnMzUWU1cGVwU3lOYzc4U1ROZzZsTXhNTEJoUm55akVMOWV1MGE3eFpTUUJ0c0hsTUVWSkFHQS1nZHFtV3VoMXFmekdxc1Q3dGRubUtLR0MybWhPWEE?oc=5",
-     "quando": "2026-12-07T13:51:00+01:00",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQck02eWprX0lnM1hIM3NUVlJIeVJtcXBWQXkyTzN2Sl9qTzFLY2JxUnA1c01TMENDV3U3emg1ZFI2TGhpU2xCTVdRVExDenNXbFJDODdPakl1UktGN0IweWg1ZzEzMjl5b0dGNXhjemk1MDNsZjEwbGtaNV8wb25NN2hJdzQ1NjFjLThkRS1CSHNuMld2U05SQ3VDazR6OWFOMW9KNThqRnFyVGJKRExQX1Nxb19KQVhCMEE?oc=5",
+     "quando": "2026-12-07T14:36:00+01:00",
      "gruppo": "Resto del mondo",
      "tradotto": true,
-     "titolo_originale": "Documentary filmmaker dies in Lucknow jail after over a year in detention under UAPA",
+     "titolo_originale": "Rush Hour: Anish Gawande quits NCP(SP), filmmaker booked under UAPA dies in custody & more",
      "lingua": "en"
     },
     {
@@ -1046,7 +1129,7 @@
      "fonte": "Al Jazeera",
      "dominio": "aljazeera.com",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSFhSTUM5MlNLSUpUajdieDhWbDRHa2x1VGNXVS14dFhINTYyaGp5bFQ4S2RwcE9WTllWQVY2T3BFYWRBSkdfaXl2MmJFOGJwQ3RZeGswUDIyTFNKdmVVLXJTSWdobXpCWWp0NWpmT3JHR05VLVNnS09aczN6Qk9wVkdDX3kweE1JYzVRSVZaQVlScU9ZQVZmaHk2cUU2NW9XSmVYQW9lOExHQdIBrwFBVV95cUxOOGtnWVh0VTFMdVhyczNjdkxZYld1Sk5nZkdydzVhZnRKckZsbnMzYkNSNzdDQ1FRNEVndlRhekxoajBvLWM4YWpVRVBuZmdDWnlRRzR2RE8tcGI5ZHFyX19seXl5VmtkMTU5VkhpOTh1SldxRDhZdldJNGFqaWFXRjdNcWpBUWVXbm9fLTRIYmZlbVFPdVBEd3BVTHlEcUg4eHBHZzQ1bjJuS05CTWpR?oc=5",
-     "quando": "2026-12-07T12:53:56+01:00",
+     "quando": "2026-12-07T12:56:45+01:00",
      "gruppo": "Resto del mondo",
      "tradotto": true,
      "titolo_originale": "North Korea turns to crowdfunding to finance warship construction",
@@ -1057,10 +1140,22 @@
      "fonte": "Al Jazeera",
      "dominio": "aljazeera.com",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN2xPS29QZUY2bTUtZkp5ZGF3YXAxSEc1THVkWlp1ODdHYkdfMUg3bDIxcW4zc2RoMVJVbmh0UGlUdERmZ2xDa3ZkMVJHZjhzOGJEdDM2aEVQWnNHSmRPMElqU0xiNi15dTNtTGJyRkxSY3hWYlVYaVlUcFBwcE01UmZNTXhLTjVUd09HWGJ3VmcwTl8xOU9LT0p4Ml9LYm1OcHpieGpjRzFUUDZJaFNxYVVrSdIBuAFBVV95cUxPYTF6RTUyeDlKVGdublYzZWM3Yk9OZWpjODR4RWtVRDBSZ0d3bVRhQ2NHdDNqbkVjWFFrWFZTTVhPOGpBSmZraG9FVjBNLThYREkweVVJY2UwYTNXREZZdWZJNV81cWM1dzl5RXRiclQtNGt4eEtTOUNGV2hJVV9QbnZPZjlUR2YyY0FKQWpha3lNaHlPeXVmam1tR2d4YWZDZ0ExNWJ1bnRGdWNlRHBoUTBEMWJ6bzFS?oc=5",
-     "quando": "2026-12-07T11:39:08+01:00",
+     "quando": "2026-12-07T11:41:24+01:00",
      "gruppo": "Resto del mondo",
      "tradotto": true,
      "titolo_originale": "Thailand PM Anutin Charnvirakul faces no-confidence debate in parliament",
+     "lingua": "en"
+    },
+    {
+     "titolo": "Il cambiamento climatico ha giocato i dadi per un El Niño record",
+     "fonte": "Yale E360",
+     "dominio": "e360.yale.edu",
+     "link": "https://e360.yale.edu/digest/record-2026-el-nino",
+     "quando": "2026-12-07T14:32:00+01:00",
+     "sommario": "Il potente El Niño attualmente in corso è il più forte mai registrato, secondo l’agenzia meteorologica delle Nazioni Unite. Gli scienziati scoprono che il fenomeno climatico è stato reso significativamente più forte dal riscaldamento. Maggiori informazioni su E360 →",
+     "gruppo": "Stati Uniti",
+     "tradotto": true,
+     "titolo_originale": "Climate Change Has Loaded the Dice for a Record El Niño",
      "lingua": "en"
     },
     {
@@ -1107,18 +1202,6 @@
      "gruppo": "Stati Uniti",
      "tradotto": true,
      "titolo_originale": "Residents say Illinois has a literal hole in a plan to bury 90 million tons of CO2",
-     "lingua": "en"
-    },
-    {
-     "titolo": "Le interruzioni di corrente per evitare incendi sono in aumento, ma pochi stati richiedono ai servizi pubblici di segnalarle",
-     "fonte": "High Country News",
-     "dominio": "hcn.org",
-     "link": "https://www.hcn.org/issues/58-12/power-outages-to-avoid-wildfires-are-increasing-but-few-states-require-utilities-to-report-them/",
-     "quando": "2026-12-07T10:00:00+01:00",
-     "sommario": "È difficile valutare l’efficacia dello sforzo senza dati.",
-     "gruppo": "Stati Uniti",
-     "tradotto": true,
-     "titolo_originale": "Power outages to avoid wildfires are increasing, but few states require utilities to report them",
      "lingua": "en"
     }
    ],
