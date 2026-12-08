@@ -65,7 +65,14 @@ jobs:
 
       - name: Prepara il report
         if: steps.orario.outputs.parti == 'si'
-        run: python rassegna.py
+        # se Google News rifiuta tutte le ricerche (succede ai server di
+        # GitHub, condivisi con molti altri), aspetta 10 minuti e riprova
+        run: |
+          for tentativo in 1 2 3; do
+            python rassegna.py && exit 0
+            [ "$tentativo" -lt 3 ] && { echo "Ricerche non riuscite: riprovo tra 10 minuti"; sleep 600; }
+          done
+          exit 1
         env:
           DEEPL_KEY: ${{ secrets.DEEPL_KEY }}   # facoltativo
 

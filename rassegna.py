@@ -46,7 +46,10 @@ def url_google_news(query: str, ore: int, lingua: str, paese: str) -> str:
 
 
 def scarica(url: str, tentativi: int = 3) -> bytes:
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (rassegna-stampa)"})
+    req = urllib.request.Request(url, headers={
+        "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+                      "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "Accept-Language": "it-IT,it;q=0.9,en;q=0.8"})
     for i in range(tentativi):
         try:
             with urllib.request.urlopen(req, timeout=30) as r:
