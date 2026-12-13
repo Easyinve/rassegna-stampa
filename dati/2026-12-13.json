@@ -1,0 +1,744 @@
+{
+ "generato": "2026-12-13T17:28+01:00",
+ "temi": [
+  {
+   "nome": "Ponte sullo Stretto",
+   "ore": 48,
+   "gruppi": [
+    "Giornali",
+    "Giornali locali",
+    "Stampa specializzata"
+   ],
+   "articoli": [
+    {
+     "titolo": "Ponte sullo Stretto, scoppia il caso politico sulle intercettazioni di De Gennaro. Salvini: «Mi avrebbe chiamato",
+     "fonte": "Open",
+     "dominio": "open.online",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN05OaDhHSkNCQ1NMbThTUC00U2ZIUDB0UDJBeXFhN2ZSeWVQQnhCR3F2VEhHSEl4Wnp0b0RmdFYtUnRxUDVLY2lkVGxTMGpPd3BzTXd5Mzc2d2lReF9FWmhaTjRLU3hIR2Nua2JldzBXTXh3R0RQckU3OWY3Y3RtTjBZUG9STURZTmY2SURJcF9qdDZ2NXI4V0JBNjNQVGZCd1N2bw?oc=5",
+     "quando": "2026-12-13T09:50:45+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali"
+    },
+    {
+     "titolo": "Incredibile, adesso il Pd specula persino sugli incidenti stradali: dopo l’ennesima morte sulla SS106 attacca Meloni per il Ponte sullo Stretto",
+     "fonte": "StrettoWeb",
+     "dominio": "strettoweb.com",
+     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNYVEtM094NGxsbzYzb3lnamNvTV9iVDFjdnBrWmFzazR5TU9Hc3p0Wjl2OHczOGRMTXVQRWFvZTBSSkRHTU5WNmxhQl9oUm5rdkc3UjNzWEN5SFM4VG1HSFVRc2lKZHJsQWpSbjg5VnBlakdlQzloNktmeFdXb2J4V0N2dXJLUF9iRWVtVVRNU09LNGdqU1hUekhURUx3ZzBFSzc5WHJhM2tITkJlaERlYXByeXc4U01jRjR1b01jWU0tTW56cUFvdndUZWNOSExzUE9saHFveW9SYl95UlNsY0pGMUxROXFkbDBtdUFxcXVuV3N4MW5iVTJYXy1sVWppT3pQSWpQZzcxXzc1c0pJaVl30gGXAkFVX3lxTE5QZkw5d09mY0h1dkJ6VUVxN01tWHdwdHYwc0xQNVIxSThzOVlraGpsMWRoMFpMZmhpTkhNcXJmbUczQW5fTFliSXFWczczUDlDMTkxVm5BYzRqSGp6VmtMa3FCTS1DNVVlR2RlYm5kZVhGeXJ0RTRaTWtUdnktS3hWMXQxWmNIOVVibFg4eUtUUTR5bENKZ0psanNHOWFETlplMnhOZTRXTGZnQVdXSldQYUVmWkk5RzBmR1VIWVFHQzBrazV3U3NGM3BkWXNpbTlybU10YkI0dThTY2h1R0JjVHVVVTc1MXFmWU5sTFhzZDIyMXFzNFg2czd4ZVRoS0J6WEJZMTRMNUV1ZGU2b1Jya1k0S255RQ?oc=5",
+     "quando": "2026-12-13T11:34:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Ponte sullo Stretto, i retroscena nelle carte di De Gennaro. Le nomine e i timori per le indagini antimafia: «La sinistra ha la carta dei giudici»",
+     "fonte": "Corriere della Calabria",
+     "dominio": "corrieredellacalabria.it",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRllESWlrU2xvcWZVMGFkNlAtUWozX3RHZ3RYZk5TcF9XYTFaYzhCWmVwOERnYVZkQzkyQ1ZMXzkxbXRGSzljX2NCREdicFpHdTREMVFLZnVmWWl5WEdfdEtYUVpOdDd2N3dkTlFFU3dLWU9fMFdRdnVBV2luTnB0ZmJDMUk3ZUlvaGN1MDg0Mmd1MmpwUTJCMmh4TUZkeFBZOWVkemZuYmdwaTBHN0JCLUZSNnhiSW8?oc=5",
+     "quando": "2026-12-13T00:55:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "La Cgil scende in piazza, Landini a Cosenza: «Al Sud servono investimenti non il Ponte sullo Stretto",
+     "fonte": "Gazzetta del Sud",
+     "dominio": "cosenza.gazzettadelsud.it",
+     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPSGFEbUpYWURwcHkwclpHNS1ZakVtSVdHRms4dWtWRmhIOUhEMHhwNko3SHR5ZFpIZ3hSRG01LTdTUkRZeHNaOUR0QzhXQ3BORFV4LXRocVl4bXJScDczWkp5WTBhY2h5LVZBN2R3SWFGaGlKbHlNZDM5SVdTbmVQWGlWdVdrVTZPcWxJLU55b1NsRjFGMDRZMkhtSGE5WWhXanRER2lvYjhaajRjOGRXaWlzM242Y1hhRmtwdEtQWktaOWZQa1loTzZ3bXZ2eldVWWlOWnFmZmwxcjFHUDRTMjdxTjlCeVBHWVMyZkZsNzZ5WE8wOF95MGhEWFhkZDZ0Wmc?oc=5",
+     "quando": "2026-12-12T12:54:40+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    }
+   ]
+  },
+  {
+   "nome": "Grandi opere",
+   "ore": 24,
+   "gruppi": [
+    "Giornali",
+    "Giornali locali",
+    "Stampa specializzata"
+   ],
+   "articoli": [
+    {
+     "titolo": "Stintino: oltre 10 milioni di opere pubbliche, servizi e nuovi lavori",
+     "fonte": "L'Unione Sarda",
+     "dominio": "unionesarda.it",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaUluM0VKTGpiN2xDdUJ6MUZpcE5WZjA0cmNtaU9oNjJ0SlJ3QzMzTE0xUExtNWM5bWRqdDRvVm9XQTR6ZzlUMk1LbF9HWEZDdmxBX2FsamM2SVRraVctRXdNV0x0cVdXSTdmRU9xYUl1QkotQXNobzBoank5MTY5ZUlKSTZwc19KVFVzSUMxSU9YVWlMb3NUakJoTkhtOHVrR2VFclN0MUppMVlJa21VS3llYzYyTlRISUdhV0NUTkVRa2c3NFdCVWV6VGxSSlFJ0gHYAUFVX3lxTE90NUF2c29YMlNhWE9VellCbENoSDI4WmJSTkpyR0RkOWdlRzYzald4X3NqeF8ySThXYmw5OWVIYTA1azRDNkY2anctUzJrT0N3U18wVEFoZnAzYl92aGVjbHJYOVdMTXB2RjFGT2p2RllHWWFWSEhoWTdmSWs5ZkN1RzBFakFkVC05RkxtcGNqS09Nc2IzT01OVmVxSzloYVZyci1mME9qWXF1XzNPLS1mN3V6WExjVFRiYTU2UUhVUUFDR0EzTVg2ejRIbW5MMWFyVEJRTHl2QQ?oc=5",
+     "quando": "2026-12-13T09:38:19+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Piano triennale . Quasi 6 milioni di euro in opere pubbliche",
+     "fonte": "La Nazione",
+     "dominio": "lanazione.it",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4tR2ZRQnUwWTIwSEVQaHM5alpaRkM4NGlMQkdJbVVCeklxN19td0FGZzZwaDJ3S2lYbmFpUjhlS1pDSVJEQVFMTklncXdsenJ1VDhwekFqREV3dXRYa0ZoczRwamh6S2VHX1RhS1lmNE1aYWlIaFZpa0hXcFA?oc=5",
+     "quando": "2026-12-13T05:38:22+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    }
+   ]
+  },
+  {
+   "nome": "Università",
+   "ore": 24,
+   "gruppi": [
+    "Giornali",
+    "Giornali locali",
+    "Stampa specializzata"
+   ],
+   "articoli": [
+    {
+     "titolo": "Fondazione Ughes Regolo, ecco tutti i premiati tra superiori e università",
+     "fonte": "La Stampa",
+     "dominio": "lastampa.it",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOGZXWXduYkR0TDAxaUxsbHk2d04wc2RKTkNuQVc1NFFCUU1HTjVhbURVNEI1alVpVE5RRmVQakJWX242THBEUXJxU3RfMFFXaEt6eGxpekRFWnVUajJhQzk5Z09ob1ZCZHJzWmNLM2JQbHdHYzVxNFpaclBhSmNlLW91aEdkU0ktY254TmtKOGdvd1MtNmdvcW1fU1FDanpuSUVfaGZUVVlLX2JjZ3dHc3d2Q1ZpWDgyRk5jVzF1UWlTT0tlRll3cjg4Mk1VcFpNWDNxWQ?oc=5",
+     "quando": "2026-12-13T05:00:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali"
+    },
+    {
+     "titolo": "Il carcere ad alta sicurezza di Quarto investe sullo studio fino all’Università",
+     "fonte": "La Stampa",
+     "dominio": "lastampa.it",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYVRGaHpWVmRDR3Q5TEtNV1hKSkNsM01yMVJTempKenFoZXFlRWxKU3JMZVBmNEM3LXhSVkFVcmx2SlNJRHhXUHQ5a29iVmJsTFZoR3g2Uk5ya0tLTjJ0Q2NIcklvWkhMNmQ5UUVEMGU0elFiWFJLYV9XUWVPUWFvSndUXzhROTNmejEyNF9yYnV6bDBoZG5kOVhPNA?oc=5",
+     "quando": "2026-12-13T05:00:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali"
+    },
+    {
+     "titolo": "Tg Università - 3/11/2026",
+     "fonte": "La Gazzetta del Mezzogiorno",
+     "dominio": "lagazzettadelmezzogiorno.it",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLXN0Q0tzb1lqNHl6WUtFTVFZVWJySkU5cExrZXJDS0lGZDAzcm45WDByOXZxRUFQMXFrMm41UTdtbk1Vb1FFWEFLemhrUGl5U1NXNFJGV1lmVUZkeGpOMENiTjVKV3dqaFBEWi0xRTBMN3FtNV9ldnFhNWxIaDc5dG1GNDBWZXd3V09MM2hrQ2dYUEFWX1M4?oc=5",
+     "quando": "2026-12-13T14:15:27+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Tg Università - 8/9/2026",
+     "fonte": "La Gazzetta del Mezzogiorno",
+     "dominio": "lagazzettadelmezzogiorno.it",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTWRoWVNaZ2xQNFJoWlk3TFJDQ3QyRGplWngxQ2NfQ2tCVGdtWDl6UXFWLTdXdnRZSFRqc2U2VmxtdzNGNmlqdks0al9BQXlXWnhDQVc5Rm8wamdFMTRRc0hrUWxUb0c1YjlzYnVoa2tMTGJDS1VCMG5qLTQ2ZWFyVkNxQjZMSnZCTjlMMG4tRkwwamxFNVE?oc=5",
+     "quando": "2026-12-13T14:15:20+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "L’università entra alla Dogaia. Un incontro dedicato ai diritti",
+     "fonte": "La Nazione",
+     "dominio": "lanazione.it",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORjZXUHc4NkljVW9FczlHV2FHWjdGOHBCY25YWXZwLVc3S2JnNEt0UmdrSTh2RjJSb0d3c3VyUW16MFNwelNiTFYwSTRBSURicU5qTmJBVzJ5U19ERUJwZURSTXNfdjBKZERLdzFzMGt2Ym03UWIwRTBUUkc5WTRSZ21aUHp1S0U?oc=5",
+     "quando": "2026-12-13T06:24:02+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Università dei Sapori. Formazione e lavoro: \"Qui si coltivano i sogni dei giovani . Il futuro del settore\"",
+     "fonte": "La Nazione",
+     "dominio": "lanazione.it",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeVlmN3VnM0NoLWZraFNTSHJaUVJrTGZJZGR1aVNKaFNsWVdKaUhYcUlSRTMxYVZpOElib3lDOW9ZNXBQVTZPQ0V2Wlc2UFJqNGlHQ2M1T19kNTV4cTBlTG5RNzFzdXJHNG56RDR2dmhTN0RKLVBfckViZkstYy1KWUc0clVybzBJbHd3?oc=5",
+     "quando": "2026-12-13T05:26:18+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Fuorisede morosi con l’Università di Genova, proteste contro lo stop alla mensa",
+     "fonte": "Il Secolo XIX",
+     "dominio": "ilsecoloxix.it",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcm91YVhzWTVvYzVabWRKOFVpRXRJTkgySmZhQUVPUnVPUjlrczJPN18zc0RDWXdUTTFES2RVUlZsc2FfV0Fud1dYUldKRnRkbkZvcEg5b2N1aTRVaXJrUTVYRGdLTFJMQ2UzS0M4TTlRMTVMSHk2WUtOV3NpalFvaXUxZVhSZXoxR29BUw?oc=5",
+     "quando": "2026-12-13T00:00:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "opinioni test medicina Archivi",
+     "fonte": "CorriereUniv",
+     "dominio": "corriereuniv.it",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qc25zRkF3eXhSX0w0Z3B2X0g5dkVhTHU2LXl1NVlRN0JjWC14TTZFVDRHREVwRURVeUJpTzBLekdtZ3JMUkFwSjJBUWVPaGxCVk55TjNOUS1RdEVyOTZ1bw?oc=5",
+     "quando": "2026-12-13T14:52:26+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Stampa specializzata"
+    },
+    {
+     "titolo": "Semestre filtro di Medicina, compagni di corso e rivali",
+     "fonte": "CorriereUniv",
+     "dominio": "corriereuniv.it",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9WeUZHQWttMDVPeS1kNDFqdnJ4eTlvVXdYd3gxSk5fV3FpWlRQVzlpWTg0bTQ4aTR5UnRvYklHZDNXVXRvaEV2T1VldmNzN3F2OFZCTDdyRDBQU0tmZ256SWtqbTVvc1NTSlkxMm41bTMzdjExZzdoMWUxYw?oc=5",
+     "quando": "2026-12-13T13:11:27+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Stampa specializzata"
+    }
+   ]
+  },
+  {
+   "nome": "Sanità italiana",
+   "ore": 24,
+   "gruppi": [
+    "Giornali",
+    "Giornali locali",
+    "Stampa specializzata"
+   ],
+   "articoli": [
+    {
+     "titolo": "Socialismo XXI vuole aprire confronto con Proietti su tasse e sanità",
+     "fonte": "ANSA",
+     "dominio": "ansa.it",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeDR2R084dW9Ba09fa0hwMDJyT1ZrTnB2S2ktZ1NqaVUwQ3d4MFdRTDNKbThFUlhXb21OLXVQaVBiYVhyZTZidXdUaHdBTENoVS1RYXdZRXZhZjdralY2amZRNlI0aWhWVDNLUUwzRjNMZXMzRE5lQkhFVDlwWU1KLUFnZUstQWdUSkRlS2tFNG9FcEt1cEl6VEoxcDFIaHJuQy1aYl9yT3oyZF9TNWJaVXNVUVJoRWpTcnNleEljVk4ycF84T1pTS2RIajBLaV80THI5dGU2YjQtVjVGd3Z5cUR0cU1KeGpuZTZQNGR5bkFTd9IB8gFBVV95cUxPeDR2R084dW9Ba09fa0hwMDJyT1ZrTnB2S2ktZ1NqaVUwQ3d4MFdRTDNKbThFUlhXb21OLXVQaVBiYVhyZTZidXdUaHdBTENoVS1RYXdZRXZhZjdralY2amZRNlI0aWhWVDNLUUwzRjNMZXMzRE5lQkhFVDlwWU1KLUFnZUstQWdUSkRlS2tFNG9FcEt1cEl6VEoxcDFIaHJuQy1aYl9yT3oyZF9TNWJaVXNVUVJoRWpTcnNleEljVk4ycF84T1pTS2RIajBLaV80THI5dGU2YjQtVjVGd3Z5cUR0cU1KeGpuZTZQNGR5bkFTdw?oc=5",
+     "quando": "2026-12-13T15:23:10+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali"
+    },
+    {
+     "titolo": "Sanità, sinistra smentita. “Spesa record in Italia”",
+     "fonte": "il Giornale",
+     "dominio": "ilgiornale.it",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRVJfcVhKQ3V2VEhxNlc3V2JCSlNNWTdtRU8waHN6aHlOZjhrSnY4SXBIZzFiY2JUbzlHdTdkdk40T01lUDlZRFVGQkRPYzJHbVdjaWMyN2N6NjhRZUdrck5VNHlkYVhUVXN1TGgxRl9Cd080ZFFJRE9oTmtxS2lUbTB2UmRBOV9VemY4M0NaU2o?oc=5",
+     "quando": "2026-12-13T12:10:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali"
+    },
+    {
+     "titolo": "Sanità, gestione rischio e sostenibilità Ssn: da Comlas le raccomandazioni",
+     "fonte": "Adnkronos",
+     "dominio": "adnkronos.com",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUW03anJQdV9COVJqRGRrY0xNV2lLSEp4WDI4Z3NYV1RiX1daWnMwOUtLU0xqUl9fbmNXeS1VYW5pRTdoQVJmSEFBRF8yNjBJWHo3OXVxMmYwVXVia2lIRno1eWtwWE05eWFVS3hFRzZlTS1ZemM3NUZ0ZlgxcGw5MTRxVktyMkdOU1FGY1hmMFFOeFBrYTk2TVZCbU8wWFB3SEV0Y19SWTRHS3lJVkp2d0FocFYyNU56TTVtMzNJb2prM1RIX2Fsaw?oc=5",
+     "quando": "2026-12-13T12:09:45+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali"
+    },
+    {
+     "titolo": "Blog | Siamo alla fine di un nuovo anno: perché non riesco a meravigliarmi più di nulla in sanità?",
+     "fonte": "Il Fatto Quotidiano",
+     "dominio": "ilfattoquotidiano.it",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSFZwaXRJLWRDZ1J5U3ZnZ3hqVlBiS1pyUUNJN2xjOWhma3FEeEloWTd3SklqRXlRRnhSTVBYRWx5NXpyTXhQaEZIOFVMdHdCMVczM3ZUaXVPem9Yck9rRzU2OEthdHVQVWU0d3E0aVJ1WlZjM3RDaDRseUdYaXVLSFNLMWhlbmRCSkF2RzNrQXN5aXBLVUxTTnlJYW51QXlT?oc=5",
+     "quando": "2026-12-13T07:49:49+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali"
+    },
+    {
+     "titolo": "Sanità, Meloni rivendica il record di 2.492 euro per abitante. Ma tra fondi, inflazione e liste d’attesa resta la sfida delle cure · LaC News24",
+     "fonte": "LaC News24",
+     "dominio": "lacnews24.it",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOWg1N3NfMzgtUXFEOHRTUi1MNlJRTDF0RVEzbzJTZU5mZWNqb19rcWJmZ0hfVGIxa3IzUGFSanBhVjFoZG1YRzlSVjNYLWVFb1V3MzNmNEZ5ZXk2eUV1QTQxNDNONExXdkN4dVZ3TXBnSGlLSDR3eFE4OHFxeFZKVERFeF9SY2d6Vmg3cHVxOUNoRzNVZnU0YXdFZUpzanEtNl9LQmdnMk9GSHZi0gGyAUFVX3lxTE9Vb3ZsUjI1UGtEV3hMZEw3YUJFU09jdVVBU2ZKbFNGUHBmc2dTWk9JcEt3SG9nbmhyTHRlY1RDM1JJZTQ2MHpkb0hTNlNZNThLclBGbW5rNzJaQmlpak5fMlFYZ0h4SzBCeWxmLTlrcGRna0tQcUpvRzdvMHBfZkdSYjVRVVhURFRSaGhKS2FMRU1jLWM5U2hnNFZPYXBqaFJzX2R1bW1HNlJCSlNTUTBfaXc?oc=5",
+     "quando": "2026-12-13T17:08:17+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Macerata, il sindaco Parcaroli e i dati Agenas: «Qui il miglior ospedale dopo Torrette, confermata una sanità di eccellenza»",
+     "fonte": "Corriere Adriatico",
+     "dominio": "corriereadriatico.it",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQkZFazJRck5fLWNvNGg0bFI0V3pxWkVVcUZIaDVtRkZ2YThacUJUeV9rM0hLRWxWTVBPZno1S0hNNWFXR09femhFZ1JaSzJXelpZdkI2NnkydWROcXN4akc3b0x0UFB3S0s3cm9iaFRwV0c4Ynd1VGgyd3JfVkMwQ2x2UFdSUWtmNTZvaVBBbzBsWm1xOHdHQjJJSG9ja0VGWE1JcW1RLWRDc2l5eVVRNW1Ud1czbHdPSkpGdXd4WkROOEFXUGxr0gHMAUFVX3lxTE9xekVaWmF2REwxYWhZNEpaVlJGMnlZWHZVYnZWWnc5UmphS0hxYWlyNnJ0VzREdWprcnN0d1lJcU5lUXA5M1hteXZVMjI1eC1fQUdMcHJXM1ZhNW5yZWttOVZYeUVpeDktazU2Ykg0cndFZTZGNkd0bHQ4S3VjUmVDck1qSzVGY2MwOFZseUpSX3c3OTZQbHYzVXdjdHJzZlBoNDNFYzJIcjB1U0JxWEF4RGhEY0htUWtYYlVUNm5WeDc0cWVVcmNINl9CQg?oc=5",
+     "quando": "2026-12-13T15:10:43+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Vecchiano, scontro fra due auto: cinque persone finiscono in ospedale",
+     "fonte": "Il Tirreno",
+     "dominio": "iltirreno.it",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYW4tMFFUTHJsQndvaDBOT2JqeEFCQVhqWkpWdnpmWWVmRVpabEJiV2NkSVo0MzBYbDNCZjIwZndhN2NmS0J3SGJhX2JzVGppRDlIV205bGpEVmNKUGxNall2RW15SXA3Z3pnb2tNQjhzVGJ1aGwzUlVvR3pmTmYwYUd1bnA0U2daSV9CUkNjbFhWMjVuaWdtSTgyS0lObFA3Q1N3bmpoclVsZlQ5dmw0QWw1THFYWk9TZTNpRm9XbTF5QlpUTUR3UFdUOEFrZw?oc=5",
+     "quando": "2026-12-13T14:47:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "“Visione Calabria 2030”. Dalla sanità ai trasporti, dal lavoro ai giovani. Tutte le direttrici del nuovo sviluppo regionale",
+     "fonte": "Corriere della Calabria",
+     "dominio": "corrieredellacalabria.it",
+     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMGtBa2lRTWh3MmZCTnU1S014Y3JOTmF2ZVZoa1R5TEVEVkxneWI5TVpBUDcxa0hlcnBuam1ldlJOYnlzVjJ6MWxNZ3BQYVFndUxnalI3MFJrdjdMUVdGSUwyNTBzeGF3STJjSWVUQWNPTkZqcGZ5VTN2OXNocnE2NG0yc1dLWWQ1WGwyV012SlUtU3YzNmtOMW1leWVhaFQ5Mk1uVjN0Wkw0WGxVRlMxOGtfa2lMTDRsOG1CT3VmM2ZyVlh1UEhsSHE3SG5zSTFRam5qbG9iaEpJWkNua0hjQU9MZGJfUlJwN0xxZVlSQnE4N2txWG1mTkxRYw?oc=5",
+     "quando": "2026-12-13T14:08:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Sanità di prossimità, Bruno chiede organizzazione e rilancio dei servizi sociosanitari in ogni Asp",
+     "fonte": "Corriere della Calabria",
+     "dominio": "corrieredellacalabria.it",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNUVIQVZETWlBTFpIVllUVHJjbXJ3Z3NDaHE4UnAyTlVJbVBTSXk3bDBMaHhuNWs1Tk4zYlhwVExIWFVrdTNGUUcwcHJKRHg4NmMtTXI2dUFCY1JRWWM1OWgwMUVtcjd6TVpSOVBWTzRnZHppWFFFcWQ0Zm9nNklWaGlrSHlxTk9SSk0tNWZnTGNaS0VtYTFOU05ZSFQxTC12Q0FKU1hnc1dOQTRYMWpScXhpUnVPMENNUGlocUJvSi1RNzU3MWFoaVBCeWVjY2hJalVLcV9ERGlRNzFsNUNJ?oc=5",
+     "quando": "2026-12-13T13:36:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Sanità, Nursing up: “La salute non può finire ostaggio della manovra di bilancio”. L'appello alla Pat: “Servono riconoscimento delle specializzazioni e stipendi adeguati”",
+     "fonte": "il Dolomiti",
+     "dominio": "ildolomiti.it",
+     "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOVjlaZElFR3ZZU3dIaHhiVHlyWU1zWk5CRnhXdlJ3bmNIOWJES3BFR180ZUxvUHhWNUphRXAxSGRZaUVKQU1RdlZ4SFBOS0d5TzlpVDJHUVhTaE90alFhQmhGLUpzZEFrbGkyYmJ6LU1fbG1TX2J0Xy1rQ2tud1dBSzV4R3BIa181Ukt2d25LRXdkTHJJRWVqc0pSd3drMXZNZnRpdVJYZ2REMVZFWXJfeE5FUWhhemQ2Uy00aENCZlpyRjVuYS1RYWRTS1FoLTNNX213bHpkWFhZT0J6QzVMdHpPMWxnQ3dGZTBLdk1fMlRhT2RTWC11X05IWjJEU2pPMmk3S2JIczhzR3NreDA4cDhjVGRvQkhhN0c5QjFaZGxpUnRKTTc3WW05QkROUnBhQ2pwcG5TMjUtSjRJM0JkSzNqRGN2ZUV4Z2V6eEVLQ3k?oc=5",
+     "quando": "2026-12-13T13:06:58+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Crisanti a Messina: «L'Azienda Zero sarà il superpotere della sanità siciliana, è lì che sta la marmellata",
+     "fonte": "Gazzetta del Sud",
+     "dominio": "messina.gazzettadelsud.it",
+     "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQeWM4VXpRMTNVa1RDLTkzSFpsYlQ2ZnhjdVBLd1dpdXhBcDYyY3QtY1FLcG9qdmg1ZTQzMzNvcWhybHlLaExXUWNEdWkzeGdVcUR1UlJXSmRJWGh2blhfTDVhZTFEQ0VnM2dlVUx0cVFKX1JIUndhcElia1lSQm9ZRWFDREhqZEt2QnZZZEZIYndnWV91V2FpNG5lZHllai1OWlJZaC1wdnc5eHl0aExKOEtuaGFDRzBMNGpkdWZXVHRoZlF4eWhjbjBpakk2cUtWQjNHZmx4Y0pYTUFRNDBXcTg5LUUwa3R5Qm5od2xpQ1BiY0ozZldRRHo1ZjRWZE9UY2h1eEJtc2FKdXctUXZteGpZdDVYVEtOVTV2RTdnRUxfRUVoNm1KT0xVdw?oc=5",
+     "quando": "2026-12-13T13:00:45+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Terapia intensiva pediatrica, Piga (FdI): «Si inaugura un reparto, ma si smembra l'OBI e i privati ipotecano la sanità sarda»",
+     "fonte": "L'Unione Sarda",
+     "dominio": "unionesarda.it",
+     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOZTQ4ckx6UXJhdjBlcGNxYXUtTlUzaGtubXQxOU1UMzhiMFJaM013amhMWFNFRTJCWjRTZ0duU01zbDNNMmZVZFBCWFQ2SzRDdGpYcUNxZ0JqQzZ6TXZyNkxOUXBKUkZRVDcxMUR6MTA3ckpGMnoybHNqNGhoSS0tbG1TWFMxZkVLVjNqY2hCNTR2TTZFTWhqcDZVWkRIeVZIdnhRUFQxQ181MUtfa0l4bEZUVTgtYmN5SkJpaGVyU0I0VXRwR19WdzVWU1c5a3hpck5qQ1RkTFF6eFZ5SkxoTWVELUpXNS1jd2RyZlI3VFBJVnBKcndmUWQxcmhGMXZMRGw5N2FGa9IBjwJBVV95cUxPUlRBUlNPN2RVS19UV0ExeEFRT1RvYW0tb2hwUkl5c1VxV1JKWURoV2g1WHZiQWpLaTFORGJ2Mm04LW9jR0hpenF2V1hWSjRlUWM1ZjhhZjQxalppeTl1LUprYWRCdmU0VVlFSklzR1MzNGw0UEFxSnNnUGx0alNXZUZKcHdsLWxrVGEwdkVVOGNjZ0ZoTFdhRTVlRXFBNTZYZlhrR1l3U0p3d2EzeVJ3R0RIazBqdktadFhMOUMtcGd2NDE5amZ3cUdyZk9TX3JlODZnM05KSmVfSkdNWVotaTZUb3g1Tm9HSXhveldHbWVFbUJhV29iS2dGRUh4RGFrUVkwc2cwNnZyeU5DemU0?oc=5",
+     "quando": "2026-12-13T12:36:36+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Atreju, Marsilio sfida il ministro: «Più soldi alla nostra sanità»",
+     "fonte": "il Centro",
+     "dominio": "ilcentro.it",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYXZmb3hkRkRBV1lUS09TbUwzOFpVd0pCcDNnME1vV2Jqc0J2MWpmclpLV0VMOVVWT2JxSk4zVG5oTG1IaHZMNHNjcWxsRFctSXdrdkFjdG40OGNYNHVjLXp3NXdPX2czc2JCMDVodjREbzRyZUFWczkwUm1hUHJJNVBScUxhbUpudGV1dnV0eUhPS2tEM2M3VS1iSFFkOTFrdC1zd0FR?oc=5",
+     "quando": "2026-12-13T12:27:20+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Sanità, il cardinale Pietro Parolin inaugura l’unico reparto di terapia intensiva pediatrica dell’isola",
+     "fonte": "La Nuova Sardegna",
+     "dominio": "lanuovasardegna.it",
+     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOeGpjbUp0cXBxTEpfLUhxTHVaT2N0aU1sWnE3WXVoMXBQWnZvNUVkaHVJbEFIYzFPMER5ZExCNzB6OV8wZGtKcHAwc3FJYm41enFCSmhUa2hwb3QwaThqMTRpalMtcDZpSXFfLW5zNUhBYXZjNG1ocjdVZUlEVkJUNHpyXzVTbmNwQUVNV3RXNjBlb3N0Q3lFdDhCTXA4amhxYVFOUVdodmtENGk5UTFYNVZJYzRyMVhzbFduTVpsRDhVZ2UwdjRZWVpkRnpsd19ZM2FacHVaVjZ1WmlFSzdtU1FJNmpodFRiaFBYbzRPNHJMTFhLS0JtQnVDUkdHakdPcGZlbERGVlBQZw?oc=5",
+     "quando": "2026-12-13T12:08:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Versiliana, Eugenio Giani: «La sanità pubblica boccheggia per colpa di quattro anni di tagli»",
+     "fonte": "Il Tirreno",
+     "dominio": "iltirreno.it",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPaDVxdlFibWRUYUVBcVFzRHhIUDZvY1N6eGVhaHVmSUxGbTEyRURraUNBVzdPMUd2RnFWZ3BLZEVlYl9uSFhibkdwQzQxV0FvcS1BbWF1bC1ORF9vYnNuLUxvS3pYQ3c5TU4tbW40aEU0S0tUR0V2UHJDRk9qUHBoajVIODFZSXl1SjhDMGpvUjEtamwteDNTQ0dfZ0xiZ21LWDRxWVdncURDUDUxQ21MTzJIYW5ieVBZMW5yVXJIRTUyTTRZZ0NKemZYYmYzQkNuMUZTTUlwM1VuMnNMbld0ZWRQb0M?oc=5",
+     "quando": "2026-12-13T10:46:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Parco San Gennaro alla Sanità pronto alla riapertura",
+     "fonte": "Il Mattino",
+     "dominio": "ilmattino.it",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM0o2X3lfYUFyc2dQLVBzZXctMHFsN3RGWW9SdEpCdi1Wb05rSkkyTEgyUFQ3UExNWVFBMjBsNFJlYjI0VjJRNEw5X28wT3Y0R3ljRTR3MkdKVlA4VFJ0NnVoRlJHNVhXY24tajRGYXpKdkQ3VFdFLUdhQ3QyS3UtNFluVUIwNmw3SFRockFwYmxwLXNYdmdXNUJ0T3JYVDRnWF9LWmNWeDEzanY0QUFobmR5czZ2TkY5VU9SUXpteDFnZDRmY3JWdUZtT2pGVnVZQ2FkN9IBywFBVV95cUxQQThoZEQ5cHVwc1o5Z1l6U05QOGVRTDcwWGhRSVdnLWtDQTctY1preEZWRFRMeWI2ZTJ3QkJ1QTZKT21pV25JaTduUTNJQTN2bV9hQzJHbkFWX2g5a3pVMndmTG81MXJFeUNTMkk1RFdvdTIwX29ZVDRjaG5raXJTREJDajBfbGJSOUstZDNyT0l5N3NfTzdfTFNscFJJYjQ4aTBXWjZ0UU1PRld4OXNjZWFJMHI2SlFEVzR1NWwwOG9ETURXSVZSUDZOcw?oc=5",
+     "quando": "2026-12-13T09:58:53+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Sos medici di famiglia. Sei posti assegnati su 28. La provincia soffre di più",
+     "fonte": "La Nazione",
+     "dominio": "lanazione.it",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vRVNUN1RCUjJrVXkyMy1KSmxjWDR6cXE2d3hYZTUwQmp3b0VwamU2dkhKTGtjZEpnRC1LNHNkajB3TVRfcXc1RkRSd1g1WVdSaU9tZHVtRzVaOVNLLUNOVkVGX1ZJWHJ6Szk5YVU0Q2k3TmF4Qnp2TWlydzVUS1E?oc=5",
+     "quando": "2026-12-13T07:14:43+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Schillaci: \"Accordo pandemico non definitivo\". E sui 600 milioni aggiuntivi in manovra: \"Andranno a chi lavora in esclusiva nel Ssn e alla prevenzione\"",
+     "fonte": "Quotidiano Sanità",
+     "dominio": "quotidianosanita.it",
+     "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQYjVVcmdlTGEwc1BHM1Bvc09TNTdnbzVGREplN0hpX1NTdU56M1Z3NXlXTlhJR3BsYXpLX2RQeDhtZjZoSkI5Z1NvM2ZYOFNiMFpZc2hveDhaaHZBWW5taGl6MnlNckN2NEFVWGh2dU1BNXgwYkJOSnRRdFdhTFl2bHhydlIyOVFnUWp3RFNoYXdIcHBxeU5RQVNQaUV6Y2ZlY05mT3ZPdy0xTjZnWlBnQmRQRnJic2xFcWR1a050dnYwd2FsbGdtRG95T3RZT00xeE1pR3dSdkQ0eGdiZDBuRGhXb1dvVFhPUi1xS3ctX2pMZzdpVFNUMmtaUXoxOThpRDZlamVqMU5ldTZKaWZFTTlTS2dNUTVWX2pR?oc=5",
+     "quando": "2026-12-13T15:19:22+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Stampa specializzata"
+    },
+    {
+     "titolo": "Studenti infermieri - Corsi, tirocini, dispense infermieristica",
+     "fonte": "Nurse24.it",
+     "dominio": "nurse24.it",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdUpnQ05hU3FrZkVQNXpBMVdkQ0o1S3JEbnFvRDJxWHM1RklYY09Gb05MMzBlMVhXblliaWY4Nkw2dU1heWJwd1BPVHV6OUs0VWZPMGI3cnRwVldLeXZhTm5JeW13MjBoYXF6TF9vbjdEV09zZnhuZUphOUdlaTNkNEhfVmk3eDJLRzM4bVFBOVo?oc=5",
+     "quando": "2026-12-13T15:02:25+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Stampa specializzata"
+    },
+    {
+     "titolo": "Cinque ambiti di riforma per la sostenibilità e l’innovazione del SSN (di Francesco Longo e Alberto Ricci)",
+     "fonte": "Quotidiano Sanità",
+     "dominio": "quotidianosanita.it",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWnhZWEU3Nk15UkF1ZjNoQVBCTUlfUlc3VDh5eHJRZmFvWHRyS0t4eldKVDhhc0hFdnp2b3JzcUtrZ1NsM3VMbjN1TUM5UkFHdlkxRWJaWTJtU09NNW13ZXdqNjJ4Z1ZBZHVkWnhXUGJvdVQ0Sm4wZ21GeW80QkZTQTg3ZzZOa01nczR4bDJUSzUwSy1wTE4tMDFlbVVOQ1RHblA5WEVSbU90YXZZaGNDeDJ0THNxR2VxVHM2M0lqMnJTdUZ0UjBGb2YtZDlsdHZfQy1sZGpzZzdvYTdtcGc?oc=5",
+     "quando": "2026-12-13T09:04:03+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Stampa specializzata"
+    },
+    {
+     "titolo": "Camerae Sanitatis - Page 2 of 2",
+     "fonte": "Quotidiano Sanità",
+     "dominio": "quotidianosanita.it",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KLURaVXFSMHI0cFJuLXZFSTBTZ0lDUmNfQ2l1ZEU2QXFZaFFiMkYtSlFueWJOaEV4YVFRWjJOY1pwcHRkbGRFd3dpSUJXdW5OZWtLMWtaYjRqQktBYmc1eGJ2SS1LR1cw?oc=5",
+     "quando": "2026-12-13T08:10:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Stampa specializzata"
+    }
+   ]
+  },
+  {
+   "nome": "Concessioni idroelettriche",
+   "ore": 72,
+   "gruppi": [
+    "Giornali",
+    "Giornali locali",
+    "Stampa specializzata"
+   ],
+   "articoli": [
+    {
+     "titolo": "Idroelettrico, sono tutti contro: per lo stralcio anche i sindaci con Regioni e parte del governo",
+     "fonte": "Il Messaggero",
+     "dominio": "ilmessaggero.it",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX29Rd0hpT09KcjJZVUlVNTZYazVyVk9tazdQbEdTMG9OT0JuN1Bya0R3M3dmSjJnbU50XzNpUVRjbmdnWXZUUUF1QkFmbmNhaHpwQ0hrSWZOMGF0UHRFLVFKdWhLaDlEci16Z04tRTVvaVJVaUtMcEttRWdZQmtqbmZqRzdwd0F4MHpIVFcyRC1fOEE5MUhwbm92ckrSAaIBQVVfeXFMUHIxSXozaUpXWC1wRE5uRXpUQ3ZSNHBFTUVBN0N3VDhQNk1UcWJrNG51ZVVMYTR4WU1iNm0tMHhrVFJ6eUJVQnNUT1YzQ3hIbHRxckRpcjNoRVNlVEl0QTd3eFFRTk5NaEFic3N3SS1qZThQQjJVNUVvZEV0dnBCaFNDQ2RDM3Vvemx0al9hdlFfU3VsTkdNcC1nV3RFWFFhNmJB?oc=5",
+     "quando": "2026-12-12T01:45:34+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali"
+    }
+   ]
+  },
+  {
+   "nome": "Aree interne",
+   "ore": 48,
+   "gruppi": [
+    "Giornali",
+    "Giornali locali",
+    "Stampa specializzata"
+   ],
+   "articoli": [
+    {
+     "titolo": "Dal Fondo Sturzo nuove opportunità di lavoro contro lo spopolamento nel Calatino",
+     "fonte": "La Sicilia",
+     "dominio": "lasicilia.it",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQklyLTMzRlF6U0o0TVFWdUtDR2hMN25WUXFoYTVFekVPRWxURk5XbDZXLVlsd19QR0ZINVkyeGZxWGxWdFZ6bU4wdmZITndjYWs5M2JKNS1SNGJGeFFkTHRFYVdrTlJKLVN6TUFBWlFtNUg4ejZwRzdTelFCUlBaUE5oQ3dkQ3VWUkM5OXU2QWw5ZUpTUkV6U2ROcHlGS2FlS3Z1Y0NnLV92UFh5WW9UMHk1aDU4ejRSQTF1R2NZMDNiS2d6OGk4eGRXcw?oc=5",
+     "quando": "2026-12-12T21:51:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    }
+   ]
+  },
+  {
+   "nome": "Filiera agroalimentare",
+   "ore": 24,
+   "gruppi": [
+    "Giornali",
+    "Giornali locali",
+    "Stampa specializzata"
+   ],
+   "articoli": [
+    {
+     "titolo": "L'appello del Papa con gli agricoltori italiani: \"Pace e pane\". A febbraio sette nuovi cardinali",
+     "fonte": "RaiNews",
+     "dominio": "rainews.it",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQTEFxSkQyU1FkYUNHTU9XNzJ3NXNWclFOV3NPU3dDbE5pOTQxMDJaUzVCN0lrNUo1aFhfc3NnRm40cmxkOVVoczczaDcxT3ZWRHptRXhjOXI0MUpYZ25iSjlteUJwM1NWNHY1U0pobDV5Q1lVSEczT3ozV2N6and1N1ZkT014azhaOEVVam5ObmtqZTdXUzc4clVCWGs1Ym5pQ29aQmtYVjdSTlQyUDFRM1FkR1pla3lscWF0U2RoSURRc214blRfQXZkczhyZFoyYTNZUnNyWkZRZ1E5NWJ0RnYyVG9hWEhrNEpHNXRTUi15U2hQV1paSEh30gH_AUFVX3lxTE5sREk5bzRwdmxyUEVJRXlNendKd0prMEhzcmZ5QXIxVVNxNTluUnBzaER1aG8wdHd3UWFSY3Z2US1JckpIZk45bUdIZ3cwU3ZETXdXczNoU2lBc3BDcFJobE1ZQy1nOVlRMG9Qem5IOWI3UnU4MThWc3BiZXl4Y2dmcERZSDJFbGFDSDdOQTJVdkZ1SmhkZlo5U1JGcVpMT0tNSGU0c0xjUFRUcnhuZ3p1ZTRselg5eTVtTklFNmFrbkZmb1ByNEdOb1ZQR1RUSXdWZFNiLTlGNlhtU0dWLV9iLUhhSHptLUJFRm5lRGN5WXhmTTItOVNNUVNuQ2Jybw?oc=5",
+     "quando": "2026-12-13T14:04:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali"
+    },
+    {
+     "titolo": "Papa alla Coldiretti: “Pace e pane è un motto molto significativo”",
+     "fonte": "il Giornale",
+     "dominio": "ilgiornale.it",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFprUTV6X0xJT3M3WmVmUzVFaHhCaUVua2tINEJCWEtKQk9vQ2ZBNVoxS2hvcDhZVkFYbzVldHVZN1F3dHg1QkgwWVc2WTRhelNMam1qZnVia1VaeDB1S3lvcU0yVG9QeTJlNG5kem4ybnNINk04WURpYnViY2taaXpmNWRGTW1VVC1Yb0YxLUtjQWxlZW93WFhnZG5jbEExOXZXOGVXNA?oc=5",
+     "quando": "2026-12-13T13:10:11+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali"
+    },
+    {
+     "titolo": "Agricoltori liguri all'Angelus di Papa Leone XIV, in piazza San Pietro per la pace",
+     "fonte": "RaiNews",
+     "dominio": "rainews.it",
+     "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQeUo4T2hGNVpYalZ4aGZNenVwNlB1LS1GUWZRUFhkMmd0ZW53Ui1XREM2MnVodTNNal9wMVRIZjN6UXV2MFNWam8tSVc3enhiLUo5NzA3UnNBbHhfUDhKdTVIalRsbGNKVFItTWZxOWVFREF6YjI1bjlIRVlJWkRSM0xfTzJRX1pBYm4wRGp5bjlrWEF0TG9FRXE5TTgxX2xDZUdQVUlNT0hOTkZ4a0lSdFVmVDI0VUZQd296WXlpTkUwdmRqOVFfNzRLaEhfRmdYVG96R1JpZm1DMEFZUTdxaC03NTVMa0NYNmMwZTBXc1lhVnVtTGdya2VmUEZaUUY3WE1WQjJrdC1QdndWcEd4d2s3RmdWNnBzVlJYRNIBogJBVV95cUxOckFlVE51Q205YzQ5c3RjSzZLUVRKWlhyOTR3UndRSFJFWlNLZjFnSF9TSUVDS0s3aGQ1M3RxclBQOVRDWExpWVRSUGFYZ0Fmd1BITVM1amJlSk5YM0V1RU1Ld0p4aEtraDZCcUY4ZTE0bU92a0VLbl80UldZZkk0RnFOR09JNmRjczlpaGFtWkR1NGNjLVJHdVhMcmxXaWdQRmw4ZTFQdEVwUjllaWtZZXBkdk1BSmU5eXhoU2VVZEtZVkUzajVDakU3S3hsTmVZUkM3ck50TDJvREtJc0R6aEQ5YjEzRHJ1OXlxbVl6VUVxX3BnSlJlYnVSeUpZTmI4NUNmMmt1OUxOLWFCTTlLc245N3FVSkJKdkFyNXllOHlhdw?oc=5",
+     "quando": "2026-12-13T12:20:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali"
+    },
+    {
+     "titolo": "Crozza/Lollobrigida e i luoghi comuni sugli altri Paesi Ue: \"Ci spiano\"",
+     "fonte": "Il Sole 24 ORE",
+     "dominio": "stream24.ilsole24ore.com",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS0dOMXZ2VllmRldKTUZRQl9ZV04zNk5MTUtDMGZKOVBUQ192OGptOUhkTFhWZFRta05BVUpmTFV5WndZTURwWUVZYWVCa3hnWW9XT3JUMEdZUi1qaFpWUFJha0t6d1VWME1qM0J6M1d6bEl0RFJvLWNOYWItQklYWVlua2lJamZrZDZMOFpWZkM2N01KNURkM1BJTnQwSUl6TlpEak5ncjJwdzlzTF9qbDR5dllvZw?oc=5",
+     "quando": "2026-12-13T11:16:08+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali"
+    },
+    {
+     "titolo": "Agricoltori Coldiretti a San Pietro, 15.000 per gridare pace con il papa",
+     "fonte": "ANSA",
+     "dominio": "ansa.it",
+     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNVU9kc1hyTUlYdEhkdmwwTnloZHp6UU9QV0lfS0loUUF6c2d0b19RbVQtZC1jcG5QVFZLclA0S3lBMmIybUp2T0tfYjRXMDdaMENxVnJKZlBKZTZDaDlYS3RXUVNRNFY5WjlUbUE0YjFhMlAtdGFydXJVemF0THpNRFY0cmpOaEZqSV9DdWRzMl9WeklmLVNpb2daZ3Z4MTNnSGxxR3FFRU1lYks3QjVldjJHajJSMTR3bUd5aWVVWmpvMG50UGpDN3VPM05TRmJXekp2MmVzLUdyYmdhcVc4ZnpwV3k0bFJKUDhZekF4eXhIMlZCR04tVExoS2NWa21HLV9Rd1lZQUU5bnBqOFpmNk1n0gGSAkFVX3lxTE1VT2RzWHJNSVh0SGR2bDBOeWhkenpRT1BXSV9LSWhRQXpzZ3RvX1FtVC1kLWNwblBUVktyUDRLeUEyYjJtSnZPS19iNFcwN1owQ3FWckpmUEplNkNoOVhLdFdRU1E0VjlaOVRtQTRiMWEyUC10YXJ1clV6YXRMek1EVjRyak5oRmpJX0N1ZHMyX1Z6SWYtU2lvZ1pndngxM2dIbHFHcUVFTWViSzdCNWV2MkdqMlIxNHdtR3lpZVVaam8wbnRQakM3dU8zTlNGYld6SnYyZXMtR3JiZ2FxVzhmenBXeTRsUkpQOFl6QXh5eEgyVkJHTi1UTGhLY1ZrbUctX1F3WVlBRTlucGo4WmY2TWc?oc=5",
+     "quando": "2026-12-13T09:35:35+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali"
+    },
+    {
+     "titolo": "Lollobrigida: Cucina italiana riconosciuta in tutto il mondo come paradigma qualità",
+     "fonte": "AGI",
+     "dominio": "agi.it",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeldqdmpidkZnS0xZZXJlQTk1LXRERW5SMlh0d1VJVnhubDdHV0dHNEx3Z3V0SUpGcEo3UW9odmZLN2w1UXdvSE9IUTRrUV9ZUk9NeXpqUkZkemI0U2t0aUxxSm41ODk4eDZyRzM1SnQ3VE4wYzhtbENJMUwydHpJbVBIZmVIQ1ZNX3BRSFdVemxzaXF3OEpSYjFVY3pzdjlvblBMYXFDSVlocXExQ0YtaFpfS0s4VDhDeEEzWnQya3pKa2JNMU9UZUpnS0t1UGhqOHZ0TtIB2gFBVV95cUxNZlZ3UkNLa1pydU9jVlZjbW5wWmotejVDVzJfRUdFXy1OVkt1Y1dIUV9Pa1NTYTNBcjgtY21yWE9PZDhISGFyb3dBN29ZMFgtMWxreXQtYnVOSWNjVzJIZ1g5aU5IMnYzQ19jWkx6ZnBzN3VnY1hwZmt2VUROOFp6clhld19GS0JpbUdtS0lCaU00U1pYbTBmMUZiWnNIMWZEeW9leExSR0JWUTR5UGxmc3AyVzRMZXBHWVM1UzFiM21YNkJvbHBhODZTQktxRTZtd01XaGJZc01kZw?oc=5",
+     "quando": "2026-12-12T17:47:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali"
+    },
+    {
+     "titolo": "Gli agricoltori siciliani in piazza San Pietro per gridare pace con Papa Leone",
+     "fonte": "Giornale di Sicilia",
+     "dominio": "gds.it",
+     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUy1DRUVDTGZ0VDh1dWNPVDBFZVVTWERoZVk1dE1BRGxNaFNqblI4Qk9zYm14Z3ZteW1FSzdQRzFJTFp3bWRCTWdCN3lPczI4VWQ4TnFjNmVVWnUyRGNFVDBibmpIcGlUUlVFOUZtSUctS0tUTTBuaFprY1hpTEtHQndOMXA0SUpRdnpwUVlQNmNaaC1kbUJMbHo4WHFERTRZU0dDeUR4WF9ZcHZhd0ZWaWhuWXB4UjdVbGFJZU43Nml0TDNjSHhkdXNNVmpJZ3BoSW1FN3B2Z1E5emt0M1lYajhvR2ZTdGdzazBrTmR3WU0?oc=5",
+     "quando": "2026-12-13T16:20:45+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Le foto della Coldiretti a piazza San Pietro",
+     "fonte": "Giornale di Sicilia",
+     "dominio": "gds.it",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUTZLOFFrQXBZLXJQLTdmQWF2dldaaWVuRXNJNk5ieUkwU0tjY0dDVDdMSDhJTXc1djFNeV9UM216bjc2Q3VYdmttVGd5RUQ0Q1BjajhadkpRT2x0OHlkT3ZmZ3V0OURFd1UxYTBvZ1A1RW1UdjBHQzExc3JJcWdhQzAwaUNBTW9TSEg1ejU0UkppWVBnR0FqZFhOdDFwa1J6T2Jlc3EtM0dPNlRvdncwdHMtcGV1TEZCZldUY0ZB?oc=5",
+     "quando": "2026-12-13T16:13:35+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "«Pace = pane», centinaia di agricoltori trentini in piazza San Pietro con Papa Leone XIV",
+     "fonte": "L'Adige",
+     "dominio": "ladige.it",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaFZnaF9RV0I1dkNQVURmS1pvMU16cGpnT1l1REFvNEstM05Bd3k4aFVkM0JTYmljY3E5cXgzX1lBbktUYXcwUVJpRXV0RVZIRWNHUm1kZGtWMlU1WjJwSExhS1FUb1F6NHVrQnFLRVJpVmFlOHlmZ1NialhKczZPOHB0ejUxS2Z5XzlPeV9xa3dGNU5nUEhUWFI1X2NGd3hiaDNUS1F3NTZKNkxwN1BFOTlaSk9iYzI3MjZmbFFKOA?oc=5",
+     "quando": "2026-12-13T16:12:42+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Anche gli agricoltori siciliani in piazza San Pietro tra i 15mila per il diritto al cibo e la ricerca agricola: raccolto l'appello del Papa",
+     "fonte": "La Sicilia",
+     "dominio": "lasicilia.it",
+     "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOeE00a0RBcEdUTUY3a2FjeXJJT0l1REFHbjV1SU5jNFlDV2x5dHB2VmktYlZuS1l4TVRJVWFHUFBwdXg3c1BYOHFyTmIxTUR0T01RYmZJUlZkV3VTRm1IYXo1b2FrNFRvUVJZbEZ3VnF1am1HT2d1eHZHcGF4QThEUFFPbXRRd3plZnllOEtfaENycV84TTlGcXU4U09KWnBUTFZFS2FmQ3k3YW1fcUs2RGlsZ0xjRnE1Z2N3Xzhvejl3cWxYdDR3cW5CT0FJMjhSTFNiZVo0aFNSNW5RVFA2VlB6X29CS2dJQWxEOURic3pmQWdoYUJPOWNkbHdoY2lCeDlvMTlZQkFQSUJWRThfZkw5UjNmVUUwV3hxMEVjcw?oc=5",
+     "quando": "2026-12-13T11:56:27+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Coldiretti, messaggio storico di Papa Leone: “Pace e pane e’ un motto significativo”",
+     "fonte": "Agricolae",
+     "dominio": "agricolae.eu",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMEJxYVNtd0c5ekxibjlMck5QRlVoMXF0T2lOTGhIZmVkNklVOVQ1YjdJMC1VUjFZSklEbTR4Z0xVeXlLeVZDbE9hbVI5YjRqdW5qM3VwYXE1WVBkTDR5VWdsd3NVRExId2tfSXp4cEsxeFpqaW1pb2g3V3BIWXhjTG8zQ1hIZVpDUWpsSHpjNDFfZEw0Z0VLMURKM1lySnl0Z2Uw?oc=5",
+     "quando": "2026-12-13T12:35:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Stampa specializzata"
+    },
+    {
+     "titolo": "Pace = pane, 15mila agricoltori di Coldiretti da tutta Italia in piazza San Pietro per gridare pace con papa Leone XIV",
+     "fonte": "Agricolae",
+     "dominio": "agricolae.eu",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSFc0QUFjREFOLTY5anp1akdSS1pHa192NWU5YXlyNWo2c29xcDJJbXRZTy1KQjJsTDg2NlFTZERGVGRwREh6c0xmTGcyWTNaa0owTUxBZzlIU2paMUN5NGQwaUZGdzZOU243c0tMb0loQUFBZlUxdzA5TnRsdnZyR2UwVzczVXNLRjJtaUhFUzh6QWw0eTVtUzJ0a0k1TVRfa2huMWZnRi16VUFGTWVWX21yanJKaU50NVVXbGtiNTAxTnB4dWI2VlRFQm9sZkdjMlJZ?oc=5",
+     "quando": "2026-12-13T09:30:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Stampa specializzata"
+    },
+    {
+     "titolo": "Terraolivo IOOC 2027, aperte le iscrizioni al concorso internazionale dell’olio extravergine di oliva",
+     "fonte": "TeatroNaturale.it",
+     "dominio": "teatronaturale.it",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPd0RGLXFtQUhTTENzRk9wS1lSWjVDR29zT0x4bnBoRFlmcGZmNVZRV25oejR0TS1yajRxZmlabGYzdEVuT2EzRXhabXV6WVNpaURYMlJ5aWhvMDJfSjlrZGxhbWtRSmFQdFg3TFp4YjVQSzBFRG9ad19ObHNmX1cyb0V0ZFNEME5vcXljbUhDVnBhckh0bG1jeTBCcFdmeU1yWUsyRXV3TDFIb2ZOYjBoOWt4U1RiZlpBWFlFRVRTb0lSYzltZ1g3ZWxzcmtqbk9EMUNnRWE2M1NubGhmWHZxZWpfR2Rqd0Rw?oc=5",
+     "quando": "2026-12-13T09:00:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Stampa specializzata"
+    },
+    {
+     "titolo": "Olio extravergine d'oliva: l'elisir quotidiano che protegge la qualità della vita e allevia il dolore con l'avanzare dell'età",
+     "fonte": "TeatroNaturale.it",
+     "dominio": "teatronaturale.it",
+     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxONUE2SFlNT19WRWVKaGkzN3lkeHVuVk5TX0NrOUtIRXBkOG1ZbTZYU3l0bHNvWmlHX0ViYXdmMkFHc1VGTldrNWU0M0ZTTkNPX3VRamN3TTBQdERCVjhoM190aUhtcVk0Q2tXVEx0VW0xNldTcThMSlFDellPbC1DR0JKaGpJb1A2azlqQkxhc1ZsZ2lUX2NvV09JQW9RRnB5cmVHLUg1WmhZc2NwN1BIN0Z3Tk9lRnRvY3N6Z3IzN0ZGVjJ4X1dVYVhPVXZkcHhSbW5sNmFVQXBkNzVHdEtYUkI2cXpLRmpnSTNCTlg4UktoM1ZzUHBDY2lKcVBoazRsZXhBODdzaw?oc=5",
+     "quando": "2026-12-12T22:18:10+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Stampa specializzata"
+    }
+   ]
+  },
+  {
+   "nome": "Storie dal mondo",
+   "ore": 72,
+   "gruppi": [
+    "Europa",
+    "Resto del mondo",
+    "Stati Uniti"
+   ],
+   "articoli": [
+    {
+     "titolo": "Come il conflitto sta cambiando la migrazione degli uccelli in Nigeria mentre le “locuste piumate africane” spopolano",
+     "fonte": "The Guardian",
+     "dominio": "theguardian.com",
+     "link": "https://www.theguardian.com/environment/2026/dec/13/conflict-bird-migration-nigeria-farmers-farms-crops-food-insecurity",
+     "quando": "2026-12-13T07:00:01+01:00",
+     "sommario": "Mentre le fattorie vengono abbandonate a causa della crisi dei banditi, enormi stormi di uccelli si sono spostati verso nord in cerca di raccolti, spingendo parti del paese verso una grave insicurezza alimentare Nelle prime ore di una mattina di ottobre, Jibrin Inusa, 45 anni, passeggia tra i filari di piante di riso nella sua fattoria a Gurdo, una comunità agricola nello stato di Kano...",
+     "gruppo": "Europa",
+     "tradotto": true,
+     "titolo_originale": "How conflict is changing bird migration in Nigeria as ‘Africa’s feathered locusts’ strip crops",
+     "lingua": "en"
+    },
+    {
+     "titolo": "Le ondate di caldo consecutive in tutta l’Australia lanciano allarmi di condizioni “pericolose e pericolose per la vita”.",
+     "fonte": "The Guardian",
+     "dominio": "theguardian.com",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/13/back-to-back-australia-wide-heatwaves-prompt-warnings-of-dangerous-and-life-threatening-conditions",
+     "quando": "2026-12-13T02:13:28+01:00",
+     "sommario": "Avvisi di forte caldo in atto per ogni stato e territorio continentale poiché si prevede che il 2026 sarà uno dei due anni più caldi mai registrati per il pianeta Ricevi la nostra e-mail delle ultime notizie, l'app gratuita o il podcast delle notizie quotidiane La seconda ondata di caldo multistato a sole due settimane dall'inizio dell'estate ha continuato ad accumularsi domenica, mentre milioni di...",
+     "gruppo": "Europa",
+     "tradotto": true,
+     "titolo_originale": "Back-to-back Australia-wide heatwaves prompt warnings of ‘dangerous and life-threatening’ conditions",
+     "lingua": "en"
+    },
+    {
+     "titolo": "In Serbia i sopravvissuti all'esplosione sono ancora storditi",
+     "fonte": "Courrier international",
+     "dominio": "courrierinternational.com",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPU1NZXzZpeTRZeUkwN256Y3NWdFZKNXl4MDdPaUlrdHM5eVJfTjhHd2N5cld4a0d1UG8zdWp3TUdHWDNHelhpaDdrR1V5bXJTYWZHaGFERXczVjMycHlHc0VyQm5vVEdYZk1PSklOd01VNEVTV3Zpd0tRN2dxOTc5Vy0xM3ZOTnFBQlV0QlpSRDRxM2J6VHZCT2hzSGJ1SmV1VjRVRjlKYmN2UUZ6Y0ozN1VYaGdfS0VDTkxVeUs0aVFZa3VZUGRNeTZFTGlUZlNlSEE?oc=5",
+     "quando": "2026-12-13T17:17:00+01:00",
+     "gruppo": "Europa",
+     "tradotto": true,
+     "titolo_originale": "En Serbie, les survivants de la déflagration encore sonnés",
+     "lingua": "fr"
+    },
+    {
+     "titolo": "Nella Seine-Maritime e nell'Eure, i sindaci attuano un aiuto per il carburante: \"Ho già fatto il pieno, è sempre una buona idea\"",
+     "fonte": "Le Monde.fr",
+     "dominio": "lemonde.fr",
+     "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQSUt0SS12VGszRFNVTDhXdUZWYWRiUjVHbHdqbUw2NlExalNYSXM2YS1DS0FoYmtMSnFfcGhiMkk3UWRKeFJOeHl0Y185MUk5MTB2bDdFX0x6U0phTkhZV3c0T2xKR0J6TVhMSlIxWjVmOHNhS3FXT3Ric3Y0S05WdTlLZHBMd2Ewc0dFZ2tucC1LSHdNZF9NaFlSaFNLMUV5LXg3LXoyazdrdm9hMTZTeU9kRUoycmlPRWlfZWxBNTVsdFNQTi1mVG1mbFdMT1MzSU15cHFrV3NuVGRIT19qMVVMMkp1TDBTSDlBWnNmVVJFTVk4WnFBZWljSUdMOVltVFA3YzNtOGtLYTF0cnQ5cDFLZWxaSDVFTElBRmxUajNFWmZNeU4wbGRLeVZxSXB2QVdiMVpXUnQ?oc=5",
+     "quando": "2026-12-13T17:10:13+01:00",
+     "gruppo": "Europa",
+     "tradotto": true,
+     "titolo_originale": "En Seine-Maritime et dans l’Eure, des maires mettent en place une aide au carburant : « J’ai déjà fait un plein avec, c’est toujours bon à prendre »",
+     "lingua": "fr"
+    },
+    {
+     "titolo": "Idee per spezzare la solitudine durante le vacanze di fine anno",
+     "fonte": "La Croix",
+     "dominio": "la-croix.com",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQnBUUWh6b3VxM1ZMODFvSHRjZktvcG9DY1AxUjMzZ21jMVJrNVNiS0J1U2tZUnBkSkxaRTUzN05lNDYwVXJqTzZCQ3QxNUtvbHhicDRWRmYxNWRzOWZJdVpWUWRYUFMzdHJ6Q2p5YU9hXzZYeFpxNHZTcnczMG5xbEpJNHZRdWN1WloweVVPU1RRaHUyd0NBN1YyZ0ZIWW9IWUttZzJjOGpyYkpkZjBQTFdJRQ?oc=5",
+     "quando": "2026-12-13T17:00:00+01:00",
+     "gruppo": "Europa",
+     "tradotto": true,
+     "titolo_originale": "Des idées pour briser la solitude durant les fêtes de fin d’année",
+     "lingua": "fr"
+    },
+    {
+     "titolo": "Il principe William, nuova risorsa della diplomazia britannica",
+     "fonte": "La Croix",
+     "dominio": "la-croix.com",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmNnYzZVc016eGhJcjlJcWVMVlgxUG9JRWJpVmJ2ZU81OXZ5eVJfNEFNbW1OQUprQVI5Y05BQ1dRelFNSnQweFdaNWpVblhseHppNjhfU0h4R2dOdllBV3M4b3l4ODlUZ0NVSU5TTl9HS25aLTRCU0tiOG1vQk94YmJJTW50WFRsTWVoRHBHTURMVXMyNkRhRw?oc=5",
+     "quando": "2026-12-13T16:39:17+01:00",
+     "gruppo": "Europa",
+     "tradotto": true,
+     "titolo_originale": "Le prince William, nouvel atout de la diplomatie britannique",
+     "lingua": "fr"
+    },
+    {
+     "titolo": "7 chiavi per il ritorno di Puigdemont in Spagna: dal volo charter da Bruxelles al ricevimento al Parlamento",
+     "fonte": "EL PAÍS",
+     "dominio": "elpais.com",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTmh5NWloMjJfOS10VktZakVGMTdYaHF5d1ExWHU5dDJrUXJwbTh2NmVfUW1hR2Yzc2plTnZTS01wSUVJTzlNRGt5T2Z5NHBxRzR6WjF4Q2NCNVJkYlZDMnNQUXE1Y2V1czVZUW9vd0lMcVpyd19HV0xUSjBoSGhkV2JOdk1hMWppTlZWV3BhWXcyT1BxcjFNYlFMSmFGYnFyWDBXd0VScHgwTlJEcnhObjlxeUJtbUd2NXJNNWIxWXNBLTZxamZWQmxMLVNCN0hqak03TzlpaDBFTXNMbnVYbjFXRWE?oc=5",
+     "quando": "2026-12-13T16:29:13+01:00",
+     "gruppo": "Europa",
+     "tradotto": true,
+     "titolo_originale": "7 claves del regreso de Puigdemont a España: del vuelo chárter desde Bruselas al recibimiento en el Parlament",
+     "lingua": "es"
+    },
+    {
+     "titolo": "Il piano di Netanyahu per rovesciare il governo Eisenkot: delegittimarlo e aspettare che si rompa dall'interno",
+     "fonte": "EL PAÍS",
+     "dominio": "elpais.com",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOY2QyMjM3RVRCZDNxN1Bubll4SXBmbFZNUm5GOTd3RXFrYndxTWRUeHJOaVNfRl9rdTJtY0lSb3F3RW8tZG56Qy1QWGk3TUV0UlR6TkE4UTctWktjblhfOVB4S2JzMTFPQ21HTzVPcU9qX2NaRnlUTlFXRGVUQURhdkVGZFJ4NDBOUDNwZUlMMTNhcmFkRlMycWRNMnFmeENqWjVsWUVHQXRkR0Nndk1UNW4xM0JJUF9OcFkwcFFrZzNfRmFUZVlCanRHcEI3aWJoZnBIbHpZZmlMd2pWbm5zb1VtYw?oc=5",
+     "quando": "2026-12-13T16:28:51+01:00",
+     "gruppo": "Europa",
+     "tradotto": true,
+     "titolo_originale": "El plan de Netanyahu para tumbar al Gobierno de Eisenkot: deslegitimarlo y esperar a que se rompa por dentro",
+     "lingua": "es"
+    },
+    {
+     "titolo": "“I contenuti generati dall’intelligenza artificiale non sono libri”: Muriel Barbery, Philippe Jaenada, Virginie Despentes, Isabelle Sorente e più di 170 scrittori sono preoccupati per gli attacchi alla creazione e alla conoscenza",
+     "fonte": "Le Monde.fr",
+     "dominio": "lemonde.fr",
+     "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxOQndOM0hfc2VNeUk3UXZDWnZNRzBfZjhkY2xnOE5wb1U0a3JIbmFYcWpHSXA1bFpfSWFBaXhFeVNBWTloYXZPV3pNd3lwakhqaDVjM0pMRGJDUDZvUFIyZFo2QTNSSTJ4Q2MxTEs2cGRCeXI1ZnZQX3NkVWxXZUJjaVV0U2lzQmtIbkFZbHZicnctVVJwVnJVemRJOVJpVzY3c01adDBwaTc3ZmlxMDJIbGZJS3JqM3NfcVV5RV9Fa1FudkhmcXhSYVdEMGdmMS1BVGpNWjZGbWlHNllxU2xtNnpCWHVSYm9rUl9KRDlPdzJKTHRCbFJmbGh0aEF1ME1RXzQ5SHNKUXNfZzFoYUxONkh0VzJ0RjVheHhONGl5ZFpvV2kyY2g0ZlZ0VlFyek5IQ01mZkg1LWN5QlJNMDZBM2lfS2Y5c01vcmxJcDVMWVI5dV95REUyOHJFTHFxbFJaTDZvbExQUHlHamVCaTZrQmJfTWNITFdnUVFtZ2xieVA?oc=5",
+     "quando": "2026-12-13T16:28:25+01:00",
+     "gruppo": "Europa",
+     "tradotto": true,
+     "titolo_originale": "« Les contenus générés par IA ne sont pas des livres » : Muriel Barbery, Philippe Jaenada, Virginie Despentes, Isabelle Sorente et plus de 170 écrivains s’inquiètent des attaques contre la création et le savoir",
+     "lingua": "fr"
+    },
+    {
+     "titolo": "Come ricordare il mortale incendio del Tai Po di Hong Kong è diventato una “questione di sicurezza nazionale”",
+     "fonte": "Global Voices",
+     "dominio": "globalvoices.org",
+     "link": "https://globalvoices.org/2026/12/13/how-remembering-hong-kongs-deadly-tai-po-fire-became-a-national-security-matter/",
+     "quando": "2026-12-13T01:00:00+01:00",
+     "sommario": "Dagli arresti alla censura dei media, HKFP ripercorre i momenti in cui la narrativa sull'incendio della Corte Wang Fuk è stata contestata e controllata dalle autorità di Hong Kong nell'ultimo anno.",
+     "gruppo": "Resto del mondo",
+     "tradotto": true,
+     "titolo_originale": "How remembering Hong Kong’s deadly Tai Po fire became a ‘national security matter’",
+     "lingua": "en"
+    },
+    {
+     "titolo": "Sei soldati colombiani uccisi in un attacco vicino al confine venezuelano",
+     "fonte": "Al Jazeera",
+     "dominio": "aljazeera.com",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbmoxYWgyLXQ4dXNReFV3aXJHU0FIMnhJem1lTmRwRVNBZkJCdGxETl9wc1MyOW1lbEFzckNSTy1xNGNjLVhsVER6cFZqZS1veEx3UDM3eEpZMU9KVE5VRFUyeWI5NmlLbFNVRk5yczJ1MTJkSTZvdXd3UXhtTDBuNWhvQl8xa1R4eklCcDdPM09oRHdiWUp1UVUwSjhwWTVjQ3QzWEpZNNIBrAFBVV95cUxNNExYSnNmcnZIcUo5THNRZWtMdGl5OEhxaG5sd0hTblRVYk1JNWVINmZUTGNrOWllal9kekE2OWhSamQ2RTJYRGJwY0ExR3BEVXR0X0lVU0pCdHY2bWduWDFqZUt4WVdWT1U3b3BVZ0NlM0lIUVJ6QV9zMEt1MmNrVEthMVRsU0RFOVd2dG0xeVgwUmZRMzk5ZF9pdTVBQWVETEFSSzc1MVNqZGlW?oc=5",
+     "quando": "2026-12-13T17:00:23+01:00",
+     "gruppo": "Resto del mondo",
+     "tradotto": true,
+     "titolo_originale": "Six Colombian soldiers killed in attack near Venezuelan border",
+     "lingua": "en"
+    },
+    {
+     "titolo": "“Per pura fortuna siamo ancora vivi”: i sopravvissuti all’esplosione in Serbia ricordano lo shock, l’orrore",
+     "fonte": "Al Jazeera",
+     "dominio": "aljazeera.com",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVjdldjNscjFQX3lLSUZNVEtuU2pmNEdFMnpwcmljQUtpRkx4SUFpc1N1blBYQzBNU2NHY2owNWZJLVBVSDkyWGdXZWlIazhDRWtfenNEcmVkcnFnYXNZNEdiWllQbTBmUUxvR054emVPNFNOcWQ4OTdkeXp4cnJVV0kzZW10S19lc21yRUxHSTRrc0lDaTQ2NVQxOWt6MTladklEYXcyN3RWLUZjdDYwbUdB0gG3AUFVX3lxTFA2eW5WX2pOWHRrekN2bVB5NHgwRExST24zNEtFanV4Qk5zYkFkRF9OVUVBdjhaZEJxaFh0ZDZ1VUE3RWJNMENsQVpncUVuc3g0eFZ4ZGc1VnpDcVJPOHNhNnRLS2lXQ01GbXJuZWI2R1hDQnp0WHJIOC1RV0dYeWY3ZGI0LUp4WkpTTVFnVDV2ZlN6NU1Zdi15dkt2dkFYbnZRUkhHQ2VmRUZCenNZLWx2YzBCQTZGaw?oc=5",
+     "quando": "2026-12-13T16:43:47+01:00",
+     "gruppo": "Resto del mondo",
+     "tradotto": true,
+     "titolo_originale": "‘Sheer luck we’re still alive’: Serbia blast survivors recall shock, horror",
+     "lingua": "en"
+    },
+    {
+     "titolo": "Libri, politica e arte del dissenso: all’interno della libreria impenitentemente di sinistra di Dublino",
+     "fonte": "Scroll.in",
+     "dominio": "scroll.in",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWVNOVTJKVlFMODhtendxUmdKQ19VQ0xqbmRzdlJLQXJ6c1RYenR2XzIwamM0NEpvWWt0R3N0UGFwSm9sVDlITUtQb3VXVGpoZ3BfQS1vQlpUZGZiaGo5TU5IVWduaHFZai05V0NlM25sV1Y2Wm9QbW5vcHBUM2ZwZDd2Uk9tX2RIeEpqbzRSb3dTZk5ZUmgwUlV1TG1yLU9NWGlIc01YMnlNTFVmM0VUNDVuakpYQXNFTjRXRQ?oc=5",
+     "quando": "2026-12-13T09:00:00+01:00",
+     "gruppo": "Resto del mondo",
+     "tradotto": true,
+     "titolo_originale": "Books, politics and the art of dissent: Inside Dublin’s unapologetically leftist bookshop",
+     "lingua": "en"
+    },
+    {
+     "titolo": "Telangana riporta il settimo caso Nipah",
+     "fonte": "Scroll.in",
+     "dominio": "scroll.in",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5UHpTWmduQ0I1RGpKNGlzLVJ2aFM1MW9obXZnUnRVcmdYdHJPMExHN2xkODJSOUhVU3NRTGpZanZoZ2hNcy1SNkVpOTdwYWpWMXM4dGxIcDNsNG9aaVZwMDNnUUJPaGY2MWM5RTJQekNwbmV6NlFMVNIBfkFVX3lxTE1mVk56NDhLY0g3X1h6ZWNwelppYXpOdWJLeFZvTDBIc2IwaDVVYTJMVXRMckM1T3J4ajFTNGJCcWw0ZjBhTVY2MjlNTi1ERmlVN2lYbm1pdzhCRkpJeGZFb1NtZzJsSWQza1NPVl8yRGhxcThIc2QxZXhLVDY0dw?oc=5",
+     "quando": "2026-12-13T05:11:00+01:00",
+     "gruppo": "Resto del mondo",
+     "tradotto": true,
+     "titolo_originale": "Telangana reports seventh Nipah case",
+     "lingua": "en"
+    },
+    {
+     "titolo": "Uno spazio notturno per l'arte digitale: teamLab trasforma gli storici giardini Hamarikyū",
+     "fonte": "Nippon.com",
+     "dominio": "nippon.com",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wOGd4MHBFQWNnLS1Sc010VDlnUklTWWFONW55RlBneW9oNmRpRFU3Sjd6Ri1PVmRFTzI0NE9McWVPNGVLZ1RYTUhZQ3hBTFk4MWVJMw?oc=5",
+     "quando": "2026-12-13T01:00:00+01:00",
+     "gruppo": "Resto del mondo",
+     "tradotto": true,
+     "titolo_originale": "Un espacio nocturno de arte digital: teamLab transforma los históricos jardines de Hamarikyū",
+     "lingua": "es"
+    },
+    {
+     "titolo": "I dati mostrano che le emissioni globali di carbonio delle aziende produttrici di combustibili fossili hanno raggiunto livelli record lo scorso anno",
+     "fonte": "Grist",
+     "dominio": "grist.org",
+     "link": "https://grist.org/international/global-carbon-emissions-from-fossil-fuel-companies-hit-record-high-last-year-data-shows/",
+     "quando": "2026-12-13T15:00:00+01:00",
+     "sommario": "Secondo lo studio, le emissioni derivanti dalla combustione e dalla produzione di gas sono aumentate di oltre il 10% dal 2015 e anche l’uso del carbone è cresciuto.",
+     "gruppo": "Stati Uniti",
+     "tradotto": true,
+     "titolo_originale": "Global carbon emissions from fossil fuel companies hit record high last year, data shows",
+     "lingua": "en"
+    }
+   ],
+   "a_parte": true,
+   "descrizione": "Reportage e approfondimenti internazionali su comunità, ambiente locale e città, con più spazio alle testate non americane.",
+   "traduci": true
+  }
+ ]
+}
