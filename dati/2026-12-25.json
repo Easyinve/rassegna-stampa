@@ -1,0 +1,501 @@
+{
+ "generato": "2026-12-25T12:27+01:00",
+ "temi": [
+  {
+   "nome": "Ponte sullo Stretto",
+   "ore": 48,
+   "gruppi": [
+    "Giornali",
+    "Giornali locali",
+    "Stampa specializzata"
+   ],
+   "articoli": [
+    {
+     "titolo": "Ponte sullo Stretto, Ciucci \"Studi confermano: grandi benefici su Pil e occupazione\"",
+     "fonte": "La Gazzetta del Mezzogiorno",
+     "dominio": "lagazzettadelmezzogiorno.it",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYVJrUkN1T1RtQXRfLXg0RTZyeHJoaEdnMjRJZW5KY1FDenNLdzdnWFByblpualI4c25qd29aelB3X05xeU5QZWVCMFhvY2E1MnNmNklQU2VCbGlKZGhjRjNlOVlvR00zUlVIQXpxMXUxMjNtVTE5ZFZGRE5jbGE5dE91elJ5SnBXdUxFelFDdWJXMGtTejlhMU5LTlpkMzZvUkdXWmlYREc1cFI5VFgtVVNqaWhlLXJtc0NGdXZ1WE1LRTVOLUJ5cHp4czRscmhaeHZBSE9Ra0pya2xJTDFTSDAtUQ?oc=5",
+     "quando": "2026-12-25T12:15:09+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    }
+   ]
+  },
+  {
+   "nome": "Grandi opere",
+   "ore": 24,
+   "gruppi": [
+    "Giornali",
+    "Giornali locali",
+    "Stampa specializzata"
+   ],
+   "articoli": [
+    {
+     "titolo": "Viabilità irregolare in un cantiere della Pedemontana: multato e denunciato l'amministratore",
+     "fonte": "Gazzetta di Parma",
+     "dominio": "gazzettadiparma.it",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZTIybTJaS3o0QWktV1M3UjYwbU1yNFV6ejN1dE9JUVAwZElySFFiYUU0V25FZWdSM192Ty0xdDNVQVVMdUYzV0tXc2ZfVHpoUzBBbGFpSERNUG1YdjNOTy02VVVpblZHaExFd3hzMGhTQmdOTmxobDJYT2RKZ21udkdiSWdaSVRQTExLMWZtMGtUY2tycTRlekFXcE5kY0ZROW5Mcmo0aE1QS01qRkFQN3RyNlE2NkNrZ29UNElkMzNPUHhmYWV6TXFLTzRFR3c2dWRzQkFmSVFYRXhQRzRmR2d5bThyVDQ?oc=5",
+     "quando": "2026-12-25T11:32:40+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "La Pedemontana resta veneta, pressing di Confartigianato per pedaggi più bassi",
+     "fonte": "Il Mattino di Padova",
+     "dominio": "mattinopadova.it",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONjlDYmtHbENMRGlfQmtZWFJ1RGxEVnJGYjF1MDdnU0ZjWnJjZEtTdG1zeWVMLU1lUk02SkM1R1RSOEhpanhESzNPNW13ZnY5aXBKTVg3NHl1cmtqVHlvcjVMV1B2V1VSeGFxU3FWRzVOWFZHUnBWY1VQa29tNmNadS0yMldXcHpLSFJ4LV8tbTZJbTNYVWRuU3RHNHNyTkxtZFRnY1ZnOEowNkM2RkdvZ3hRQnlGd0xpYmNYbGZnc1Y1UQ?oc=5",
+     "quando": "2026-12-25T08:13:17+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    }
+   ]
+  },
+  {
+   "nome": "Università",
+   "ore": 24,
+   "gruppi": [
+    "Giornali",
+    "Giornali locali",
+    "Stampa specializzata"
+   ],
+   "articoli": [
+    {
+     "titolo": "Accesso a Medicina, la CRUI: \"Non siamo contrari alla riforma\"",
+     "fonte": "RaiNews",
+     "dominio": "rainews.it",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQS3ZnbEpMVEVILVk3VlNWemZlb3cxS0NocXpsd3dQaThMNjBSWVFJMjQ2WkhNcjUtNXdPcmFUVlNhcjE2eVlEYzBkRUhHeFZsUkpoNklkQlVscmZxdmJxb1V6cTVGWGsyYWtNRmtBWFFfdXF4S3JQYnlDekg0a2pKNHdTU2lNM1RTd0MtSXh1WnlHNV92Y01haGE2RUdxa3JVUEYzaVVBOEY4akdEem9rOS1BZE9CMjJPZmpFcXRGOUNYVG5iUVlMSi1jb2lONWNqVlFJV2UxS2lyMUhqV3JSQy130gHnAUFVX3lxTE5hTS03bm5zQnYtWjZOZEVUZTIyMmNDdjZDbFNIbkk5WGpUMFZtYk5Oa3JNY0lsUlRGc3Vjc3VlYXhxN3VvbjJTRE0zem1yODJ3dmpwTm5GLUtick1LZkU0OWo2LWplUU1sd0RKbTFxbmo0R2k0Vk5PLTVndzRpaUxIcHIyODNHVXd4bk9lUER3Mm8yMFQ4MmZINmxidTNXbk4xVUZNMEFJQ0l6elR1X1padFJTN3lveGN0ZmtnQU5LY29YR2RpWFhSQTEwbFpwQUhGQ29oYnBjMXFaTkw4OW5kNk50TUp6Yw?oc=5",
+     "quando": "2026-12-24T17:56:54+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali"
+    },
+    {
+     "titolo": "All'Università Vanvitelli ricerca e sperimentazione in Oculistica",
+     "fonte": "RaiNews",
+     "dominio": "rainews.it",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUzJncFB1azZXZU9RdmZzZHZ0Zm81YS01QVdXT2VmZjdOU2VXRENiVU5ISFJaalAzdG85YWhqTkl6cjdyb1JjZnY5M2pvYjlFV3gtcUhXV1JZa0MtQ3lpOFRKbG14d0ZvUE01bk1wZ0Q2R21qNV9DN21RUG9JN1N2TmN4MlA2REJqdk1KeVJCVHN2X2NrLXhNZ2JqSnZEX3R5UFljRHRpOWtVZ0lzMnc4aXIyaXlzcmRYTzdqOTJrb2x2X19KTEtnWVF3VmRSdzVMUVhZTlBCZlhaTEV1Mi1fVEw1Mnkyb0xKbXJGR9IB8gFBVV95cUxNYU5KYURSVE1EY2RiRC1MeUJuc1F6ZGZxaVR2QjFial9Vcjg2ZU5BTFBxZ3VVN1hwOGhtVV96amt4ZjlLOXQ0alYyZmh3Ymt5dTVzZ3U2d2lkd3k5ZXppckhYeW92Vmh5TVkxaWNVWW5Wd3BXZW5UTkt5TGFidUlwSXM0X2ZBazNUQkt3Z3pLWHZhcnJWYWZpaWhQNlJMcjVxdHFFZUw4TElhRDVCU1FIQXhwNFFoanFCMlp3UEhQTnBqU2c2a1FTOHdpbVl0NmVlX09EdDlEZHh2bWE0QXRzMHloY0NFQ19EdEVQTWg3NS1CUQ?oc=5",
+     "quando": "2026-12-24T14:06:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali"
+    },
+    {
+     "titolo": "Aurora, dall’Università di Ferrara alla Ruota della Fortuna: com’è andata",
+     "fonte": "Gazzetta di Modena",
+     "dominio": "gazzettadimodena.it",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQ3dvRmJzUnpLNF85T0U5a2FxQlByN21FZy1va2M4Vmh6TUtTMDI5ZGcxaE9HSlZyb2c2S2ZSRm52aDl2b3E3Q0FYWnBhZVBIWWRjT1lEVG1zanVZbUw3RHF5X3RxcklwZERHSU10ejV2eEItVWhjdmdsUHRydG5YV25lV2JFaUpiWEtjMkpSaDFXNk9fMHVkZ0JVOTRlaml3WWV3ZHA2MGF1cE16YkEyVTU5dmVVdnZxVTRadXJUS0o5SE1qOHVjeGlpYkpWbktPRkpDdVB4WQ?oc=5",
+     "quando": "2026-12-25T11:08:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Tg Università - 1/12/2026",
+     "fonte": "La Gazzetta del Mezzogiorno",
+     "dominio": "lagazzettadelmezzogiorno.it",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdnlyNDZqQUR6eUloYVgwdndaZERCZU0zQjVHV3BSTjBCSkRnb0pPaGo4M09JU3ZuVTQ4czE1Ykx5X2xmbGM5alpCQzJpb3hSVXNyU1MtN1dkWjVOVnl1VzU3WDNwS044S3haUTJCdFlnRGRqdk1oNTFVWjB0UzJlc1g4SGNwU3BLemthTS0xd21qdTluR0tj?oc=5",
+     "quando": "2026-12-25T00:15:37+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Padova, musei e palazzi dell’Università aperti per le feste: la lista completa",
+     "fonte": "Il Mattino di Padova",
+     "dominio": "mattinopadova.it",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLVFMaEJhSlhkclBDSEN1bFVLREMyVldKbTItV01sdThOb1BTbUN0MVowaVhhbkRwOElvY2drak1JZkplUUdmUi0zdHVXZlkzRkxLZGVsekdvdlJob3RueWpOTnBmeTBSSUFMQ3pvT1hVUFRNby1tTWdFc3EyWU03MG5VZWlidFVSUmd5UXNHbFVvV1FZczZCbTlIeFVaZGtlUEhUREhB?oc=5",
+     "quando": "2026-12-24T12:40:56+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Ho già sostenuto alcuni esami universitari: posso farmeli riconoscere nel percorso abilitante?",
+     "fonte": "Tecnica della Scuola",
+     "dominio": "tecnicadellascuola.it",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN1hMZWx5RXRDbUwxMXU3UThKQmNSNlRFM0czR1V5SXh5QUliX0tDQzJKRm1RTGhwdFd2NU5nSG1WRGZlcXdnTjhjcXpDVzJFbnRSYXg4R3NyNFVTbExYOGJuZmtfeGxoQVNESzB2OEFmM0kySjJOTHJDRDFSUmZicDM0QXJESVkxVlp4MHdSTHFPeWJlR2szeFJIRHRfS0h5Ul94SlNBcjF3bXVvNkNjWktPYlBfTk1ZQTZVV0JQX05tQ0Rt?oc=5",
+     "quando": "2026-12-24T17:35:14+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Stampa specializzata"
+    }
+   ]
+  },
+  {
+   "nome": "Sanità italiana",
+   "ore": 24,
+   "gruppi": [
+    "Giornali",
+    "Giornali locali",
+    "Stampa specializzata"
+   ],
+   "articoli": [
+    {
+     "titolo": "Allarme rosso, l’Ai applicata alla sanità smette di dare consigli validi se il paziente fa obiezioni",
+     "fonte": "La Stampa",
+     "dominio": "lastampa.it",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaHp2ZjZ6RW4zOGdPZjcxY0ZaY051eDJFRHE2Y1haWDRvV1FoS2YxekY5VzJQTWhlUkpsVnpQRE5HU3ZJTHI3dFJQY0xGb3ZBRXFFOG5kcWE4TnpBX1pRUnhhN21KUEIzQmRlcEkwTHVZM20tLTY2TXVteF80NnZHYUdzQy1scWRHdHg3ZVV6STRhemNEQ1E?oc=5",
+     "quando": "2026-12-24T22:55:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali"
+    },
+    {
+     "titolo": "La sanità oggi, tra fiaba, risate e amare realtà",
+     "fonte": "la Repubblica",
+     "dominio": "repubblica.it",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRjN4NWQzNDdWa0JWUFFUdFpFLUFQeFFwQlV1LWZiOUlaRzlqcEdnd1UxSC1OWGxkeFRHa2JPZ0U2TklnNzRUV1FmeUhrU1ZhWnFLNWVVdVE0NVVnT2t5REVlNWJVTDdfTkZsMHlpU2ZPNE1RbkMwMjhGRGtOSkxrVVM3OWpsQUVGdWhzX3VHRmZtcDhuV3BzWk95bDN4czEzLTg1VThLNVdiMHhmV2Q3Z3BoTEVaTURr?oc=5",
+     "quando": "2026-12-24T20:03:56+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali"
+    },
+    {
+     "titolo": "Medici di famiglia, una metà lavora a Natale mentre oltre 8 su 10 pensano di lasciare",
+     "fonte": "AGI",
+     "dominio": "agi.it",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZUlUV2VhY29seDBZNS1IVWpEV21SY25TVU43MWcwMk5oaWtuNFFpeTMyaXhyWXk4TkR1VFA2Y29GcGRNOUdaSWRLTWxFQ0pDWGJIdmpPVzFrQlExOU85ZVkzY0JvN3pRWGUwLXJ1c0tpR3FuNGc2UWNXX19BcV82Yw?oc=5",
+     "quando": "2026-12-24T16:17:29+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali"
+    },
+    {
+     "titolo": "Sanità, accordo tra Vaticano e Piano Mattei per la formazione di infermiere dall’Africa",
+     "fonte": "la Repubblica",
+     "dominio": "repubblica.it",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLUgxWVh6ck9idS1aU0o4alBzZG9qeUdCdTNTLUU5dDJnTmxTTlptdEJEUlBNUEFnaHJBVld3WkJ0a3gwUEo2MDFmRExqbzZ3MTNlaTJfdnlZTG55YzRJaG9NOXYyblgyemo5NGI5U21na2JEb2twZXdrTGF2SGI5c3RUaHQ3bjM0aENKY3JKWTVQUlhCb1dWNjh0eGNKWURPdjZBZ3ZvMHh6LU9vT2ZGSGV0QVV0U2xsUURaZTNWMFNYU2VHREE?oc=5",
+     "quando": "2026-12-24T13:48:33+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali"
+    },
+    {
+     "titolo": "Professionisti della sanità, la burocrazia costa 4,3 milioni di ore (e fino a 2.400 euro a studio)",
+     "fonte": "Corriere della Sera",
+     "dominio": "corriere.it",
+     "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQeERZcG9SVjVFeERoWm5kVGM0S2p6cmNuNGsxaWFoLWE3QWgzX1JHdVBMZExxMmJRRWxPVVpXY1FtWTExdmZETjhBQUlsekVsSmJoeXY4WE03dVQwYVg5RlZ2Q3Z1ZW93UkxqdExHNzFCSkpNaEo0VnBJRndFSjdmbVRfNDg5UjdSakd1Y25KYzQ1SXhqam5xb3NEaVh6ZW8zUzN1VUEtWFQtUjJvaVE3SmxzUkRDRV9CakYydEp5RDZ4RG9wVmtIaC04N2hETjZPLUlwUE96d25OOURoTE9SNWFHS0xXeFdIcC14Tkc2RW9nMHVGeHA5NmVtVDVkWGgyOHFDY05qcEd6aFNva2NOZjAwN1BGZDhndWg4WlVIQ3VMcFZOeGhMOVgzVTc5Q2dITWfSAbcCQVVfeXFMUEpVVUNKRnRlTEFlcjlGN1UydUxLNk5NZ1ZqdkhzcHhIUzl3UnRiZll5SGlRdnZleGRLUGlqc1R2UENyMEpVTzVBa0NaUk5vWnowRktTaVFGSzlrYmVCa3JBb2piQlhNdHcxNjdxUEFkdENkeDE2YTNNVXhzS0x0dHl2dGxNOXROM1UyeF9uX0dlLWcxT1dZRWc5NFpoVHJVaXJRTXlOQndxNFppTUozRTRScVdiWE1tc2EtdUZSTmd1bFdnRXI3c0pmN1dpVy1zMlhncWNUblJDc0VkaTFQREVhZnpUY1NaVnVudkVwLW4tN2tCVllYWDBZNjlsSDRJYWpLRnRCWGtNeF83dHRvRTRNazc4SF9uQUpTT2hBTElick9NM2x4bHUxbG9wRmprU0lwNTFZMU0?oc=5",
+     "quando": "2026-12-24T13:36:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali"
+    },
+    {
+     "titolo": "Sanità, da Roma ok all'aumento dei fondi contrattuali",
+     "fonte": "RaiNews",
+     "dominio": "rainews.it",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWmdCdzJmTUN4bzg0WTN1ZUJVV1AzS1dkT3hiY0hIeGp2T09ZcGh4R25JeFRTVlNsYlkzVDg2NlgtWmVkcFNOZGZPWWFVYWJFd1lkdU1oZTQ1dFhobHNjVnRhYXo2QnJzVEFvV2dYRDk2ZGttZWVHMWRla3d0R3R3LW1Bb3pZR0VZTHE3WVZGZUxRaHkydVUzc3BHOUFzOWtnanM0Z0xVQXAzc3JLUk1RbEliTTVicTJkMXBsUjR1cE5mZHZPU2Z0d3VKTDBwMnVYY1pXVHJFOThMUdIB3wFBVV95cUxPTUJZa0s2ZkhXT2R6ZFhnR1l1M3pleFB2em1uNmRHS2pwV0o4OVYyUG1VZ1A4S1pyTGlfdWxDa1d2RldYeEQ5ZldCNlctVjBfOXFjU1l1dTZDOHhsUnRIX25oRjNsTE4tY2EyYzcyUG1OTmRhaFgxM0pJUUl6QjNyb3hhU25qaHRTYWYyUE1uVmpLMXZ2LVVYX0xfQy1COGdST3RQV1VuWnROM0hnd0txSFlOYWgxWUtkSWZUSHRKaGI4b3JaX3pFdW9YVW5laThFdW1nWU5hdnpDcmJHd2hr?oc=5",
+     "quando": "2026-12-24T12:41:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali"
+    },
+    {
+     "titolo": "Lucca, l’influenza mette sotto pressione l’ospedale: a Natale reparti pieni e torna anche il Covid",
+     "fonte": "Il Tirreno",
+     "dominio": "iltirreno.it",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNb0ttQUQtc01UR3UycnBuTEF3RjdFcm9MOUhDVTNuZ3ZwekdGaXFBaFdNQmZkb3FrSWFhaDRlUi0wZjY1NTI3OE50VjJhVk14VHgxMG1fVTZ4LXVWYktKU21vZ3I1azlLcFFKMzRuemMtR3R5QWR5OFFtaUVQdUIxWG5VTkJXQWRCT1pVNVZkcW1xbi1PWVFKYVdzWUlqbjJsenI3VzlGWExzZXJ4MWY4WEhWV2pVcjJrUnVhY2RNYTJFOVJ1YTFrUWhvb05OcE9GMnFvZk5TSQ?oc=5",
+     "quando": "2026-12-25T11:27:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Dal nuovo San Giacomo all’Umberto I, come cambia la sanità a Roma nel 2027: tutti i progetti",
+     "fonte": "la Repubblica",
+     "dominio": "roma.repubblica.it",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNM1NXQ0R3SlgzMFlmQ2FwemE0SkMzbUVOX1gyc2FlcGt5N2l5clRzb0E4YnlqeGJ3TE9rS0Z2SFNzLWZRZU1CNFU3TXp6SEl4ckwtTGNmeDdQZDEyM0w0NmZmc3ZET1BVMGQ1YTRPdVdhSzF1em45VThEQWlKb0kxRkcxdjgzcWRnY1I4R09TMTZ0cGN3U0k3WEdyWnhXTHA5Ny1ZaE1hd3hOMW14dF9ORjR5N1Q0TFQxY2dub2Q5TlFkdw?oc=5",
+     "quando": "2026-12-25T10:50:45+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Silvio Garattini: «Le liste d'attesa sono anche colpa nostra, ci sono nove tumori che dipendono dall'alcol",
+     "fonte": "Corriere Bergamo",
+     "dominio": "bergamo.corriere.it",
+     "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQMFFHcWFEU2tmZnlYbmNLcWNibUIzZjJ5R1hUUUlFZnNETHNFbjI1T0NZcEFyNzJqRHB6bGItelZ0RTBDVlFYSURWSEVqTXo0aXZvWTlxcWsyaW82OFBMRUNCMFVuZERFdkRzSjJYQmlUb0NWeS0zRERlaUc4UHlQdWxXS01jUDNWZ1Zpd0NncVpTb1VUQVVqMjIyZFRwWkpzcl85d1JyZk5GQXMxVFA4V3pmajNNMnkzM1JFSlZfdDRaWldRV1NwU29PMFUwU0ttSno0NkppLUpVQ0h3cTNTdjF0RFg5aWU0bC04RG5rakxSM1V6ODM1bHNtNjhUbWQxUlFFVTFwNlFaVVVvLTVmNl9zWWZaelN3cHRYZ1JESnpRbl9zdHNCQzlBTnBlcVp3Rm1tMVdidFh4NzJXbTBJ?oc=5",
+     "quando": "2026-12-25T08:18:14+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Sanità Liguria, Nicolò “Svolta su assistenza domiciliare e case di comunità”",
+     "fonte": "La Gazzetta del Mezzogiorno",
+     "dominio": "lagazzettadelmezzogiorno.it",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNT2duSkdrc3lWRmp4VG5fSWZrQXJaeUYzZS12U0tmbEhtZEtCc1dWbVhDS3lHVlpWMjc0enp4dVdKSEZJRWVMTlNUa0VVTm5CV2V1WTBlV0NpeW96ZHpfNDZjbkY3aXVOVVJNWXRwZmY0UjFuSngxa2ZpRERFN3E2RkhMTG5laHowaWJKOGRrVzI2QW5wZ2lESEg2Tk51T2dNVEtOcWVmLUZJT19zMU1MT1dDTGdQNlkxNnhfa0VlZ0J6ZndmRnc2dmxZbnVNbHVKYlFEM1ZIbm1uUQ?oc=5",
+     "quando": "2026-12-25T08:15:39+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Sanità, il prezzo da pagare",
+     "fonte": "LiveSicilia",
+     "dominio": "livesicilia.it",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16SU56c25TeGY0Z2R4Q25pVWIzRWtRWmRPR2VZNE1tLTlWNmxDYXdHdVdoNWtQak1yWmJFTUo0M0FXOFZrRXgzXzc2VER6YXVqU2wzVmp6MVIwNGp4MTNN?oc=5",
+     "quando": "2026-12-25T08:00:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Liste d’attesa, organici, territorio e fragili: sanità, a Verona urgente un cambio di passo",
+     "fonte": "L'Arena",
+     "dominio": "larena.it",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQmJuWE1tMUVsSXZGZ0hhc2NXYWtsd3NXV0d6QnNmWVhZRnJmNWI5OW0zYjNWZlRRUFRtMXpOZVBsTVdXZnpyMEgwT0w5MDllYll3bklIMjUwT29yUUc5cXZmSzJZMmJNQmltVVJEZFBlY3pDNkNTRHVZbGNGdXVWeTlibHhSQzE2MXRLbVpiOGtiakE5d1QtUnVickcyX3hnSW92WlhsUzlIWUZ6VmlhYjdSVEVwV1o5VGlXNWNFcUxIc29VN0NiLUlLNmp5a090WVpzaFFHZ1ZlREp6ZU9j0gHkAUFVX3lxTFBicXc2TG52dGx2Rm1vbFVRYnJlVWJuYmRCWjV2N2xqRjg4ZzFpbXB2YUNWdzN5OHNOcnlIa3JTTFZIRWNIdEhteHF4SGczZ1dJS2kycDEyX0pfUlprUVc1c2ZQRC16T096TFF5UDkwYUJFMGRzZDlybEdnNF9BLXprTTlUdFZhbGYtZ1ZQU2NSMlc4TXhRczJfSkJ4eGxnMGU2T3ZvSHNydlFpMldNVkx0bnZrRkJFaTJteVI0Ym1XM0xhWTdzclhRdFNUYzd2YTFFQ1l3WlVoVmZyVF94bWZKVmZqTQ?oc=5",
+     "quando": "2026-12-25T05:04:36+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Medici di famiglia a Monfalcone: esce Pierotti e entra Siliberto",
+     "fonte": "Il Piccolo",
+     "dominio": "ilpiccolo.it",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM2FPQ3h4aGVNM3BCclFoWVBWZlk5S21XRGwzRVpKOXdZN3dFNmdRUldZaF9Yek5mTXpnSUgxRXNFVXIzLWs2ak5VQ1VrTDFWMnpCOTgyanNoX2J1bG4tajc0OHJPVGpydGhXeWRLVjlvcDhhbVNfQ1pyb3lwbE13dnItaEc2SndMUDN4OTNsMEUwSE9objM3Y3JoeHhSVzR2OUVUWk9FVko?oc=5",
+     "quando": "2026-12-24T18:23:26+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Investito da una moto, ha fratture e traumi in tutto il corpo: in ospedale in codice rosso",
+     "fonte": "La Nuova Sardegna",
+     "dominio": "lanuovasardegna.it",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTGFIdGxfLTkwYVZMdzVsOHJMOW1abkN6S215eTJacXJURnJUVFdmdXF2LW9mQ3UtTnpJZF9HRS1NS1g2SFdwdFhuejBLNE1mZXVhcTd2dWFFZE1CYnRkX1BnSjYyWkJHX1VDVHZyQndCTE1LalZZRTZIU241RWRnUXQ2Ymc5bEVpdjJKeG1FaFZZcTNUSWFWRUZpTzllZ2ZNZXoxRDRiYXpxX2dxNHl2NGxJNjZsVHRCbXp6TWU1VzRhUEtuZDFPNHhILW5maS1HSWc?oc=5",
+     "quando": "2026-12-24T17:04:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Sanità, la crisi non va in vacanza: sette paesi e migliaia di persone senza medico – La denuncia",
+     "fonte": "La Nuova Sardegna",
+     "dominio": "lanuovasardegna.it",
+     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZmZWZG9jcHR5dUNfTERCaE44RU00cDNldk9LOXZCRmZXMnFZOFlIT1ZWVUh5THFRQTV1Nmw2bUU1X1oyaDZtNHY2MXI3MndINWo4cjFxU29WMW1kQk9TV24zMExWUU82VlBGd2hpblV6WjJnaTN4QTZTWW42V0xUbVAyZ0gxU1Q3MGRQaEVGbDhsV0tpQlFmR0hCRE9jTUtlSWRlWnJMYVFsdjBPTUtGVTUxNHh2cnNOTWNHVG9SWGI1ajM1U3FGNFB2WWE5WGZFZGdINWFPSUUxRzg1VDBseWxWbmxyQXFCVVpxRm1WejBlVGRLakx4UHNRVQ?oc=5",
+     "quando": "2026-12-24T17:00:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Quando la sanità funziona",
+     "fonte": "Gazzetta di Parma",
+     "dominio": "gazzettadiparma.it",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORi1qeVJVenJXZ1BTejVXNWJOYkpZaEV3emdJMkFsY181eDNkRUQ0di1zS1NSRVkzX1RKWU11ZFZWWVZWZmpLeUx3NnpHVnE3THNyQXhpb2ZSX2xoY2tURmhyREZ5allSTzV0b2NwRFhEaVZiS0sxUFFrOGZhTGs0XzBXR0NFS3pIdlpsZGpfV3dzdUhQSmFlSlhZaGRHSnFFY244?oc=5",
+     "quando": "2026-12-24T15:07:31+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Manovra. Il Ssn compie 48 anni. Ma la sanità può aspettare, le elezioni no",
+     "fonte": "Quotidiano Sanità",
+     "dominio": "quotidianosanita.it",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYjlQaTJlYkFiVm8wWGVZWUduUS0yWUpVUnhlOEFJS0VCeS1VOGNsTmtEX25JZ1ZWbXF2WWgydjZHSzI1MEFDOHYxcUVKbW1neUFkTHJ6ZWNrV0J4bTVfZlVaYXhpZ1RmZ29NcVFMMFdfZWNZYkx1eWlKTm9INmxMeXYzdmJtMVhQWnNnVlpnQThKVmJ4SXptRmZQbTRxQzhSUkRiSWtsVzk1VVA4RUg4MHFkVDdSTy1mUEE?oc=5",
+     "quando": "2026-12-25T09:50:04+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Stampa specializzata"
+    }
+   ]
+  },
+  {
+   "nome": "Concessioni idroelettriche",
+   "ore": 72,
+   "gruppi": [
+    "Giornali",
+    "Giornali locali",
+    "Stampa specializzata"
+   ],
+   "articoli": [
+    {
+     "titolo": "La norma contestata sull'idroelettrico e la grande battaglia d’interessi che c'è dietro",
+     "fonte": "Avvenire",
+     "dominio": "avvenire.it",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVGNnSEFieTJjdlhzVzByZ29saGJqeEhDU0ZwUG9UYUVVSjhxbUQ1d2E5RjFQYWdDQXVDWlF5Y0E3dkNKeHhJNjlORmZGWktvN3N5NEtfZll2UmI3R2JOdVE0eDNUTHd1UXNtdHp0X2pJVXNickFLWHc4ZV9reU10QU5tbzc5TFI1dGFrWGwtVkdKbkhVb0xQaFBJTEFHR2tSdGk4cE9PdGpEV1JDVnNLOERYNkhfazZqLTE1SjFHVjBjdw?oc=5",
+     "quando": "2026-12-23T06:42:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali"
+    },
+    {
+     "titolo": "***Ddl bilancio: Albano, impegno Governo avvio tavolo con Regioni su idroelettrico",
+     "fonte": "Il Sole 24 ORE",
+     "dominio": "ilsole24ore.com",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mTy1nYmpHb09keTVScFlJMW5HdWZmU01oNXNzZFhxV3U4Nk5GUnU0NUROZTNvazh3V0NIZG1fLTNzMnlXblNIUTMwdkxKWElOOXZ6clVRbkNVQ2tYSzNCQko0bl9Jd0hQQjFJUVBn?oc=5",
+     "quando": "2026-12-22T18:35:39+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali"
+    },
+    {
+     "titolo": "Idroelettrico, Casa Autonomia contro il governo Meloni: \"L'ennesimo scippo centralista, giù le mani dalla nostra acqua e dal Patto Degasperi-Gruber\"",
+     "fonte": "il Dolomiti",
+     "dominio": "ildolomiti.it",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNll1SUQzS0F1N2VPOFNQR0xORWo3QXY1VllMUjFYMFJSSmw5NWFod2hqZVBNMEZPU19zbG10cDN2RjFQZ0RzbzdOcjZnc1ZpdVd5VzJPSkVtak5ZTlFYQXF3OGtMODczWVpDc2NSWWEwcXhFUEF4X19qVDFMdU00dmZBcTVkd3VBaFVETFFzYUVLQlhRMlcwYXctMHdBM1RCN2JBZDYwNVZOVHQtY0JjZ1RWcHREcUIxVXFNcGJpcW5nZ1FlUjAtQUkxN3lfVEtaZTZhUkpLZkV5dmtHVlprNQ?oc=5",
+     "quando": "2026-12-24T18:45:04+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Fine vita, Ipab e idroelettrico, Zaia: «Il 2027 sarà impegnativo». E sulla candidatura a Roma, il presidente del «parlamento dei veneti» nicchia: «Chi lo sa»",
+     "fonte": "Corriere del Veneto",
+     "dominio": "corrieredelveneto.corriere.it",
+     "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNMXg5ejc3X0FaNGxrMUhfSzliemh2Rzl3aFpxUjdjZW1pRy1lQVNnNmVEVVFIRTUyUVRPVFRkNTgwT2NUdGVxTVNvaVphUHozam5DN1UxN2R4VXJCSHdsb3VlcDRSQnpubWRpQkNtY1VIbG9UWFBONWJTYnpNNzhNODVCbzNoWGhwdjl6ekJTNWN4NkdvVnBKaU1pSlFkNEs0cjJzdnBQRjBUMXY2bkxnWkRCdXRkUzVSbWc0ZXpHcDFQQ0N4MEhfaEJnaVFJdElZZFUzM0Q0OGRaVzdvWHFPR202ZHpYcWJROWdSSTNlS09pUmUxaml3dEcyV09RRTY4NXpXdEo0YlE0Z0RYdWRXQXhuaXJmbXhJU0gzX1RrWDFUWnl2WlkzdFFOS0NKT2prYmplaktoS0swdE1keXRRdk5PM0JHcnBNMTZvZHh0bTJXR1NJMDZQeURYNnRmYWRMeGQzNVJn0gHrAkFVX3lxTE10cTRlLU1GNkpkaU1FMVNfSEtCeFdORWxYMC13WXFzZnFQNVZfdXRTMmRySHRvNkJHc0VSR09SelgyTHl2TFdkZEVsVUxWQUt6RHhYQ3JPeU5XS1hBQXJwLTJGVVNiLVlGd2NkNXh3MkRsOG45QUdoLTlxZUs0Z0VHaU96TUhycWFrOG9yVmE4VjVtZFRaWkR5MDVOUzRBUzcwTldyZGtzNFBqUHhLalo2T0czaUhnNmNiOTRPMFg4Z0lPUTZ2WTBzejVMcDZ3b2pUU2ROR2FHUEpLMFFHcGx5b3ZpRzVyQ2ltOUw4aTdQb0FSb21SNTl1T1F4OUUzTGtCRFpOeFpNR1YwUGQxeE1keWZXNzNRd1p4T19LSlFNR21EaGcxNkZfMnpyLUt6bGpfUURERGZ0bFdEWnNaUU50b3FlR3M4NHNyQlhuV1N3QzVDRFEyY0hkbGJsaHAtUUpmM0RSRWcxRGhRbw?oc=5",
+     "quando": "2026-12-24T18:38:48+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    }
+   ]
+  },
+  {
+   "nome": "Aree interne",
+   "ore": 48,
+   "gruppi": [
+    "Giornali",
+    "Giornali locali",
+    "Stampa specializzata"
+   ],
+   "articoli": [
+    {
+     "titolo": "Ventasso, dopo lo spopolamento anche il rischio isolamento: \"Tutelare chi lavora\"",
+     "fonte": "RaiNews",
+     "dominio": "rainews.it",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdTJpcVA0TE1XSEpkbnZIUUU4eUduZUlxTzZfRU96MmJ2MTU5NGZ0MENoTXFqcDA4aTN1LXM2NXFRcXl2bG1HTHgwUy0yLXZQRmJId0NjUS1GX1J1aWRrZDFhS3NjNEJGWWZ5ZGpqblVia0QxbHVMVDYzT3FhSklucndoWjhYdlgweGYyV0FQaE5TdVpWODM0WURtTmlEX1ZiTElxNUkxSlFiXzFXbGZvSHcyc0ljX2VuRUpMZXl0NWdyTUNTc3Bka1g1YlFxOVVDX2pUS19lSWJsWmx2eDNMQ0o5YTVhTWRZTEM40gHwAUFVX3lxTE9CSnQyRkVXSW1hWjFMZXRWc1BaZlBHWldmN1U2ZHNISGI3Q2JITEhOV0FneHBmWUFqUF8xRDQ2MGZlbjNfSnd5Skl4QmJZMlM4bHBJd2hlbUZaOFR4YXpWV0ZrSEtJR3BSTHJLckd4dFdhNlBoRWtlNTVUdHljU3dwbGMybUc1d25BejdfaDN2TDRILVlHOXhPR1kxLWd3ckFiZmtidExFbzlianhwYUw2akljZzZmX3pLd21WYkhBME5iSDk1MVBVVnhYUVlqNS1qSnRfcUs1dDQ4QTNvTGd0bmFMVG1NdHl5eEhDTjJLSw?oc=5",
+     "quando": "2026-12-24T12:20:19+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali"
+    }
+   ]
+  },
+  {
+   "nome": "Filiera agroalimentare",
+   "ore": 24,
+   "gruppi": [
+    "Giornali",
+    "Giornali locali",
+    "Stampa specializzata"
+   ],
+   "articoli": [
+    {
+     "titolo": "Trump firma il Farm Bill. Sgarbo all’agroalimentare italiano e sfida sulla candidatura Fao",
+     "fonte": "Il Sole 24 ORE",
+     "dominio": "ilsole24ore.com",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVUZFM1U5VWlNX04xRWY1ZV9KdFpNdHVPeFNGdThxLUNMZVFNZ1R1UWhLZ3otMmpkMU5Xd0FCZTVpVFZ1bDFUZWpDRGZudlFYM0RjMVNfZHdJQjAxOUN6RXJKWm94a0ZRT0hpVnlMYkl6X3pjZWZVX1AzM2xQdHB3TzdlNE5kNkhzLTY4cWFpeWs0dDRiYzgtX2J4bDZZZTZZc2dvcFk1MTlENzRZd2xXaTZScmV6eWoyNERVLUd3?oc=5",
+     "quando": "2026-12-24T18:40:04+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali"
+    },
+    {
+     "titolo": "Lollobrigida, superato di 18,6 milioni target spesa Fondo Ue per pesca e acquacoltura",
+     "fonte": "ANSA",
+     "dominio": "ansa.it",
+     "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPRGtFQU00SXV2bWVZRUNRQWdoeEgxZTRHcWQ0YjBKRnpBWVd0QkVtTzl6YWoxbGEzaERtTmtTREo5UlpIVUVqNzNDYVQ5SFpFTDhBbGlMRXQ3eWliM1FpejNLVlNHUUtCYWdnWHFLcmpJZ1BoZFVYMTl0WmZCMU1tTXd6cGl5X0ZockJWaGtmN1IyaWJuWFh0Q01STjRDa2NQR3k2TGdMT3A4ajNtMWhrVVB1U2RvNFhXR05aTmpuTzFaNGtPMnowRVVGYTVyZ3FOSFk5c0xOMEI3OFdLTXEzZko3dUNzckZ0N0lzUlZhRExQSVFqWkFyclZ2RjRsZW15MUhGNEpQVjZXODFMZjU2N2g4UUpNUk1uSjJ0RdIBogJBVV95cUxQX3BiUklsVlY2Q2hYcGxwWVBabnN5RG4wUERocDVJUENXSVB4RkZNR21zdTl3dU9QT2tmSmdTUWRBNXJDbGpOdjQ5V3E2ZEpMMnd5YVRpa196TElabXI4Ykd3a0JlcjJ4di1ZUTd0bGRfNzM4dHEtcHpaNGVjUE1DUmNjZGxoWUZvcy1yNWk0XzdMTEdDa2ZUb0NxU3U0bG1DRWc5TUpHazVwTUdacjN1MTFoMlI1SUxfUWMtX2lBa0w2VVd3MVJscnVBZmQ0Q3hKN25KSTcwUjJIUFBmaW1GSGUzMXoyaE5HYWxoUUdvRnd6QjBBb0FvVm1wVWM0MXZ2ejR4cHlGUXVXSTR2ZF81R2lVYlBmNHFaaUpUalc2SUtvZw?oc=5",
+     "quando": "2026-12-24T13:25:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali"
+    },
+    {
+     "titolo": "Natale, Coldiretti: un italiano su cinque dona cibo a chi è in difficoltà",
+     "fonte": "la Repubblica",
+     "dominio": "finanza.repubblica.it",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcGw5dFd3clM0U0FnMng5WG02a3JIMl9ydTdvcDRjUDJ3NGtJWmwxQUlma3RQY24wV3lwdkl4clR6Y1dGX0dENkZDaUJlTmtIYU9KZGg3WThKU1VFU0lNRk81WUgzWk1jRk8xaHVraEFKTy1OVl9qUEpLT282cmszZnBwX2RVUVdHclg4VnZRaUVzSkN2LTh0aHVmMWdackxSUEp6OE1XMjFnOEFjRzhuLTdNaE41LW1yV3ZKT01B?oc=5",
+     "quando": "2026-12-24T12:39:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali"
+    },
+    {
+     "titolo": "Canone unico, le aziende agricole bresciane pagheranno meno: la Provincia accoglie le richieste, vittoria di Confagricoltura",
+     "fonte": "Bresciaoggi",
+     "dominio": "bresciaoggi.it",
+     "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNYWdCdVdMX1Frd3htRnNkcC1PY2tZUVdWdXpqRlRGN1ZSTGZnemV0d0JpekVrUWpVU21zUHFrMlVPX2ZxdzdrMWtMRTczRF90dVQ3SFVmV2JmWkRZMmY2WUh2MXg4dUxlVXFDOTVMb3dWMEcwSTBRZFZ1NUh4VGtlMWx3WnBUMkNzX214RjIzWlZkY0FzN01KZlQzTXhKNTdxeWpRcVI2VEFmNmM1UDVkN2FGSTR2a29rSEpJNk5HejM1TVVkaWJ5czk4WTF2bUZTLUl2Q1lkZ0ptMWRYdnZUQUxFeERKcF9fVHFZVUp3REJaSmpNQmpaNl9DYkdpcTlxcjhyTHd6MUpZOTlvYUVYLTV3TkdPZ25EZ0RVT0lIN1JKaE3SAagCQVVfeXFMTVp6U1l3Mi1ZY3F5YkstWkM2ZGNISkVpdnVvRmFCRzBRTFdZYUtzM2Q2RW84NERxaGZkczV0Z2hiOHA4di1kY0VRZVNqSXlYTGVaa0JFaDF4ZXVCVmR1akdGOHpaUHFtZzFlODc4QWFJaDZ1Ymx0MnpCZnNNdFF5SDBfbTJEd2RicmRBaXZVOEg5aFpzVkJncGV0Wlc5eVhRMUFObmpoZklUa3F0ZXlTekdmNFFLNTlnOFhRQUpDSHFVNDRpclFOOTFJcXBJMzJ6ZHNPa1lSVEd2d0htS2RTdGtxTk5INlVoWEUtX2pjMUZDdUpDeVlLa0pnQVpQX2czVEdIUEE1OG0xbU5OU3BVMUo1N3U0QlVhSDRWajlZUkxQeGFzcDFUU0U?oc=5",
+     "quando": "2026-12-25T09:56:20+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Addio ad Antonello Pilloni, Coldiretti: «Ha scritto una delle pagine più belle dell’agricoltura sarda»",
+     "fonte": "L'Unione Sarda",
+     "dominio": "unionesarda.it",
+     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPUTNQTE5LREMtcHhBVUJvOXRUN1k3RXp2M294MG5qZnNhNENqamJfbVNoN3I0c0VwUS1haHlJTV9JX0g0TEtON19sSElKZnJFbHZuRmh5TDVIN1VUZVJDWTBGQjZMSy1PMVQ0OGMyVHk2U1FfaHltTW1jNnRsb0lVRGY3bTIzSk14c280XzN3NlRnYWhUTmFLN3IxY3p3UGEtLVZpVGt6QktYX2t5UFJ2ZUUtY0xTb2FxYUZ3VzZtT3VvSmJoNVVIbEtldUp2dmcyQWYzMFdaaVFwT1p0b2ZIOW9HSlNNT3QtWDZlOV9yU0xpUXJ4dnFjYtIBgAJBVV95cUxOSldYU2ZMbWVrSUJocnVCM0lSRElLM29qNGZlc2c0aGttTTFPU0NNYjZrTUtpanhIVTJaOXV0MUdOUjdyVUtXNzdfa3ltVnNPSjJlTGFTS0ZJS0plaUlYV29yOFhHSy1IeFNncTR2QTJrMDRnNTBVYWFSc3dhOU1RYldLN1o1cVhSU0FBTEx2OUVXZENHcWVTRHFDWXhSMnBYY1lQNUNBTDl4bklNSllhaWhkNDFiUWhVV0h1VzcxYlZpLTluc1dGdV9iRWxxaXk1NTFka1owLWk2OFd6UDhQeHhOT1VKTGsxMVVyazJyQmZldm1xMkcxWWpLanlJamkz?oc=5",
+     "quando": "2026-12-24T20:41:53+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Israele. E' Elazar Stern il Ministro dell'Agricoltura e della Sicurezza Alimentare del governo Eisenkot",
+     "fonte": "Agricultura.it",
+     "dominio": "agricultura.it",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTVR5NHliLVRjazhpN1pNbmUtcEt1WTRZeUtJVlRuX1Z2ME1TNjVuZnN6OTVZUnBSeDRfV0V4WXU5RkhySmxwN3I0VFdXMS00UWIydEc4R2VjX1pMUTZwY0NYUFQyQnFkb0FZRXd5RzJ5Q0Y5U3I3NzNjeE9CTHU4ZnhPZ2NacG5FdmZCNDNJMnZtWUdFdXRYaXB0SUI0UmJFcFRtN25pNVJOcFBuRUw4MXR0azFpazNPT2tFNmxqQzJkRDRiVW5BWnhKM0wxVWVPenFBektR?oc=5",
+     "quando": "2026-12-25T09:30:49+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Stampa specializzata"
+    },
+    {
+     "titolo": "Usa, Trump firma legge sull'agricoltura. Rollins: 'Riflette le richieste degli agricoltori americani'",
+     "fonte": "Agricultura.it",
+     "dominio": "agricultura.it",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYWF2SzA3c2hmWVBXQTdaeXZHcnBURVlYNENkSzFZWDNIWHd2ajhGSFB4SUNfeDdyRjF6UE9UUFJZd0F6TEdqUkN6MFRjUGlib2NlWlN3MjRVZXB1OEwwY0p6THdvTHV3d2FWcWI1QTVVZVNQV0o1ZGhweV9NNW9yYVRjdWRCcGQtWERXeHZWaUtrMzFJRmlXTjJDZ3hLbWVFYTl3N29vYXhWcVZDckJxRzJGSU12b0JRNlR1NmFKdG1DZDNHNVdXaXVzeFRJajQ?oc=5",
+     "quando": "2026-12-25T09:11:48+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Stampa specializzata"
+    },
+    {
+     "titolo": "Grano duro: stazionarie le quotazioni CUN (21 dicembre). Il Fino al Sud resta a 288-293 euro",
+     "fonte": "Agricultura.it",
+     "dominio": "agricultura.it",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ01BTEFNRVFoWlk2UDhTcUk2RnRHU09MY0NCT2hrWmU4bWFXZi1NMFNGTExCWEJIRWZ0RjdGLXNLMXdrbnRUNWRIOEl0RG9PYmhqSjY4aUU4MWlQNTFXdzF5b0M4ZS0wT21xREVXMTNnUHJLRklVZ3Vwd1Z2VjlpNHJGT3BncFhBVzJWcnhtQjFvNU1EeXVkQUE0TkV5WXFsRkpETFc0UEJma053amxIRlpmX3pMNFpiV0k0ZUZna1BLSmNrMEE?oc=5",
+     "quando": "2026-12-25T09:02:33+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Stampa specializzata"
+    },
+    {
+     "titolo": "Convivere con la volatilità dei prezzi agricoli",
+     "fonte": "Terra e Vita",
+     "dominio": "terraevita.edagricole.it",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd085TFU0VHQ2QnhTeFVMcTJOS0E4S3dGOGc1YVRVaHRkVTNMbFZiVXc4aVhnY045cThfM2pzNTV2WU5QN1hqR0M5Zl9WRy1qbm9YaDY4bXpsVTJ2VXR6T2VabXpiS2hSVTVXal91NmJlSTF4OWotLUswVklIM00tZmUtbWVNNUYyTF9jTVJDaWkzeE04TUE?oc=5",
+     "quando": "2026-12-25T09:00:33+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Stampa specializzata"
+    },
+    {
+     "titolo": "Il mercato del vino raggiungerà 545,47 miliardi di dollari entro il 2032 al ritmo del +4% annuo",
+     "fonte": "WineNews",
+     "dominio": "winenews.it",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcm5abUx1V2VsbFhyUXRzM1l5TnBuTWx4dVo2TlpaRktna2NTOUQ0a2hhc3VtM0syUzlmekJGVkJHVFQwbnhUZUw3ZXlJSlp2T3VRODZMZm5xTEhpOFZGX3lXY19Zal9tN3FGYUpmSE85ck5GdHBlZDdmcG5vU01FUGNCNEdrZTl6UjJlMG5YVFk4OUttVmhsWTdONlVMVHo0enlMdXpneHdOYmZkZnNpekpKOTY5NG5BdnJuYjgteEI?oc=5",
+     "quando": "2026-12-24T17:30:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Stampa specializzata"
+    },
+    {
+     "titolo": "Francia, perchè la Generazione Z si allontana dai consumi di vino. E come l’Italia gli assomiglia",
+     "fonte": "WineNews",
+     "dominio": "winenews.it",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVWxHYzNPOXNGY1FLS0JaRzRLVXJ5ekVWMDlGWFlRbjNkVUV0UVJTZWVsSDdWWnU3MkR5MDVja3RhSE1aYjV5WkJaM3FDdmdWd0RHZDBRUXNSSkdsSFNXMXZ4b2QxUHhyLTNQaVJIUHNiWUVQSXA5UjZyc3lIdGFPRTNJeFVqYXM5aUJjNzJUM2FKSll1cXVWb0pQdXVkYUswLXVhYU9RWXZJVjlNVVBWSFlJY1pVWXl5a1NqWG1kV1NsU1U?oc=5",
+     "quando": "2026-12-24T16:30:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Stampa specializzata"
+    },
+    {
+     "titolo": "Tra vino e arte, degustazioni e riflessioni sul futuro: ecco “Wine & Siena” 2027",
+     "fonte": "WineNews",
+     "dominio": "winenews.it",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVFpLMzN5Q0FMcHVFX3VOeEFDUjV2bG1oY1FJWGhxZFVSMk0tRzN6bFZwRWNXTkdoZTJaUk9IY240MUJEQWg4WVZxODVCSkhKdDM0UE9yRk1oQXRJekVVZTZCMVJpYTd4ZU1nNWFFc1pwVEpHOERfUm5wOERIVnBPanVZNXRpcmxlUUk1bGFoQnZEZkhla3hVbzJxWHE4cUdKTFAyWTduUmQ?oc=5",
+     "quando": "2026-12-24T15:30:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Stampa specializzata"
+    },
+    {
+     "titolo": "Sicilia, 20 milioni per l'agricoltura",
+     "fonte": "EFA News",
+     "dominio": "efanews.eu",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdEdPVHd5WVJOb1kxNXZxTmI3M0hORGlrWFFOcnJTb3lWN1V1ZmNVQUFESDJGUk1wdUxQcl9xdTZuYlR6QkJMaURKakpXVW9mR05FcHU1aWw3UU1uVDBYY2RBQnY5UFhxWGZUOWhVSDh5V0FyYmtmT0dnRjRkOGxfT2dBNUs?oc=5",
+     "quando": "2026-12-24T15:05:50+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Stampa specializzata"
+    },
+    {
+     "titolo": "La produzione di olio d'oliva in Castilla-La Mancha è stimata tra 150 mila e 155 mila tonnellate",
+     "fonte": "TeatroNaturale.it",
+     "dominio": "teatronaturale.it",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdkJCZFJKQlprTksya1JCN1hrS21CNW81Q18tZkdhQ2QzRjV1aTJkaXk3LXVRZC1KRk9oNWJSeDhnbXQwamNSN29UR19KaUVNdDBjNnNSUHgwQmdPdmltc19NMWNvY3FxS2t1VDZPZWw1cEhncU13ZXIwNHh0US10cHAyMDVQc2JRQnBHcjR6czI1akNiZGYyNjJ0QUh4aU5UeWZPWGUxdFoxQUJnWnBmSTYwOVJQUUFXU01sUjNDUEx2cXdQR2hsYVFiU1ZfbWc0em85el9ENGZFYTBkVFlSZ3JB?oc=5",
+     "quando": "2026-12-24T13:13:52+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Stampa specializzata"
+    }
+   ]
+  },
+  {
+   "nome": "Storie dal mondo",
+   "ore": 72,
+   "gruppi": [
+    "Europa",
+    "Resto del mondo",
+    "Stati Uniti"
+   ],
+   "articoli": [],
+   "a_parte": true,
+   "descrizione": "Reportage e approfondimenti internazionali su comunità, ambiente locale e città, con più spazio alle testate non americane.",
+   "traduci": true,
+   "errore": "HTTP Error 429: Too Many Requests"
+  }
+ ]
+}
