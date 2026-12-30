@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-30T07:39+01:00",
+ "generato": "2026-12-30T09:03+01:00",
  "temi": [
   {
    "nome": "Ponte sullo Stretto",
@@ -79,7 +79,7 @@
      "titolo": "Terzo Valico, Webuild in pressing su Rfi: “Ora i soldi e un tavolo”",
      "fonte": "La Stampa",
      "dominio": "lastampa.it",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcUhrVldEM1FMWWZQWjFPTTdJU0o1UGpGMFpBdTRCemJTWDFaaXlhS2dBajlLUnJPUGtsNEJhUXUzbjU4MUZJM2lSMnhodkgza2xmTzNCc2JDaFJjX3JFb3F6dXViSVJQUnAwRjd1SGtSOHZXNWZQTUtJSXJtN0pzcXBkMjAzSWZnSEtkemplTHgzekdUcjZiS2lDanFuSUhrbHo2OU5QZWRmREFESHg4?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMklyVWthZ0RtR1B5TDk0MEVldGZDZEVuYkVYYnJoem9RSGkta2JhS09rS055SDY2Z183RjdnbGRwU0JkTTlLNWVUQjg4aW5QT1NRZGVmRWk2b3YwemN2QWtYejhPM0Z6U3ZJb0FnaDBkU3ZuUENUM0ZIRFY3SmRac3ZDV29jWmE1VlRQZmFvWElHdWJnNTdZQjZJYkNvc3J5ZDQwVDZTMTEtUU0wcDd0VFF3U1jSAbQBQVVfeXFMTjJJclVrYWdEbUdQeUw5NDBFZXRmQ2RFbmJFWGJyaHpvUUhpLWtiYUtPa0tOeUg2NmdfN0Y3Z2xkcFNCZE05SzVlVEI4OGluUE9TUWRlZkVpNm92MHpjdkFrWHo4TzNGelN2SW9BZ2gwZFN2blBDVDNGSERWN0pkWnN2Q1dvY1phNVZUUGZhb1hJR3ViZzU3WUI2SWJDb3NyeWQ0MFQ2UzExLVFNMHA3dFRRd1NY?oc=5",
      "quando": "2026-12-30T05:00:00+01:00",
      "lingua_ricerca": "it",
      "gruppo": "Giornali"
@@ -249,6 +249,15 @@
      "gruppo": "Giornali"
     },
     {
+     "titolo": "Tg Università - 8/9/2026",
+     "fonte": "La Gazzetta del Mezzogiorno",
+     "dominio": "lagazzettadelmezzogiorno.it",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZmxJRlhmbXU1cjJaMzFlcXk1YWdSelJwNmdnOGswUWw2Z0hQakF0dGsxUkY1cE5HWEI3U1RNQjNSNjU1NDRCNU5QbGZfU2k3TVZNNFRMZUh5aF9pME1YT0VPUGxDSDctbTBtdXMzYUVlZ1BJaExNbS1lMmJ6Y0hKWm52dHdlcE01ZjhoVFh0ZEJ5MVFFRnc?oc=5",
+     "quando": "2026-12-30T08:15:29+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
      "titolo": "Carovita, c’è l’accordo: \"Un milione di euro per gli universitari\"",
      "fonte": "Il Resto del Carlino",
      "dominio": "ilrestodelcarlino.it",
@@ -339,6 +348,15 @@
      "gruppo": "Stampa specializzata"
     },
     {
+     "titolo": "ANVUR: «Uno, due e tre… la soglia dov’è?»",
+     "fonte": "ROARS",
+     "dominio": "roars.it",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KcERPNkZ6d0xHVDdYYlZlU3VNSGtZRzFYYkdkSDdTYmdGWV9qbGZXTFpiU1h3QXlLaTMzWUdjVGg5anJyOUFZa3hWaUpQRFZhLS14SXZWMXhnRllzWVdrNnhXSFF3TEk?oc=5",
+     "quando": "2026-12-29T16:22:19+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Stampa specializzata"
+    },
+    {
      "titolo": "AFAM, via libera definitivo alla riforma: nuovi finanziamenti, valutazione ANVUR e programmazione triennale. Tutte le novità",
      "fonte": "Orizzonte Scuola Notizie",
      "dominio": "orizzontescuola.it",
@@ -382,15 +400,6 @@
      "dominio": "ilmanifesto.it",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZElESWV4bmJmRzhiSHJpdGxqV3phUWxIM2RLVThQMk90ekJlcklsemZaYjVLVVJHQU1Zc1VENUJkT0hXZkpLSnEtenpXQ0J6Rm1PT2ItejFDM0dRNERaMllXT3o1b1V3YVZZaXVSbEZpWVVWclZxV1ZjNVZpQ2ZnOFh1dlA?oc=5",
      "quando": "2026-12-30T00:05:46+01:00",
-     "lingua_ricerca": "it",
-     "gruppo": "Giornali"
-    },
-    {
-     "titolo": "Il governo mente: oggi alla Sanità mancano 22 mld",
-     "fonte": "Il Fatto Quotidiano",
-     "dominio": "ilfattoquotidiano.it",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeVQ1RlNZQmg2U2oyT2VVN3I4X2hXZW1mVDVSYXZLVVVnSld5dFkzcWFucnBTelY0ak8wNnJEaUlnOURkeW91N1Q3WWJIQmVPX3FzZ0RRckhlSHVvNmZzYjdGbE9ZS0pTUTg1dldrazhGSnprQVU1QUJZeFczSjZUMkNKMjFMd2dkZTNPYkltY0FMYnFjMmZudlF4T3E4bDl0Zm9rOEVhZ2dNUTZnYU41ZnhsbjRpcFRUQ292RHZn?oc=5",
-     "quando": "2026-12-30T00:01:00+01:00",
      "lingua_ricerca": "it",
      "gruppo": "Giornali"
     },
@@ -494,13 +503,31 @@
      "gruppo": "Giornali"
     },
     {
-     "titolo": "Rsa, si allungano le liste d'attesa",
-     "fonte": "RaiNews",
-     "dominio": "rainews.it",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRGxkTVVKZGNmbnVxR01QVWQwSTVjQWFKZUI3WTBuYjNKdTVRWEFOSXBrSEdHcG5hMXlFWGdlTnJYRGNHN2VaTUdGcWFDX2NCcVZTc09UY0dyaUFIRXZud3JGOW9iMXpGSU5ZeXdWLWpka3JFQXdRNy0wcmtKRGw5UXNWRW1CN2x4bE9sSTJCeGVfWHNYbWo4N0J2T3VEeXFNZHAxbnB3QjFXcUpZemhsXzNhQnJFUDlvTFBMMnE2MENkUE5ubnfSAcsBQVVfeXFMUHFxZHdCbkd4UEVYbjQ0RFFrU1p4cXVmTDQ0eWNqSjRHVzItOFpyb0plYnNkWFNJM29GRm9nWUd5NnBDN3k0VWh4MVN1UTdJZnFmUnNqX21HbTRjRGVQVnBsZVdESHRMVnIxVEhCZnMzVzRZdHAxVG9MVnNSQ2l5U1NxY3lRZjlYbzh1dmxZVTRuWGFtaVdCQ0d4NHJsWURqWXJPcFBQY2lMYV9JZTdHSjAtUGt0cFVuWDVsbDNwSGZGdENpOTFscXJ5emM?oc=5",
-     "quando": "2026-12-29T13:28:00+01:00",
+     "titolo": "Il blocco degli infermieri mette in crisi la sanità piemontese, in tre mesi persi 44 professionisti",
+     "fonte": "La Stampa",
+     "dominio": "lastampa.it",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQaGxoTkI2eEI2U1Q3eEhKWmQyckRINjh3eXNUUFFQZkxvRkRPQzI1T2tkdF9DRXp2eXFrTnNkWk0xdFRpYXhtMUp5WExSaE1HUTBXcGNsSy1iaEUwRHg3aTlZNU1QTXR0WGh0ZFpNSlROaW9ZVzB0QTFUOEJxdGJzbTVWc2NVVVNrdUUwbmlpTm5JSTNRbl8zcWRZclE1YXNZSFdMOGJlQzNZV1gxUHVjTUZMUUhvUEg2VXdqaXN5aGRBdzlTbWVwNHVoTlM5SWJXVG9jVTh6ckQta0Y5SmxGR0FpaTRPdXZtNUlB?oc=5",
+     "quando": "2026-12-29T13:02:00+01:00",
      "lingua_ricerca": "it",
      "gruppo": "Giornali"
+    },
+    {
+     "titolo": "Sanità in Toscana, la sfida dell'assessore Monni oltre i campanili: «Avranno quel che serve, non quello che vogliono»",
+     "fonte": "Corriere Fiorentino",
+     "dominio": "corrierefiorentino.corriere.it",
+     "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPcU9QSGRUdlc2MS1GR1V6RExQaWFmcEFqZVlCcjZlY2J6R296QWdKNzI1d0tPVGZCWVJ3aFVkeXk5Sy1WQ3lwOEstNzNBT2JHTlZEQ3VhV3pNeGNCLTRUbHJhVldTMWhLZ3RGcHZDX0VVM1FPXzM4d3h4bVZNNG0zY3Y2V3NMWkJWa25FY19YNmNKRG95TDFWZDZSelRLZGk5MnJJdmtFVC1FWWp2ZU8yaXZkTjluMFYwR0RkRDl4QmRSSU9xcEsydWdTU2FfbFB6dWJ3QXphcGFucWdTejdJZEN5VG1QRC1waExadlBpN1p4SHF1V2Q4bjU5cHExajJhazFLVUJUTl9TM0lEdGlXbDNOWE9zLTVSVHQ0V0JOVTZWMXNqN3hQUmZJQ2h0UE0tRWlEclh0dHM4aXNOUFdUeWVzMkVzazYtVXfSAc8CQVVfeXFMTk1fYTZTX29ZQlRyZ1ZWWjhqZjdCM2l6TC1LUW5va2VOaUI2WXlLeHNlNHplWmVYLTV4dTFhbndvV0YtRXBmNTVMUF9vRXh6ci1DdExnemduYjdkZUlENmJYNVk0akFUc2t2UWw4REduclgtRk1KMnh4UmRyODlUdEFHbGFFUTg1cUJITEs0X2pXUHgzY2U0MlItS1lXQ2kxQjZZMWJNWWJ5TmRsRFMwdzhqWjVYRXNjQnRWTnhWdDZ0S3o0WmRDc0lKdmctZnJYZmItM1NwRHBwNUxObzNlSVRwWTRjemlWaVFkdDZsemdRaFdtUjYwY25xMUhWYS0zaHZrS0tyN2U2alluaUJibFdhZEJrUUp6a0hNeVRhUUN2YWpBYV9WOVlubjEyZ1BCZS1FaWZJYWlyWXdNU3hHZkJ3eC1Ha0dmMHo3UVc4XzQ?oc=5",
+     "quando": "2026-12-30T07:43:56+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
+    },
+    {
+     "titolo": "Famiglie, imprese, sanità, scuola: le misure principali della Manovra 2027",
+     "fonte": "Bresciaoggi",
+     "dominio": "bresciaoggi.it",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcU80VVV5TVV3SHJmQ3drbWZNZmJscS1UUm5yczllM0tPbFhmSVBBMkVEaElyajJ0TGdncWdVUHJVSEtiTktNdlo4TC1URHQxVzgwdEJIQ0dWa3JxQzZKNVJqV3ZCcFRndVZfc1ZIem0xSVlPcGx6WFQ0bGdINnpxM0hYYngwNFkyWlhxSC1jR1ZMd3VBdDRnWkRBdEZ2WGQ1YjNMRDMzR1ZIZkJIeFhZTHJERFBMNno1R01tUw?oc=5",
+     "quando": "2026-12-30T07:43:36+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Giornali locali"
     },
     {
      "titolo": "\"Potenziare il servizio senza scaricare la colpa sui medici di famiglia\"",
@@ -593,29 +620,11 @@
      "gruppo": "Giornali locali"
     },
     {
-     "titolo": "Liste d'attesa in Puglia: arriva la svolta. Controlli prenotati direttamente dai medici e corsie preferenziali per i malati oncologici",
-     "fonte": "Corriere Bari",
-     "dominio": "bari.corriere.it",
-     "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQeXFlb1VTbU9oSFk0dkt1YURxODE5bUpZWmZ4UHUtWmgzUzV6cGZfSnJFZk42eWRmM01ZbkU4eklGbXFJQ1l5ZGUzQkJMX295ekpMcVRwNWlyTUllU2QxTnh4TVhUdzZRSXRnUmpqQmNqMDh6eldBMVRpMWFVd0lhRkpmYl9kT2tPdDdmZDJTc01mNEkxekFuV01OMEl6VHM3bEozRlBpSDh6bmZLVkNiNjUybnl4MnNnSGlGZFVYZThrRTBQX1ZQdndEX21LYWJiNDFGUjNOdmVjbnZRcWdUdW44TUdFMnhVTjE5THc5RVNzd3E3X2k2bnhoRGVNeHhrd1pxLWlYbkFBTDdLX3FxTkhNWGtFelNtQ1RkU291UmR2ZlYyeDl2V1hfX2ZLTXlPTzJneEdfdkZuVTVxcXNYQlhB0gHHAkFVX3lxTE5FQ1VKa2Z3U3JvX0I3OW91aFMxU0dMd185NFFIbWc1aW5CYVlXc2RTZ2ZOSXU4UTZGa0lGSFBEOVctVXQ5UWt1VDFJbXowaXhUcjFtQ19qY3Z6dUhBeWhTQ1BMel9XWDVFbkpxWThPZkx4N3pCZUN4MFdSbW5tVXJlSi13UUNLWnlSU0FoLXZWUFRETG9uSnVrUndUYzFHRzNxOVdkWmdJT24xcWdJWF9iVmRCb3k2ZlZ1UlhQXzc5bDB4U25PaDMzOHkxdFBlaW5sZGZPUVVxbEpUdWtDRXlIaHJ1NEtYZlNBbzhvNGMxNGszUmY0akxHYkN0c09TMmxFZml0LUhKTzVXajNhSy1nUl9mOGdjWkZIS05SNTYySHdyRjRLN3N0cmQ2bUJrQWNmeU5jS1JoQUZUNFlIZVc3c1FHMkFacw?oc=5",
-     "quando": "2026-12-29T19:31:31+01:00",
-     "lingua_ricerca": "it",
-     "gruppo": "Giornali locali"
-    },
-    {
      "titolo": "Toscana, il piano sulle liste d’attesa: i nuovi tempi per visite ed esami e cosa cambia per i pazienti",
      "fonte": "Il Tirreno",
      "dominio": "iltirreno.it",
      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPcElYbERKUEJEay1aY21USUdSQTMtVUhmcEpPMzFoekpqeUg0WHNsdjNvVV9WX1lISjlfcy1HVUpkeDlULTBjblQ2aFVrbDF2RlhTejVqYTlPZ2ZtakRpNU9iakQ1VWtGZ1BWc243clNoRWNQS3prelA2aFVMRWxGN2FkRWRsdndPYTQ1YW1MV0NRbjVyd2dHdHVFV3JDejVLQ3N1RS1VbVRqMTdvQW85QXVFQjRlYkNzSERiZHd6NkJWZ3d4a1dVcUNqODZIQXFVejBURnlwUDc3Sk9lQ0RjVTJpMFNOb1RZZzEyeEFUc2hfbmM?oc=5",
      "quando": "2026-12-29T19:07:00+01:00",
-     "lingua_ricerca": "it",
-     "gruppo": "Giornali locali"
-    },
-    {
-     "titolo": "Liste d'attesa, il nuovo piano della Regione: meno prescrizioni inutili, percorsi dedicati ai fragili",
-     "fonte": "La Gazzetta del Mezzogiorno",
-     "dominio": "lagazzettadelmezzogiorno.it",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNT0owcXlWbDg3N0hpSVh4VFp5R3ZlTkhSM2d1dWVxekpEZExNdWZuNm81dHVYR2pNZjZtVDQ4MV9IdXNjSXZ4SThPTUV4c3QtcGpkQUVOaW1vSHNzT1VxUURQV1lMc0MteC1fc2NseDlCLWhMUFJxZTkwTFZwX1BsdEhyem1UQVVQZHJfR2JfVGxoV2VYRml1ZVJMWlNWWEg4NU1KWFBNS3BMMDJHd2FyR0xYSVMwbHdfN0dWRUM0aHZaOVhGN09iWkdkN1o5N3VrRU4ycllnTElOWmZickw3MHRsd1JQblg0Y2FDT0VzZkFLZ0JfMEHSAfQBQVVfeXFMT0VFVU1mbHAxMU5ZX0dWVE91ZTIxUWJ2elJXVXBma3F5YkhZZlppUWJxQXpXT1pQaDZ4cm9PZ0JyOU9BSFo0YnFVVE9yMlJHYkJfY0M4WFFoblUtYmtlMVhYVE41N05KQW5vdmhQT2ozRGtFNjBhZzBkZnBSSUx5RTlKRkZJSk1yR3VSNkhMQy1vWldnSTg4eXdIb01kaGl5cDFCeXR6T0FDLVZKY3VBMW5WeFZRaG5SZHJ4X21ZaDdqYk9KeUxScXY3OHdYLTM5dDdEQnA2WlhSRkpXRFNXRWlCS19iRFR0ZldFNnk1bUU5eUJHZQ?oc=5",
-     "quando": "2026-12-29T18:04:47+01:00",
      "lingua_ricerca": "it",
      "gruppo": "Giornali locali"
     },
@@ -683,11 +692,29 @@
      "gruppo": "Stampa specializzata"
     },
     {
+     "titolo": "Medici di famiglia, lo Smi: mancano le risorse per il nuovo ACN",
+     "fonte": "DottNet",
+     "dominio": "dottnet.it",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVGxFeV8xUUkwVWcxVk5sT2ttQlhHbmRmbU93VVVrRmdpM3k3MmhyNTJTSTZkRktHUm9PZndITGFVWUF0NFZqR052c2dzUXNnYjZqN2xHNXZ2ZTNsd2U3NEVaNWZrWFBrSGs1UUlYMEFpVEdTb0JLcE9qRjQ3SGRZaDVLSXIyYjcxVGR2NDhEUFZRSGxSN0FTUFZvRXktOXpMQ1dWZw?oc=5",
+     "quando": "2026-12-29T13:40:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Stampa specializzata"
+    },
+    {
      "titolo": "Manovra 2027, è legge. Ecco cosa cambia per medici e sanità",
      "fonte": "Doctor33",
      "dominio": "doctor33.it",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcTZSR1B0aVlRNUNOcU9jc0MwbGtoZGNVd3NDb09WVGJHWXhiRDRQS2hrN2tjZ1FwcDE0VFRpR0NJS0x4NTdsZHl1YXJ4Qy1lcEQweXUzY0V6ZUpuNmJ2b3E3enlVdW9PNGNhSDJpcXN4aUNiNEpvRkxsbEJjVGM1czVNYmZ6bEZCWXlNUldpOWVld2ljWFg1Q1NjdS0?oc=5",
      "quando": "2026-12-29T13:27:00+01:00",
+     "lingua_ricerca": "it",
+     "gruppo": "Stampa specializzata"
+    },
+    {
+     "titolo": "ENPAM, quanto verseranno di contributi i medici convenzionati nel 2027",
+     "fonte": "DottNet",
+     "dominio": "dottnet.it",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbVRVQUxYUWlUN1NZdWVERnl3RmtSVjhSd0ZQRGNJNWxrcTcwOG4tOXFnR2JaTHE5ZEZZNkktOXFxWGtHNlFaR1lSSFNZVGxnenVKaGhCUjJYS1BGWGFrSUlobi1QbFJpTzl2NHg0RzdiRHRUXzlpVHkwNllDMTMtUkQxWmRCVGFMWEhsb2hJZW9FdWFLTlU0UFFEaTlWOEIwZFFQM3Fub3JBZkdDLUsw?oc=5",
+     "quando": "2026-12-29T13:25:00+01:00",
      "lingua_ricerca": "it",
      "gruppo": "Stampa specializzata"
     },
@@ -965,8 +992,8 @@
      "fonte": "The Guardian",
      "dominio": "theguardian.com",
      "link": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
-     "quando": "2026-12-30T05:36:50+01:00",
-     "sommario": "Il Bureau of Meteorology registra 36,4°C presso la stazione meteorologica Observatory Hill di Sydney alle 11 circa di mercoledì. Ricevi la nostra email Change by Degrees, app gratuita o podcast di notizie quotidiane I residenti lungo la costa orientale dell'Australia si stanno preparando a forti tempeste, spinte da aria calda e umida, che stanno fornendo \"ampia energia necessaria per...",
+     "quando": "2026-12-30T08:41:27+01:00",
+     "sommario": "Il Bureau of Meteorology registra 36,4°C presso la stazione meteorologica Observatory Hill di Sydney alle 11 circa di mercoledì. Ricevi la nostra email Change by Degrees, app gratuita o podcast di notizie quotidiane. I residenti lungo la costa orientale dell'Australia sono stati avvisati di prepararsi a forti tempeste guidate da aria calda e umida che fornisce \"ampia energia necessaria...",
      "gruppo": "Europa",
      "tradotto": true,
      "titolo_originale": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
@@ -978,7 +1005,7 @@
      "dominio": "theguardian.com",
      "link": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/california-highway-1-pacific-ocean-future-climate",
      "quando": "2026-12-29T17:00:04+01:00",
-     "sommario": "In 90 anni dall'inizio della costruzione, la Highway 1 ha dovuto affrontare frane di fango, incendi ed erosione costiera. I dubbi sulla viabilità persistono dopo un anno di condizioni meteorologiche estreme. L'autostrada più panoramica della California è stata costruita in tempi brevi. La sezione della Highway 1 scavata nelle remote scogliere costiere di Big Sur tra Los Angeles...",
+     "sommario": "In 90 anni dall'inizio della costruzione, la Highway 1 ha dovuto affrontare frane di fango, incendi ed erosione costiera. I dubbi sulla viabilità permangono dopo un anno di condizioni meteorologiche estreme. L'autostrada più panoramica della California è stata costruita in tempo prestato. La sezione della Highway 1 scavata nelle remote scogliere costiere di Big Sur tra Los Angeles...",
      "gruppo": "Europa",
      "tradotto": true,
      "titolo_originale": "California’s most scenic highway is crumbling into the Pacific. Can it survive?",
@@ -1062,6 +1089,18 @@
      "lingua": "fr"
     },
     {
+     "titolo": "I terreni inquinati rilasciano arsenico nell’acqua in una vecchia miniera nelle terre indigene del Canada settentrionale",
+     "fonte": "Mongabay",
+     "dominio": "news.mongabay.com",
+     "link": "https://news.mongabay.com/2026/12/polluted-soils-release-arsenic-into-water-at-old-mine-site-on-northern-canadas-indigenous-lands/",
+     "quando": "2026-12-30T08:00:18+01:00",
+     "sommario": "Secondo una recente ricerca, più di due decenni dopo che la Giant Mine, un’ex miniera d’oro nei Territori del Nordovest del Canada, ha cessato le attività, i terreni contaminati vicino alla capitale del territorio Yellowknife continuano a rilasciare arsenico tossico nei corsi d’acqua circostanti attraverso le piogge e lo scioglimento della neve. Analisi pubblicata su…",
+     "gruppo": "Resto del mondo",
+     "tradotto": true,
+     "titolo_originale": "Polluted soils release arsenic into water at old mine site on northern Canada’s Indigenous lands",
+     "lingua": "en"
+    },
+    {
      "titolo": "Perché “tempesta” è il kanji giapponese dell’anno",
      "fonte": "Mongabay",
      "dominio": "news.mongabay.com",
@@ -1071,18 +1110,6 @@
      "gruppo": "Resto del mondo",
      "tradotto": true,
      "titolo_originale": "Why ‘storm’ is Japan’s kanji of the year",
-     "lingua": "en"
-    },
-    {
-     "titolo": "Milioni di uova di razza rivelano notevoli vivai nelle profondità marine al largo del Canada",
-     "fonte": "Mongabay",
-     "dominio": "news.mongabay.com",
-     "link": "https://news.mongabay.com/2026/12/millions-of-skate-eggs-reveal-remarkable-deep-sea-nurseries-off-canada/",
-     "quando": "2026-12-30T07:10:50+01:00",
-     "sommario": "Questa storia fa parte di una serie in tre parti sulle scoperte nelle acque profonde al largo della costa occidentale del Canada. Leggi le altre storie su un'antica barriera corallina minacciata dalla pesca e dai cambiamenti climatici e su come un progetto collaborativo sta scoprendo i segreti degli abissi. VICTORIA, Canada – Cherisse Du Preez, biologa marina del Fisheries…",
-     "gruppo": "Resto del mondo",
-     "tradotto": true,
-     "titolo_originale": "Millions of skate eggs reveal remarkable deep-sea nurseries off Canada",
      "lingua": "en"
     },
     {
@@ -1120,6 +1147,17 @@
      "lingua": "en"
     },
     {
+     "titolo": "La Corea del Nord ha rubato la cifra record di 7 miliardi di dollari in criptovalute nel 2026, afferma l'agenzia di spionaggio di Seoul",
+     "fonte": "Al Jazeera",
+     "dominio": "aljazeera.com",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUk03THBiTjlGNlZqaUU4eWV2dm9RTk54RTl6c0Y1dWtPeTJkTXhLWXhzWU5aUWQ3NzZBTWNsYU16YWpGdU1HbHIxdG9MVUZQSENHVFhhLXY2cG5tNms3OFZLMXdNaW9fY0FsRFgtRzlyUDNvQlN3bnBXOTQwTFZNMjI1RVVYSXBMMmZTRURPRy1jcFhmX3JzOTZ0VERSNTlVYWxVQm1GRDdMMDF0ZUZJ0gG0AUFVX3lxTE1MdlNpc0d5Xy0xaHNRSFpjRGlwbDNzWVdiNVJiT0V3bVU4Z3d4c2xEVlVjazRvSmdSdkxQYlJQbXhndWlZamlCQm5EN1RlN0lUZjNCTVhOaC1nbEl4MXpRMmxxcno3RWJXN3lSbndOZ2J4ZEVqZ1Z3eXoxb3NZVVQzNFV2WHRKbTdhclpBSWJ5SHBSUmZxbTJxUnhVSHc5NXNPZ1g2YWNUR2ZhNU1Pb2VId0V6LQ?oc=5",
+     "quando": "2026-12-30T06:09:51+01:00",
+     "gruppo": "Resto del mondo",
+     "tradotto": true,
+     "titolo_originale": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
+     "lingua": "en"
+    },
+    {
      "titolo": "25 morti in valanghe e incidenti legati alle nevicate a J&K, Ladakh",
      "fonte": "Scroll.in",
      "dominio": "scroll.in",
@@ -1128,17 +1166,6 @@
      "gruppo": "Resto del mondo",
      "tradotto": true,
      "titolo_originale": "25 killed in avalanches, snowfall-related incidents in J&K, Ladakh",
-     "lingua": "en"
-    },
-    {
-     "titolo": "Il candidato presidenziale nigeriano si impegna a ripristinare i sussidi per il carburante",
-     "fonte": "Al Jazeera",
-     "dominio": "aljazeera.com",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeE9WcXJJRHBwSzFXLWl4VTY4dmdvd09CZVZWX2s1TVJWaTJGdVdXcDVEbnNBZmttZ0NkMzVacWNRWGVsc3NHWFphbHpzazkwSFVKNjdJRjNreDNvUmE2QkNaWGZiYmI4c0JEemw3MWJLZHJBZUE1R2hHRG0wQXY4b1BTbGN5STZPMHI5by1Cakp2ekNFOEVlaHhtNnZJVUtkajZHbmJxS2dkX3fSAbABQVVfeXFMTkJIU2ZpMlA5R0Uyc3RHR09UYUhPVnc2QktjSnhNVXE4S2lfRHFKMUhZa0RSTGpzZTE0RGExSERGVDJCVFZDemlaWGJScWp6UldoZ3RwZ19QMnFjcUpPZ1NWdlJXYVVhVXZLcXludmVOTERqenpRYmlaaGM4cE94MENJMWZ4OHdoaUJZcEZYanNqRzBiTXR4b1NFWGFJVHltbU9fU0NyWm93aG96SWo5c2w?oc=5",
-     "quando": "2026-12-30T03:22:54+01:00",
-     "gruppo": "Resto del mondo",
-     "tradotto": true,
-     "titolo_originale": "Nigerian presidential candidate pledges to restore fuel subsidies",
      "lingua": "en"
     },
     {
